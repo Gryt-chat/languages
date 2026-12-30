@@ -17,7 +17,7 @@
 
 Arabic, Hebrew and other languages written right to left have to wait, because the apps can't lay them out yet.
 
-**Please only translate languages you speak.** AI can write a sentence that looks fine and still says the wrong thing, or sounds odd to everybody who speaks the language. You'd notice. Somebody who doesn't speak it won't, and we can't tell either. A wrong word on a button that deletes messages or turns off encryption can cost somebody their messages. So we close translations when nobody who speaks the language has read them.
+**Please only translate languages you speak.** AI can write a sentence that looks fine and still says the wrong thing, or sounds odd to everybody who speaks the language. You'd notice. Somebody who doesn't speak it won't, and we can't tell either. A wrong word on a button that deletes messages or turns off encryption can cost somebody their messages. So we close translations when nobody who speaks the language has read them. If you're still learning (A1 or A2), please find somebody fluent to do it with.
 
 **One language per pull request.** If you speak two, open two. Then the people who speak one of them can read it and say it's good, without waiting for the other.
 

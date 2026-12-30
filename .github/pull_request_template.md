@@ -13,8 +13,9 @@
 ## How well do you speak it?
 
 - [ ] I grew up with it
-- [ ] I'm fluent
-- [ ] I'm learning it, so please find somebody to read it too
+- [ ] Fluent (C1 or C2)
+- [ ] Well enough to chat about most things (B1 or B2), so please find somebody to read it too
+- [ ] I'm a beginner (A1 or A2)
 
 ## How did you translate it?
 
