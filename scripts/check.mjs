@@ -10,7 +10,7 @@ const files = readdirSync(new URL("..", import.meta.url)).filter((f) => f.endsWi
 const wrong = listed(read("languages.json"), files);
 for (const what of wrong) console.error(process.env.GITHUB_ACTIONS ? `::error file=languages.json::${what}` : `languages.json: ${what}`);
 if (wrong.length) process.exit(1);
-for (const { code } of languages().filter((l) => !only || l.code === only)) {
+for (const { code, inApp } of languages().filter((l) => !only || l.code === only)) {
   const file = `${code}.po`;
   const say = (line, what) => {
     problems++;
@@ -26,6 +26,8 @@ for (const { code } of languages().filter((l) => !only || l.code === only)) {
   }
   for (const [k, e] of english) if (!seen.has(k)) say(1, `"${e.id}" isn't in the file`);
   const left = po.entries.filter((e) => !done(e));
+  const percent = Math.floor(((po.entries.length - left.length) / english.size) * 100);
+  if (inApp && percent < 70) say(1, `is ${percent}% translated. A language needs 70% to be in the app, so inApp has to be false in languages.json`);
   console.log(`${code}: ${po.entries.length - left.length} of ${english.size}`);
   if (process.argv.includes("--missing")) left.forEach((e) => console.log(`  ${file}:${e.line}: ${e.id}`));
 }
