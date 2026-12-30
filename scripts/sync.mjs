@@ -1,12 +1,13 @@
 #!/usr/bin/env node
-// Brings every language up to date with the English and the table in the README. node scripts/sync.mjs [new gryt.pot]
+// Brings every language up to date with the English and the pictures in the README. node scripts/sync.mjs [new gryt.pot]
 import { copyFileSync, writeFileSync } from "node:fs";
+import { draw } from "./cards.mjs";
 import { done, key, languages, parse, read } from "./po.mjs";
 
 if (process.argv[2]) copyFileSync(process.argv[2], new URL("../gryt.pot", import.meta.url));
 const english = parse(read("gryt.pot")).entries;
 const quote = (s) => `"${s.replaceAll("\\", "\\\\").replaceAll('"', '\\"').replaceAll("\n", "\\n").replaceAll("\t", "\\t")}"`;
-const rows = languages().map(({ code, name, inApp, translators, reviewers = [] }) => {
+const percents = languages().map(({ code }) => {
   const po = parse(read(`${code}.po`));
   const mine = new Map(po.entries.map((e) => [key(e), e]));
   const blocks = english.map((e) => {
@@ -20,9 +21,8 @@ const rows = languages().map(({ code, name, inApp, translators, reviewers = [] }
   });
   writeFileSync(new URL(`../${code}.po`, import.meta.url), `${[po.header, ...blocks].join("\n\n")}\n`);
   const ready = english.filter((e) => mine.has(key(e)) && done(mine.get(key(e)))).length;
-  const people = (list) => list.map((p) => (p.github ? `[${p.name}](https://github.com/${p.github})` : p.name)).join(", ");
-  return `| [${name}](${code}.po) | ${Math.floor((ready / english.length) * 100)}% | ${inApp ? "Yes" : "Not yet"} | ${people(translators)} | ${people(reviewers)} |`;
+  return Math.floor((ready / english.length) * 100);
 });
-const table = ["| Language | Translated | In the app | Translated by | Reviewed by |", "|---|---|---|---|---|", ...rows].join("\n");
-const readme = read("README.md").replace(/(<!-- languages -->\n)[^]*(<!-- \/languages -->)/, `$1\n${table}\n\n$2`);
-writeFileSync(new URL("../README.md", import.meta.url), readme);
+const { cards, thanks } = await draw(languages(), percents);
+const put = (readme, name, what) => readme.replace(new RegExp(`(<!-- ${name} -->\\n)[^]*(<!-- /${name} -->)`), (_, a, b) => `${a}\n${what}\n\n${b}`);
+writeFileSync(new URL("../README.md", import.meta.url), put(put(read("README.md"), "languages", cards), "thanks", thanks));

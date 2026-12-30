@@ -14,11 +14,9 @@
 
 <!-- languages -->
 
-| Language | Translated | In the app | Translated by | Reviewed by |
-|---|---|---|---|---|
-| [Norsk bokmål](nb.po) | 100% | Yes | AI |  |
-| [Português (Brasil)](pt-BR.po) | 0% | Not yet |  |  |
-| [简体中文](zh-CN.po) | 0% | Not yet |  |  |
+<a href="nb.po"><img src="cards/nb.svg" width="400" alt="Norsk bokmål, 100% translated" /></a>
+<a href="pt-BR.po"><img src="cards/pt-BR.svg" width="400" alt="Português (Brasil), 0% translated" /></a>
+<a href="zh-CN.po"><img src="cards/zh-CN.svg" width="400" alt="简体中文, 0% translated" /></a>
 
 <!-- /languages -->
 
@@ -32,15 +30,19 @@ You don't need to know how to program. You can do it by hand or with AI, a few l
 
 [`glossary.md`](glossary.md) explains the words that come up again and again.
 
+## Thank you
+
+<!-- thanks -->
+
+Nobody's here yet. Translate a language, or read one through, and the first spot is yours.
+
+<!-- /thanks -->
+
 ## How it gets to people
 
 People pick a language in the app's settings, and it's downloaded right there. When a translation is merged here, it's published by itself, and the apps pick it up within a day. Nobody has to update the app.
 
 New English texts come in from the app every night, as empty lines.
-
-## Credits
-
-Everybody who translates or reviews is named in the table above and in [`languages.json`](languages.json), under whatever name they like. If you're missing, open an issue.
 
 ## Files
 
@@ -48,7 +50,7 @@ Everybody who translates or reviews is named in the table above and in [`languag
 |---|---|
 | `<code>.po` | One language, such as `zh-CN.po` or `pt-BR.po` |
 | `gryt.pot` | The English, made from the app. If a text is wrong or unclear, open an issue. |
-| `languages.json` | The languages, who made them, and which ones are in the app |
+| `languages.json` | The languages, who made them, and which ones are in the app. Add yourself here. |
 | `scripts/check.mjs` | Finds broken lines, the same check that runs on pull requests |
 
 ## License
