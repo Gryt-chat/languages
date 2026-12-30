@@ -5,6 +5,174 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-desktop/src/accounts_menu.rs
+msgid "Add account"
+msgstr "Legg til konto"
+
+#. Android, iPhone, Everywhere, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-core/src/channel_browser.rs
+#: crates/gryt-core/src/pairing.rs
+#: crates/gryt-desktop/src/accounts_menu.rs
+#: crates/gryt-desktop/src/discord_import.rs
+msgid "Continue"
+msgstr "Fortsett"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-desktop/src/accounts.rs
+msgid "Couldn't make the account: {why}"
+msgstr "Kunne ikke opprette kontoen: {why}"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-desktop/src/accounts_menu.rs
+msgid "Create account"
+msgstr "Opprett konto"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-desktop/src/accounts_menu.rs
+msgid "Leave and switch"
+msgstr "Forlat og bytt"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-desktop/src/accounts_menu.rs
+msgid "Leave the call?"
+msgstr "Forlate samtalen?"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-desktop/src/accounts_menu.rs
+msgid "More for {name}"
+msgstr "Mer for {name}"
+
+#. Android, iPhone
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+msgid "On this phone"
+msgstr "På denne telefonen"
+
+#. Android, iPhone, Everywhere, Desktop, Phones
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: android/app/src/main/kotlin/chat/gryt/app/Friends.kt
+#: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
+#: apple/App/Gryt/Accounts.swift
+#: apple/App/Gryt/Friends.swift
+#: apple/App/Gryt/Identity.swift
+#: crates/gryt-core/src/passkeys.rs
+#: crates/gryt-core/src/profile_settings.rs
+#: crates/gryt-core/src/rich_presence_page.rs
+#: crates/gryt-core/src/server_theme.rs
+#: crates/gryt-core/src/watched_programs.rs
+#: crates/gryt-desktop/src/accounts_menu.rs
+#: crates/gryt-desktop/src/display.rs
+#: crates/gryt-desktop/src/embeds.rs
+#: crates/gryt-desktop/src/friends.rs
+#: crates/gryt-desktop/src/readme.rs
+#: crates/gryt-desktop/src/server_details.rs
+#: crates/gryt-desktop/src/server_overview.rs
+#: crates/gryt-desktop/src/user_settings.rs
+#: crates/gryt-ffi/src/moderation_pages.rs
+msgid "Remove"
+msgstr "Fjern"
+
+#. Android, iPhone
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+msgid "Remove from this phone"
+msgstr "Fjern fra denne telefonen"
+
+#. Android, iPhone, Desktop, Phones
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-desktop/src/accounts_menu.rs
+#: crates/gryt-ffi/src/moderation_pages.rs
+msgid "Remove {name}?"
+msgstr "Fjerne {name}?"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-desktop/src/accounts_menu.rs
+msgid "Show the words"
+msgstr "Vis ordene"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-desktop/src/account_menu.rs
+#: crates/gryt-desktop/src/accounts_menu.rs
+#: crates/gryt-desktop/src/you.rs
+msgid "Sign in"
+msgstr "Logg inn"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: android/app/src/main/kotlin/chat/gryt/app/You.kt
+#: apple/App/Gryt/Accounts.swift
+#: apple/App/Gryt/You.swift
+#: crates/gryt-desktop/src/account_menu.rs
+#: crates/gryt-desktop/src/accounts_menu.rs
+#: crates/gryt-desktop/src/user_settings.rs
+#: crates/gryt-desktop/src/you.rs
+msgid "Sign out"
+msgstr "Logg ut"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: android/app/src/main/kotlin/chat/gryt/app/You.kt
+#: apple/App/Gryt/Accounts.swift
+#: apple/App/Gryt/You.swift
+#: crates/gryt-desktop/src/accounts_menu.rs
+#: crates/gryt-desktop/src/you.rs
+msgid "Switch account"
+msgstr "Bytt konto"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-desktop/src/accounts_menu.rs
+msgid "Switching to {name}…"
+msgstr "Bytter til {name} …"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-desktop/src/accounts_menu.rs
+msgid "Use without an account"
+msgstr "Bruk uten konto"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-desktop/src/accounts_menu.rs
+msgid "You leave the call when you switch to another account."
+msgstr "Du forlater samtalen når du bytter til en annen konto."
+
+#. Android, iPhone
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+msgid "your new account"
+msgstr "den nye kontoen din"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Accounts.kt
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-desktop/src/accounts_menu.rs
+msgid "{name}, in use"
+msgstr "{name}, i bruk"
+
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/Admin.kt
 #: apple/App/Gryt/Admin.swift
@@ -1596,6 +1764,7 @@ msgstr "Ta med deg Discord-samtalen med {peer} hit. Gryt logger ikke inn på Dis
 #: android/app/src/main/kotlin/chat/gryt/app/Readme.kt
 #: android/app/src/main/kotlin/chat/gryt/app/Sheets.kt
 #: android/app/src/main/kotlin/chat/gryt/app/Themes.kt
+#: apple/App/Gryt/Accounts.swift
 #: apple/App/Gryt/AuthServer.swift
 #: apple/App/Gryt/ChannelEditor.swift
 #: apple/App/Gryt/ChannelScreen.swift
@@ -3055,28 +3224,6 @@ msgstr "Ingen venneforespørsler."
 #: crates/gryt-core/src/message_requests.rs
 msgid "No message requests."
 msgstr "Ingen meldingsforespørsler."
-
-#. Android, iPhone, Everywhere, Desktop, Phones
-#: android/app/src/main/kotlin/chat/gryt/app/Friends.kt
-#: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
-#: apple/App/Gryt/Friends.swift
-#: apple/App/Gryt/Identity.swift
-#: crates/gryt-core/src/passkeys.rs
-#: crates/gryt-core/src/profile_settings.rs
-#: crates/gryt-core/src/rich_presence_page.rs
-#: crates/gryt-core/src/server_theme.rs
-#: crates/gryt-core/src/watched_programs.rs
-#: crates/gryt-desktop/src/accounts_menu.rs
-#: crates/gryt-desktop/src/display.rs
-#: crates/gryt-desktop/src/embeds.rs
-#: crates/gryt-desktop/src/friends.rs
-#: crates/gryt-desktop/src/readme.rs
-#: crates/gryt-desktop/src/server_details.rs
-#: crates/gryt-desktop/src/server_overview.rs
-#: crates/gryt-desktop/src/user_settings.rs
-#: crates/gryt-ffi/src/moderation_pages.rs
-msgid "Remove"
-msgstr "Fjern"
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Friends.kt
@@ -5583,6 +5730,16 @@ msgstr "Gjenopprettet"
 msgid "Restoring reconnects to every server."
 msgstr "Når du gjenoppretter, kobler Gryt til alle serverne på nytt."
 
+#. Android, iPhone, Everywhere, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
+#: android/app/src/main/kotlin/chat/gryt/app/You.kt
+#: apple/App/Gryt/Servers.swift
+#: apple/App/Gryt/You.swift
+#: crates/gryt-core/src/pairing_steps.rs
+#: crates/gryt-desktop/src/user_settings.rs
+msgid "Signed in"
+msgstr "Logget inn"
+
 #. Android, iPhone, Desktop, Phones
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
 #: apple/App/Gryt/ThemeMaker.swift
@@ -6967,29 +7124,11 @@ msgstr "Vis temaer i samtaler"
 msgid "Show the tour again"
 msgstr "Ta omvisningen på nytt"
 
-#. Android, iPhone, Desktop
-#: android/app/src/main/kotlin/chat/gryt/app/You.kt
-#: apple/App/Gryt/You.swift
-#: crates/gryt-desktop/src/account_menu.rs
-#: crates/gryt-desktop/src/accounts_menu.rs
-#: crates/gryt-desktop/src/user_settings.rs
-#: crates/gryt-desktop/src/you.rs
-msgid "Sign out"
-msgstr "Logg ut"
-
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/You.kt
 #: apple/App/Gryt/You.swift
 msgid "Sign out of your Gryt account?"
 msgstr "Logge ut av Gryt-kontoen din?"
-
-#. Android, iPhone, Everywhere, Desktop
-#: android/app/src/main/kotlin/chat/gryt/app/You.kt
-#: apple/App/Gryt/You.swift
-#: crates/gryt-core/src/pairing_steps.rs
-#: crates/gryt-desktop/src/user_settings.rs
-msgid "Signed in"
-msgstr "Logget inn"
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/You.kt
@@ -7119,6 +7258,12 @@ msgstr "Gryt sluttet å dele."
 #: apple/App/Broadcast/SampleHandler.swift
 msgid "Start the screen share from inside Gryt, in a voice channel."
 msgstr "Start skjermdelingen inne i Gryt, i en talekanal."
+
+#. iPhone, Desktop
+#: apple/App/Gryt/Accounts.swift
+#: crates/gryt-desktop/src/accounts_menu.rs
+msgid "Stay"
+msgstr "Bli"
 
 #. iPhone
 #: apple/App/Gryt/Attachments.swift
@@ -7380,6 +7525,55 @@ msgstr "Identitetstjenesten ga ikke noe sertifikat."
 #: crates/gryt-core/src/account_cert.rs
 msgid "The identity service's certificate couldn't be read."
 msgstr "Sertifikatet fra identitetstjenesten kunne ikke leses."
+
+#. Everywhere, Desktop
+#: crates/gryt-core/src/accounts.rs
+#: crates/gryt-core/src/discord_import.rs
+#: crates/gryt-core/src/settings_index_data.rs
+#: crates/gryt-core/src/user_settings.rs
+#: crates/gryt-desktop/src/member_card.rs
+msgid "Account"
+msgstr "Konto"
+
+#. Everywhere
+#: crates/gryt-core/src/accounts.rs
+msgid "Its servers and messages go from this PC. To read its private messages again you need another device with this account, or its 24 words."
+msgstr "Serverne og meldingene til kontoen forsvinner fra denne datamaskinen. Vil du lese de private meldingene igjen, trenger du enten en annen enhet med kontoen eller de 24 ordene."
+
+#. Everywhere
+#: crates/gryt-core/src/accounts.rs
+msgid "Its servers and messages go from this phone. To read its private messages again you need another device with this account, or its 24 words."
+msgstr "Serverne og meldingene til kontoen forsvinner fra denne telefonen. Vil du lese de private meldingene igjen, trenger du enten en annen enhet med kontoen eller de 24 ordene."
+
+#. Everywhere
+#: crates/gryt-core/src/accounts.rs
+msgid "Only on this PC"
+msgstr "Bare på denne datamaskinen"
+
+#. Everywhere
+#: crates/gryt-core/src/accounts.rs
+msgid "Only on this phone"
+msgstr "Bare på denne telefonen"
+
+#. Everywhere
+#: crates/gryt-core/src/accounts.rs
+msgid "Signed out"
+msgstr "Logget ut"
+
+#. Everywhere
+#: crates/gryt-core/src/accounts.rs
+msgid "This is your only account here."
+msgstr "Dette er den eneste kontoen din her."
+
+#. Everywhere
+#: crates/gryt-core/src/accounts.rs
+msgid "{name} is only on this PC. Without its 24 words, nobody can get it back."
+msgstr "{name} finnes bare på denne datamaskinen. Uten de 24 ordene kan ingen få kontoen tilbake."
+
+#. Everywhere
+#: crates/gryt-core/src/accounts.rs
+msgid "{name} is only on this phone. Without its 24 words, nobody can get it back."
+msgstr "{name} finnes bare på denne telefonen. Uten de 24 ordene kan ingen få kontoen tilbake."
 
 #. Everywhere
 #: crates/gryt-core/src/activity.rs
@@ -9061,14 +9255,6 @@ msgstr "Brukt før"
 msgid "This server's join request names a different server. Not signing in."
 msgstr "Forespørselen fra denne serveren oppgir en annen server. Du blir ikke logget inn."
 
-#. Everywhere, Desktop
-#: crates/gryt-core/src/channel_browser.rs
-#: crates/gryt-core/src/pairing.rs
-#: crates/gryt-desktop/src/accounts_menu.rs
-#: crates/gryt-desktop/src/discord_import.rs
-msgid "Continue"
-msgstr "Fortsett"
-
 #. Everywhere
 #: crates/gryt-core/src/channel_browser.rs
 msgid "Don't sign in to private accounts here, and don't type in passwords, codes, or card or bank details."
@@ -10197,15 +10383,6 @@ msgstr[1] "✓ {count} roller, med navn og farger. Folk får rollene sine når d
 #: crates/gryt-core/src/discord_import.rs
 msgid "A browser can only download pictures, videos and text from Discord, so PDFs, zips and similar need the Gryt desktop app."
 msgstr "En nettleser kan bare laste ned bilder, videoer og tekst fra Discord. PDF-er, zip-filer og lignende krever skrivebordsappen til Gryt."
-
-#. Everywhere, Desktop
-#: crates/gryt-core/src/discord_import.rs
-#: crates/gryt-core/src/settings_index_data.rs
-#: crates/gryt-core/src/user_settings.rs
-#: crates/gryt-desktop/src/accounts_menu.rs
-#: crates/gryt-desktop/src/member_card.rs
-msgid "Account"
-msgstr "Konto"
 
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
@@ -21702,8 +21879,9 @@ msgstr "Du er ikke logget inn lenger."
 msgid "Your session has expired. Sign in again on the Account page."
 msgstr "Økten din er utløpt. Logg inn igjen på siden «Konto»."
 
-#. Desktop
+#. Desktop, Phones
 #: crates/gryt-desktop/src/account.rs
+#: crates/gryt-ffi/src/account.rs
 msgid "{name} is already here."
 msgstr "{name} er allerede her."
 
@@ -21711,13 +21889,6 @@ msgstr "{name} er allerede her."
 #: crates/gryt-desktop/src/account_key.rs
 msgid "Type your 24 words first."
 msgstr "Skriv inn de 24 ordene dine først."
-
-#. Desktop
-#: crates/gryt-desktop/src/account_menu.rs
-#: crates/gryt-desktop/src/accounts_menu.rs
-#: crates/gryt-desktop/src/you.rs
-msgid "Sign in"
-msgstr "Logg inn"
 
 #. Desktop
 #: crates/gryt-desktop/src/account_menu.rs
@@ -21729,11 +21900,6 @@ msgstr "Nyheter"
 
 #. Desktop
 #: crates/gryt-desktop/src/accounts.rs
-msgid "Couldn't make the account: {why}"
-msgstr "Kunne ikke opprette kontoen: {why}"
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts.rs
 msgid "Couldn't remove all of it: {why}"
 msgstr "Kunne ikke fjerne alt: {why}"
 
@@ -21742,8 +21908,9 @@ msgstr "Kunne ikke fjerne alt: {why}"
 msgid "Couldn't restart Gryt."
 msgstr "Kunne ikke starte Gryt på nytt."
 
-#. Desktop
+#. Desktop, Phones
 #: crates/gryt-desktop/src/accounts.rs
+#: crates/gryt-ffi/src/accounts.rs
 msgid "Couldn't save your accounts: {why}"
 msgstr "Kunne ikke lagre kontoene dine: {why}"
 
@@ -21758,21 +21925,6 @@ msgid "That account isn't on this PC any more."
 msgstr "Den kontoen er ikke på denne datamaskinen lenger."
 
 #. Desktop
-#: crates/gryt-desktop/src/accounts.rs
-msgid "This is your only account here."
-msgstr "Dette er den eneste kontoen din her."
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-msgid "Add account"
-msgstr "Legg til konto"
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-msgid "Create account"
-msgstr "Opprett konto"
-
-#. Desktop
 #: crates/gryt-desktop/src/accounts_menu.rs
 msgid "Finish in your browser"
 msgstr "Fullfør i nettleseren"
@@ -21784,85 +21936,8 @@ msgstr "Gryt fortsetter her når du er logget inn."
 
 #. Desktop
 #: crates/gryt-desktop/src/accounts_menu.rs
-msgid "Its servers and messages go from this PC. To read its private messages again you need another device with this account, or its 24 words."
-msgstr "Serverne og meldingene til kontoen forsvinner fra denne datamaskinen. Vil du lese de private meldingene igjen, trenger du enten en annen enhet med kontoen eller de 24 ordene."
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-msgid "Leave and switch"
-msgstr "Forlat og bytt"
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-msgid "Leave the call?"
-msgstr "Forlate samtalen?"
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-msgid "More for {name}"
-msgstr "Mer for {name}"
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-msgid "Only on this PC"
-msgstr "Bare på denne datamaskinen"
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
 msgid "Remove from this PC"
 msgstr "Fjern fra denne datamaskinen"
-
-#. Desktop, Phones
-#: crates/gryt-desktop/src/accounts_menu.rs
-#: crates/gryt-ffi/src/moderation_pages.rs
-msgid "Remove {name}?"
-msgstr "Fjerne {name}?"
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-msgid "Show the words"
-msgstr "Vis ordene"
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-msgid "Signed out"
-msgstr "Logget ut"
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-msgid "Stay"
-msgstr "Bli"
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-#: crates/gryt-desktop/src/you.rs
-msgid "Switch account"
-msgstr "Bytt konto"
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-msgid "Switching to {name}…"
-msgstr "Bytter til {name} …"
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-msgid "Use without an account"
-msgstr "Bruk uten konto"
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-msgid "You leave the call when you switch to another account."
-msgstr "Du forlater samtalen når du bytter til en annen konto."
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-msgid "{name} is only on this PC. Without its 24 words, nobody can get it back."
-msgstr "{name} finnes bare på denne datamaskinen. Uten de 24 ordene kan ingen få kontoen tilbake."
-
-#. Desktop
-#: crates/gryt-desktop/src/accounts_menu.rs
-msgid "{name}, in use"
-msgstr "{name}, i bruk"
 
 #. Desktop
 #: crates/gryt-desktop/src/add_server.rs
@@ -27294,6 +27369,21 @@ msgstr "Kunne ikke hente nyhetene. Prøv igjen om litt."
 #: crates/gryt-ffi/src/account.rs
 msgid "Android phone"
 msgstr "Android-telefon"
+
+#. Phones
+#: crates/gryt-ffi/src/accounts.rs
+msgid "Couldn't read your accounts: {why}"
+msgstr "Kunne ikke lese kontoene dine: {why}"
+
+#. Phones
+#: crates/gryt-ffi/src/accounts.rs
+msgid "That account isn't on this phone any more."
+msgstr "Den kontoen er ikke på denne telefonen lenger."
+
+#. Phones
+#: crates/gryt-ffi/src/accounts.rs
+msgid "That isn't an account."
+msgstr "Det er ikke en konto."
 
 #. Phones
 #: crates/gryt-ffi/src/admin.rs
