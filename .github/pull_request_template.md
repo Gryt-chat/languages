@@ -27,9 +27,12 @@
 
 > _Write here. Words you went back and forth on, or texts you couldn't place. It shows a reviewer where to look._
 
-### How should we credit you?
+### Before you send it
 
-> _Your name, and whether we may show your GitHub picture. Add yourself to `languages.json` too. Thank you for helping!_
+- [ ] I've read [the guide](https://github.com/Gryt-chat/languages/blob/main/GUIDE.md)
+- [ ] There's only one language in here
+- [ ] Everything in {curly brackets} is still there
+- [ ] I've added my name to `languages.json`, so you can thank me in the readme (skip this if you'd rather not be there)
 
 ---
 
