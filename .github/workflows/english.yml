@@ -1,0 +1,25 @@
+name: Take in new English
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: english
+jobs:
+  english:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          curl -fsSL https://raw.githubusercontent.com/Gryt-chat/grytrs/main/crates/gryt-core/lang/gryt.pot -o "$RUNNER_TEMP/gryt.pot"
+          node sync.mjs "$RUNNER_TEMP/gryt.pot"
+          node check.mjs
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Take in the app's newest English"
+          git push

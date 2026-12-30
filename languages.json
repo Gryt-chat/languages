@@ -1,0 +1,5 @@
+[
+  { "code": "nb", "name": "Norsk bokmål", "inApp": false, "translators": [{ "name": "AI" }], "reviewers": [] },
+  { "code": "pt-BR", "name": "Português (Brasil)", "inApp": false, "translators": [], "reviewers": [] },
+  { "code": "zh-CN", "name": "简体中文", "inApp": false, "translators": [], "reviewers": [] }
+]
