@@ -17,13 +17,13 @@ const bubble = (x, y, w, hello, mine) => {
 };
 
 const languageCard = ({ name, english, hello, inApp }, percent) =>
-  card(400, 88, `${english}: ${percent}% translated${inApp ? ", in the app" : ""}`, [
-    bubble(16, 26, 72, hello, inApp),
-    text(104, 36, 16, "#e0e0e6", cut(name, 22), 'font-weight="600"'),
-    text(384, 36, 13, inApp ? "#93e0a7" : "#9a9ca3", inApp ? "In the app" : percent ? `${percent}%` : "Needs you", 'text-anchor="end"'),
-    text(104, 55, 13, "#9a9ca3", english),
-    `<rect x="104" y="66" width="280" height="6" rx="3" fill="#363c4a"/>`,
-    percent ? `<rect x="104" y="66" width="${Math.max(6, 2.8 * percent)}" height="6" rx="3" fill="#968ff8"/>` : "",
+  card(264, 60, `${english}: ${percent}% translated${inApp ? ", in the app" : ""}`, [
+    bubble(10, 12, 64, hello, inApp),
+    text(86, 23, 13, "#e0e0e6", cut(name, 18), 'font-weight="600"'),
+    text(86, 38, 11, "#9a9ca3", cut(english, 22)),
+    text(252, 38, 11, inApp ? "#93e0a7" : "#9a9ca3", `${percent}%`, 'text-anchor="end"'),
+    `<rect x="86" y="46" width="166" height="4" rx="2" fill="#363c4a"/>`,
+    percent ? `<rect x="86" y="46" width="${Math.max(4, 1.66 * percent)}" height="4" rx="2" fill="#968ff8"/>` : "",
   ]);
 
 async function face(login) {
@@ -34,29 +34,27 @@ async function face(login) {
 }
 
 const personCard = ({ name, did, hello }, picture) =>
-  card(400, 104, `${name}: ${did}`, [
-    `<clipPath id="c"><circle cx="44" cy="52" r="28"/></clipPath>`,
+  card(264, 68, `${name}: ${did}`, [
+    `<clipPath id="c"><circle cx="34" cy="34" r="22"/></clipPath>`,
     picture
-      ? `<image href="${picture}" x="16" y="24" width="56" height="56" clip-path="url(#c)"/>`
-      : `<circle cx="44" cy="52" r="28" fill="#363c4a"/>${text(44, 60, 22, "#e0e0e6", [...name][0].toUpperCase(), 'font-weight="600" text-anchor="middle"')}`,
-    text(88, 29, 15, "#e0e0e6", cut(name, 24), 'font-weight="600"'),
-    bubble(88, 37, Math.max(56, 32 + 11 * [...hello].length), hello, true),
-    text(88, 90, 12, "#9a9ca3", cut(did, 46)),
+      ? `<image href="${picture}" x="12" y="12" width="44" height="44" clip-path="url(#c)"/>`
+      : `<circle cx="34" cy="34" r="22" fill="#363c4a"/>${text(34, 40, 18, "#e0e0e6", [...name][0].toUpperCase(), 'font-weight="600" text-anchor="middle"')}`,
+    text(68, 31, 13, "#e0e0e6", cut(name, 13), 'font-weight="600"'),
+    text(68, 48, 11, "#9a9ca3", cut(did, 20)),
+    bubble(188, 16, 64, hello, true),
   ]);
 
-// Everybody once, with all they did. AI isn't thanked.
+// Everybody once, however much they did. AI isn't thanked.
 export function people(languages) {
   const all = new Map();
   for (const { english, hello, translators = [], reviewers = [] } of languages) {
-    for (const [verb, list] of [["Translated", translators], ["Reviewed", reviewers]]) {
-      for (const p of list.filter((p) => p.name !== "AI")) {
-        const id = (p.github ?? p.name).toLowerCase();
-        const who = all.get(id) ?? all.set(id, { name: p.name, github: p.github, hello, jobs: {} }).get(id);
-        (who.jobs[verb] ??= []).push(english);
-      }
+    for (const { name, github } of [...translators, ...reviewers].filter((p) => p.name !== "AI")) {
+      const id = (github ?? name).toLowerCase();
+      if (!all.has(id)) all.set(id, { name, github, hello, helped: new Set() });
+      all.get(id).helped.add(english);
     }
   }
-  return [...all.values()].map((p) => ({ ...p, did: Object.entries(p.jobs).map(([verb, what]) => `${verb} ${what.join(" and ")}`).join(", ").replace(/, \w/g, (s) => s.toLowerCase()) }));
+  return [...all.values()].map(({ helped, ...p }) => ({ ...p, did: helped.size > 1 ? `${helped.size} languages` : [...helped][0] }));
 }
 
 export async function draw(languages, percents) {
@@ -67,7 +65,7 @@ export async function draw(languages, percents) {
     if (svg) writeFileSync(new URL(file, dir), svg);
   };
   const image = (file, alt, link) => {
-    const img = `<img src="cards/${file}" width="400" alt="${safe(alt)}" />`;
+    const img = `<img src="cards/${file}" width="264" alt="${safe(alt)}" />`;
     return link ? `<a href="${link}">${img}</a>` : img;
   };
   const cards = languages.map((l, i) => {

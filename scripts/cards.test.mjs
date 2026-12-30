@@ -8,5 +8,5 @@ test("everybody is thanked once, and AI isn't", () => {
     { english: "Norwegian", hello: "Hei!", translators: [{ name: "AI" }], reviewers: [mira] },
     { english: "Danish", hello: "Hej!", translators: [mira] },
   ]);
-  assert.deepEqual(found.map((p) => [p.name, p.hello, p.did]), [["Mira", "Hei!", "Reviewed Norwegian, translated Danish"]]);
+  assert.deepEqual(found.map((p) => [p.name, p.hello, p.did]), [["Mira", "Hei!", "2 languages"]]);
 });

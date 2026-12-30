@@ -14,9 +14,9 @@
 
 <!-- languages -->
 
-<a href="nb.po"><img src="cards/nb.svg" width="400" alt="Norsk bokmål, 100% translated" /></a>
-<a href="pt-BR.po"><img src="cards/pt-BR.svg" width="400" alt="Português (Brasil), 0% translated" /></a>
-<a href="zh-CN.po"><img src="cards/zh-CN.svg" width="400" alt="简体中文, 0% translated" /></a>
+<a href="nb.po"><img src="cards/nb.svg" width="264" alt="Norsk bokmål, 100% translated" /></a>
+<a href="pt-BR.po"><img src="cards/pt-BR.svg" width="264" alt="Português (Brasil), 0% translated" /></a>
+<a href="zh-CN.po"><img src="cards/zh-CN.svg" width="264" alt="简体中文, 0% translated" /></a>
 
 <!-- /languages -->
 
