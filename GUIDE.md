@@ -153,9 +153,10 @@ Write what you'd say to a friend. Pick the way of saying "you" that chat apps us
 
 1. Open a pull request on GitHub. If you used the pencil, GitHub does that for you when you save.
 2. Add yourself to `translators` or `reviewers` for your language in `languages.json`, like `{ "name": "Mira", "github": "mira" }`. The readme then thanks you with your GitHub picture. Leave out `github` if you'd rather not have it there.
-3. Fill in the short form in the pull request: which language, which AI and model, and what you've read through.
-4. The first time, the check asks you to sign the [contributor agreement](https://github.com/Gryt-chat/.github/blob/main/CLA.md) by leaving a comment. Read it first: it hands the copyright in your translation to Gryt. You're still named as the translator.
-5. Another check looks for broken brackets, missing plural forms and hidden characters. It names the line if something's wrong.
+3. Start the title with the language's English name, like "German: first translation" or "German: corrections in chat".
+4. Fill in the short form in the pull request: which language, which AI and model, and what you've read through.
+5. The first time, the check asks you to sign the [contributor agreement](https://github.com/Gryt-chat/.github/blob/main/CLA.md) by leaving a comment. Read it first: it hands the copyright in your translation to Gryt. You're still named as the translator.
+6. Another check looks for broken brackets, missing plural forms, hidden characters and mistakes in `languages.json`. It also wants one language per pull request and a filled-in form. If something's wrong, it says what and where. Fix it, and it runs again by itself.
 
 You can run the same check yourself if you have [Node](https://nodejs.org) 22 or newer:
 

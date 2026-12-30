@@ -1,6 +1,7 @@
 name: Check
 on:
   pull_request:
+    types: [opened, synchronize, reopened, edited]
   push:
     branches: [main]
 permissions:
@@ -10,7 +11,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/check.mjs
+      - name: The texts and the list of languages
+        run: node scripts/check.mjs
+      - name: The checks themselves
+        if: always()
+        run: node --test
+      - name: One language, and the form filled in
+        # Only for people who send in a translation from their own copy.
+        if: always() && github.event.pull_request.head.repo.fork
+        env:
+          BODY: ${{ github.event.pull_request.body }}
+          TITLE: ${{ github.event.pull_request.title }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: node scripts/check-pr.mjs

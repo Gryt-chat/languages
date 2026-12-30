@@ -1,10 +1,15 @@
 #!/usr/bin/env node
 // node scripts/check.mjs [language] [--missing]
-import { broken, done, key, languages, parse, read } from "./po.mjs";
+import { readdirSync } from "node:fs";
+import { broken, done, key, languages, listed, parse, read } from "./po.mjs";
 
 const only = process.argv.slice(2).find((a) => !a.startsWith("--"));
 const english = new Map(parse(read("gryt.pot")).entries.map((e) => [key(e), e]));
 let problems = 0;
+const files = readdirSync(new URL("..", import.meta.url)).filter((f) => f.endsWith(".po")).map((f) => f.slice(0, -3));
+const wrong = listed(read("languages.json"), files);
+for (const what of wrong) console.error(process.env.GITHUB_ACTIONS ? `::error file=languages.json::${what}` : `languages.json: ${what}`);
+if (wrong.length) process.exit(1);
 for (const { code } of languages().filter((l) => !only || l.code === only)) {
   const file = `${code}.po`;
   const say = (line, what) => {
