@@ -26,6 +26,18 @@ const languageCard = ({ name, english, hello, inApp }, percent) =>
     percent ? `<rect x="86" y="46" width="${Math.max(4, 1.66 * percent)}" height="4" rx="2" fill="#968ff8"/>` : "",
   ]);
 
+// Others have said hello, and your bubble is still typing. Only the button is purple, so it's the one to press.
+const banner = (languages) =>
+  card(800, 180, "Want Gryt in your language? Help us out and start translating", [
+    text(32, 58, 30, "#e0e0e6", "Want Gryt in your language?", 'font-weight="700"'),
+    text(32, 88, 18, "#b4b6bd", "Help us out! Ten lines is a good start."),
+    `<rect x="32" y="110" width="200" height="42" rx="21" fill="#968ff8"/>`,
+    text(132, 137, 18, "#0c0a20", "Start translating", 'font-weight="600" text-anchor="middle"'),
+    ...languages.slice(0, 3).map((l, i) => bubble([568, 652, 568][i], [28, 28, 72][i], 76, l.hello, false)),
+    `<path d="M708 116H752a16 16 0 0 1 16 16v16a4 4 0 0 1 -4 4H708a16 16 0 0 1 -16 -16V132a16 16 0 0 1 16 -16z" fill="none" stroke="#968ff8" stroke-width="1.5" stroke-dasharray="4 4"/>`,
+    ...[718, 730, 742].map((x) => `<circle cx="${x}" cy="134" r="3" fill="#c3c1ff"/>`),
+  ]);
+
 async function face(login) {
   const answer = await fetch(`https://github.com/${login}.png?size=112`);
   const type = answer.headers.get("content-type")?.split(";")[0];
@@ -68,6 +80,7 @@ export async function draw(languages, percents) {
     const img = `<img src="cards/${file}" width="264" alt="${safe(alt)}" />`;
     return link ? `<a href="${link}">${img}</a>` : img;
   };
+  save("start.svg", banner(languages));
   const cards = languages.map((l, i) => {
     save(`${l.code}.svg`, languageCard(l, percents[i]));
     return image(`${l.code}.svg`, `${l.name}, ${percents[i]}% translated`, `${l.code}.po`);
@@ -82,5 +95,6 @@ export async function draw(languages, percents) {
     thanks.push(image(file, `${p.name}. ${p.did}.`, p.github && `https://github.com/${p.github}`));
   }
   for (const file of readdirSync(dir)) if (!keep.has(file)) rmSync(new URL(file, dir));
-  return { cards: cards.join("\n"), thanks: thanks.length ? `These people translated Gryt. Help out, and you're next.\n\n${thanks.join("\n")}` : "Nobody's here yet. Translate a language, or read one through, and the first spot is yours." };
+  const row = (all) => `<div align="center">\n${all.join("\n")}\n</div>`;
+  return { cards: row(cards), thanks: thanks.length ? `These people translated Gryt. Help out, and you're next.\n\n${row(thanks)}` : "Nobody's here yet. Translate a language, or read one through, and the first spot is yours." };
 }
