@@ -6,8 +6,11 @@ const font = `font-family="Lexend, -apple-system, 'Segoe UI', 'Noto Sans', 'Ping
 const safe = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.codePointAt(0)};`);
 const cut = (s, max) => ([...s].length > max ? `${[...s].slice(0, max - 1).join("")}…` : s);
 const text = (x, y, size, fill, s, more = "") => `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" ${more}>${safe(s)}</text>`;
+// Gryt's light colours, for the dark ones the cards are drawn in.
+const light = { "#1a1d24": "#f7f8fb", "#2b303d": "#cbcfda", "#363c4a": "#dadde6", "#e0e0e6": "#1f2129", "#9a9ca3": "#5b5d65", "#b4b6bd": "#5b5d65", "#93e0a7": "#006e27", "#c3c1ff": "#5246a7" };
+const style = `<style>@media (prefers-color-scheme: light) { ${Object.entries(light).map(([dark, day]) => `[fill="${dark}"] { fill: ${day} } [stroke="${dark}"] { stroke: ${day} }`).join(" ")} [stroke="#968ff8"] { stroke: #8179e0 } }</style>`;
 const card = (w, h, what, inside) =>
-  `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${safe(what)}" ${font}>\n<rect x=".5" y=".5" width="${w - 1}" height="${h - 1}" rx="16" fill="#1a1d24" stroke="#2b303d"/>\n${inside.join("\n")}\n</svg>\n`;
+  `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${safe(what)}" ${font}>\n${style}\n<rect x=".5" y=".5" width="${w - 1}" height="${h - 1}" rx="16" fill="#1a1d24" stroke="#2b303d"/>\n${inside.join("\n")}\n</svg>\n`;
 
 // The app's chat bubble. Purple, with its corner to the right, is one of your own.
 const bubble = (x, y, w, hello, mine) => {
