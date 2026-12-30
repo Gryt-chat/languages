@@ -34,6 +34,10 @@ export function parse(text) {
   return { header, forms: Number(/nplurals=(\d+)/.exec(header)?.[1] ?? 0), entries: entries.filter((e) => e.id) };
 }
 
+export const percent = (po, english) => {
+  const ready = new Set(po.entries.filter(done).map(key));
+  return Math.floor((english.filter((e) => ready.has(key(e))).length / english.length) * 100);
+};
 export const done = (e) => e.forms.length > 0 && e.forms.every(Boolean) && !e.notes.some((n) => /^#,.*fuzzy/.test(n));
 
 // A language with a 24-hour clock writes {hour24} where the English has {hour} and {ampm}.

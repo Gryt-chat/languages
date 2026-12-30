@@ -147,7 +147,7 @@ msgstr "Invitasjoner"
 #: apple/App/Gryt/Admin.swift
 #: crates/gryt-core/src/invites.rs
 msgid "Leave blank for random"
-msgstr "Tilfeldig hvis tomt"
+msgstr "Tomt gir tilfeldig kode"
 
 #. Android
 #: android/app/src/main/kotlin/chat/gryt/app/Admin.kt
@@ -1805,8 +1805,8 @@ msgstr[1] "{count} filer kunne ikke lastes ned, og det står i meldingene de hø
 #: apple/App/Gryt/DiscordImport.swift
 msgid "{count} file was too big for this server, and its message says so. Ask whoever runs it to raise the upload limit to at least {size} MB, then import the same package again."
 msgid_plural "{count} files were too big for this server, and their messages say so. Ask whoever runs it to raise the upload limit to at least {size} MB, then import the same package again."
-msgstr[0] "{count} fil var for stor for denne serveren, og det står i meldingen den hører til. Be den som driver serveren, om å øke opplastingsgrensen til minst {size} MB, og importer den samme pakken på nytt."
-msgstr[1] "{count} filer var for store for denne serveren, og det står i meldingene de hører til. Be den som driver serveren, om å øke opplastingsgrensen til minst {size} MB, og importer den samme pakken på nytt."
+msgstr[0] "{count} fil var for stor for denne serveren, og det står i meldingen den hører til. Be den som driver serveren, om å øke opplastingsgrensen til minst {size} MB, og importer den samme pakken på nytt."
+msgstr[1] "{count} filer var for store for denne serveren, og det står i meldingene de hører til. Be den som driver serveren, om å øke opplastingsgrensen til minst {size} MB, og importer den samme pakken på nytt."
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/DiscordImport.kt
@@ -2058,7 +2058,7 @@ msgstr "Handlinger"
 #: apple/App/Gryt/DmInfo.swift
 #: crates/gryt-desktop/src/discord_import.rs
 msgid "Add my side"
-msgstr "Legg til min side"
+msgstr "Legg til min halvdel"
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
@@ -3179,6 +3179,7 @@ msgstr "Kopiert"
 #: crates/gryt-core/src/card_editor.rs
 #: crates/gryt-core/src/discord_bridge.rs
 #: crates/gryt-core/src/owl_designer.rs
+#: crates/gryt-desktop/src/browser_tab_menu.rs
 #: crates/gryt-desktop/src/invite_card.rs
 #: crates/gryt-desktop/src/theme_card.rs
 msgid "Copy link"
@@ -3642,14 +3643,14 @@ msgstr "Legg til språk"
 #: apple/App/Gryt/LanguageAdd.swift
 #: crates/gryt-desktop/src/language_add.rs
 msgid "Be the one who translates it"
-msgstr "Bli den som oversetter det"
+msgstr "Vil du oversette det?"
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
 #: apple/App/Gryt/LanguageAdd.swift
 #: crates/gryt-desktop/src/language_add.rs
 msgid "Couldn't download it. Try again."
-msgstr "Fikk ikke lastet det ned. Prøv igjen."
+msgstr "Nedlastingen mislyktes. Prøv igjen."
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
@@ -3671,6 +3672,20 @@ msgstr "Last ned {language}, {size}"
 #: crates/gryt-desktop/src/language_add.rs
 msgid "Help translate Gryt"
 msgstr "Hjelp til med å oversette Gryt"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Help translate Gryt into {language}"
+msgstr "Hjelp til med å oversette Gryt til {language}"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Needs translators"
+msgstr "Trenger oversettere"
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
@@ -3705,14 +3720,21 @@ msgstr "Mangler språket ditt?"
 #: apple/App/Gryt/LanguageAdd.swift
 #: crates/gryt-desktop/src/language_add.rs
 msgid "{language} · In use"
-msgstr "{language} · I bruk"
+msgstr "{language} · i bruk"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "{language} · {percent}% translated"
+msgstr "{language} · {percent} % oversatt"
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
 #: apple/App/Gryt/LanguageAdd.swift
 #: crates/gryt-desktop/src/language_add.rs
 msgid "{percent}%"
-msgstr "{percent} %"
+msgstr "{percent} %"
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/LinkCards.kt
@@ -7885,7 +7907,7 @@ msgstr "Hør deg selv i høyttalerne eller hodetelefonene for å sjekke hva lydb
 #. Everywhere
 #: crates/gryt-core/src/audio_levels.rs
 msgid "Raw Input: {raw}% | Processed: {processed}%"
-msgstr "Ubehandlet: {raw} % | Behandlet: {processed} %"
+msgstr "Ubehandlet: {raw} % | Behandlet: {processed} %"
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/audio_levels.rs
@@ -8712,7 +8734,7 @@ msgstr "Harbourtown SMP"
 #. Everywhere
 #: crates/gryt-core/src/card_editor.rs
 msgid "Held at {percent}% so the small text on your card stays readable."
-msgstr "Begrenset til {percent} %, så den lille teksten på kortet ditt fortsatt kan leses."
+msgstr "Begrenset til {percent} %, så den lille teksten på kortet ditt fortsatt kan leses."
 
 #. Everywhere
 #: crates/gryt-core/src/card_editor.rs
@@ -9070,32 +9092,32 @@ msgstr "Den som driver serveren, kan se det du skriver, og det kan også den som
 #. Everywhere
 #: crates/gryt-core/src/channel_kind.rs
 msgid "128 kbps"
-msgstr "128 kbps"
+msgstr "128 kbps"
 
 #. Everywhere
 #: crates/gryt-core/src/channel_kind.rs
 msgid "256 kbps"
-msgstr "256 kbps"
+msgstr "256 kbps"
 
 #. Everywhere
 #: crates/gryt-core/src/channel_kind.rs
 msgid "32 kbps"
-msgstr "32 kbps"
+msgstr "32 kbps"
 
 #. Everywhere
 #: crates/gryt-core/src/channel_kind.rs
 msgid "510 kbps"
-msgstr "510 kbps"
+msgstr "510 kbps"
 
 #. Everywhere
 #: crates/gryt-core/src/channel_kind.rs
 msgid "64 kbps"
-msgstr "64 kbps"
+msgstr "64 kbps"
 
 #. Everywhere
 #: crates/gryt-core/src/channel_kind.rs
 msgid "96 kbps"
-msgstr "96 kbps"
+msgstr "96 kbps"
 
 #. Everywhere
 #: crates/gryt-core/src/channel_kind.rs
@@ -10195,7 +10217,7 @@ msgstr[1] "Alle meldingene er inne, og {count} filer også."
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
 msgid "Ask whoever runs this server to raise the upload limit to at least {mb} MB, then try again."
-msgstr "Be den som driver serveren, om å øke opplastingsgrensen til minst {mb} MB, og prøv igjen."
+msgstr "Be den som driver serveren, om å øke opplastingsgrensen til minst {mb} MB, og prøv igjen."
 
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
@@ -10305,7 +10327,7 @@ msgstr "Pakken din har bare det du selv skrev. {peer} ser meldingene dine komme 
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
 msgid "Raise this server’s upload limit to at least {mb} MB in Server settings, then try again."
-msgstr "Øk opplastingsgrensen til denne serveren til minst {mb} MB i serverinnstillingene, og prøv igjen."
+msgstr "Øk opplastingsgrensen til denne serveren til minst {mb} MB i serverinnstillingene, og prøv igjen."
 
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
@@ -11562,12 +11584,12 @@ msgstr "Lukk"
 #: crates/gryt-core/src/hosted_servers.rs
 #: crates/gryt-desktop/src/noise_model.rs
 msgid "Downloading… {percent}%"
-msgstr "Laster ned … {percent} %"
+msgstr "Laster ned … {percent} %"
 
 #. Everywhere
 #: crates/gryt-core/src/hosted_servers.rs
 msgid "Downloads {mb} MB"
-msgstr "Laster ned {mb} MB"
+msgstr "Laster ned {mb} MB"
 
 #. Everywhere
 #: crates/gryt-core/src/hosted_servers.rs
@@ -11800,7 +11822,7 @@ msgstr "Den serveren finnes ikke lenger"
 #. Everywhere
 #: crates/gryt-core/src/hosted_servers.rs
 msgid "The server needs {mb} MB of free space."
-msgstr "Serveren trenger {mb} MB ledig plass."
+msgstr "Serveren trenger {mb} MB ledig plass."
 
 #. Everywhere
 #: crates/gryt-core/src/hosted_servers.rs
@@ -12916,12 +12938,12 @@ msgstr "onsdag"
 #. Everywhere
 #: crates/gryt-core/src/lang/download.rs
 msgid "{size} KB"
-msgstr "{size} kB"
+msgstr "{size} kB"
 
 #. Everywhere
 #: crates/gryt-core/src/lang/download.rs
 msgid "{size} MB"
-msgstr "{size} MB"
+msgstr "{size} MB"
 
 #. Everywhere
 #: crates/gryt-core/src/links.rs
@@ -13641,17 +13663,17 @@ msgstr "Innloggingen stemte ikke med den appen startet. Prøv igjen."
 #. Everywhere
 #: crates/gryt-core/src/owl_designer.rs
 msgid "1024px, no transparency"
-msgstr "1024 px, ikke gjennomsiktig"
+msgstr "1024 px, ikke gjennomsiktig"
 
 #. Everywhere
 #: crates/gryt-core/src/owl_designer.rs
 msgid "1024px, smaller"
-msgstr "1024 px, mindre fil"
+msgstr "1024 px, mindre fil"
 
 #. Everywhere
 #: crates/gryt-core/src/owl_designer.rs
 msgid "1024px, transparent"
-msgstr "1024 px, gjennomsiktig"
+msgstr "1024 px, gjennomsiktig"
 
 #. Everywhere
 #: crates/gryt-core/src/owl_designer.rs
@@ -15679,7 +15701,7 @@ msgstr "Innstillingene for serveren din er her"
 #. Everywhere
 #: crates/gryt-core/src/picture_crop.rs
 msgid "Best at {width} × {height} px or bigger."
-msgstr "Best med {width} × {height} px eller større."
+msgstr "Best med {width} × {height} px eller større."
 
 #. Everywhere
 #: crates/gryt-core/src/picture_crop.rs
@@ -15729,7 +15751,7 @@ msgstr "Bildet har for mange piksler til å åpnes."
 #. Everywhere
 #: crates/gryt-core/src/picture_crop.rs
 msgid "That picture is too large (max 25 MB)."
-msgstr "Bildet er for stort (maks 25 MB)."
+msgstr "Bildet er for stort (maks 25 MB)."
 
 #. Everywhere
 #: crates/gryt-core/src/picture_crop.rs
@@ -15915,7 +15937,7 @@ msgstr "Alle servere"
 #. Everywhere
 #: crates/gryt-core/src/profile_settings.rs
 msgid "Avatar file too large (max 25MB)."
-msgstr "Profilbildet er for stort (maks 25 MB)."
+msgstr "Profilbildet er for stort (maks 25 MB)."
 
 #. Everywhere
 #: crates/gryt-core/src/profile_settings.rs
@@ -15941,7 +15963,7 @@ msgstr "Profilbildet er oppdatert"
 #. Everywhere
 #: crates/gryt-core/src/profile_settings.rs
 msgid "Best at 256 × 256 px or bigger."
-msgstr "Best med 256 × 256 px eller større."
+msgstr "Best med 256 × 256 px eller større."
 
 #. Everywhere
 #: crates/gryt-core/src/profile_settings.rs
@@ -17597,7 +17619,7 @@ msgstr "Kunne ikke lagre innstillingene."
 #. Everywhere
 #: crates/gryt-core/src/server_overview.rs
 msgid "File too large (max 25MB)."
-msgstr "Filen er for stor (maks 25 MB)."
+msgstr "Filen er for stor (maks 25 MB)."
 
 #. Everywhere
 #: crates/gryt-core/src/server_overview.rs
@@ -17627,7 +17649,7 @@ msgstr "Ikonet er fjernet"
 #. Everywhere
 #: crates/gryt-core/src/server_overview.rs
 msgid "Icon too large (max 25MB)."
-msgstr "Ikonet er for stort (maks 25 MB)."
+msgstr "Ikonet er for stort (maks 25 MB)."
 
 #. Everywhere
 #: crates/gryt-core/src/server_overview.rs
@@ -17753,7 +17775,7 @@ msgstr "Andre Gryt-servere laster dem ikke, så ingen kan bruke dem der. Folk ka
 #. Everywhere
 #: crates/gryt-core/src/server_overview.rs
 msgid "PNG, JPEG, WebP, GIF, AVIF, MP4 or WebM, up to 25 MB."
-msgstr "PNG, JPEG, WebP, GIF, AVIF, MP4 eller WebM, opptil 25 MB."
+msgstr "PNG, JPEG, WebP, GIF, AVIF, MP4 eller WebM, opptil 25 MB."
 
 #. Everywhere
 #: crates/gryt-core/src/server_overview.rs
@@ -18580,12 +18602,12 @@ msgstr "Hvor stor en emoji er når meldingen bare består av emojier."
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
 msgid "How large Gryt draws everything. Ctrl+Plus and Ctrl+Minus do the same, and Ctrl+0 puts it back to 100%."
-msgstr "Hvor stort Gryt tegner alt. Ctrl+Pluss og Ctrl+Minus gjør det samme, og Ctrl+0 setter det tilbake til 100 %."
+msgstr "Hvor stort Gryt tegner alt. Ctrl+Pluss og Ctrl+Minus gjør det samme, og Ctrl+0 setter det tilbake til 100 %."
 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
 msgid "How much data your voice uses on the experimental voice connection, 96 to 510 kbps. Shown with advanced settings when that connection is on."
-msgstr "Hvor mye data stemmen din bruker på den eksperimentelle taleforbindelsen, fra 96 til 510 kbps. Vises med avanserte innstillinger når den forbindelsen er på."
+msgstr "Hvor mye data stemmen din bruker på den eksperimentelle taleforbindelsen, fra 96 til 510 kbps. Vises med avanserte innstillinger når den forbindelsen er på."
 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18636,7 +18658,7 @@ msgstr "Last inn innhold fra lenker automatisk"
 #: crates/gryt-core/src/settings_index_data.rs
 #: crates/gryt-desktop/src/tile_picker.rs
 msgid "Lowest possible latency. Disables all audio processing, enables push-to-talk, caps bitrate at 128kbps (studio quality), and optimizes Opus packetization (10ms frames)."
-msgstr "Lavest mulig forsinkelse. Slår av all lydbehandling, slår på «Trykk for å snakke», begrenser bitraten til 128 kbps (studiokvalitet) og bruker korte Opus-pakker (10 ms)."
+msgstr "Lavest mulig forsinkelse. Slår av all lydbehandling, slår på «Trykk for å snakke», begrenser bitraten til 128 kbps (studiokvalitet) og bruker korte Opus-pakker (10 ms)."
 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18724,7 +18746,7 @@ msgstr "Avspillere fra blant annet YouTube, Spotify og Twitch, og bilder og vide
 #: crates/gryt-core/src/settings_index_data.rs
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Removes background noise before your voice is sent. It adds about 40 ms."
-msgstr "Fjerner bakgrunnsstøy før stemmen din sendes. Gir rundt 40 ms ekstra."
+msgstr "Fjerner bakgrunnsstøy før stemmen din sendes. Gir rundt 40 ms ekstra."
 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18951,7 +18973,7 @@ msgstr "Lydkvalitet"
 #: crates/gryt-core/src/settings_index_data.rs
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Volume of all incoming audio (100% = unchanged, 200% = 2x boost)"
-msgstr "Volum på all innkommende lyd (100 % = uendret, 200 % = dobbelt så høyt)"
+msgstr "Volum på all innkommende lyd (100 % = uendret, 200 % = dobbelt så høyt)"
 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18988,7 +19010,7 @@ msgstr "Visningsnavnet, profilbildet og identiteten din."
 #: crates/gryt-core/src/settings_index_data.rs
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Your microphone input level (100% = unchanged, 200% = 2x boost). At 100%, with no processing and no gate, your microphone skips processing entirely."
-msgstr "Nivået fra mikrofonen din (100 % = uendret, 200 % = dobbelt så høyt). På 100 %, uten behandling og støysperre, sendes lyden fra mikrofonen helt ubehandlet."
+msgstr "Nivået fra mikrofonen din (100 % = uendret, 200 % = dobbelt så høyt). På 100 %, uten behandling og støysperre, sendes lyden fra mikrofonen helt ubehandlet."
 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
@@ -19280,17 +19302,17 @@ msgstr "1 år"
 #. Everywhere
 #: crates/gryt-core/src/storage.rs
 msgid "10 MB"
-msgstr "10 MB"
+msgstr "10 MB"
 
 #. Everywhere
 #: crates/gryt-core/src/storage.rs
 msgid "200 MB"
-msgstr "200 MB"
+msgstr "200 MB"
 
 #. Everywhere
 #: crates/gryt-core/src/storage.rs
 msgid "50 MB"
-msgstr "50 MB"
+msgstr "50 MB"
 
 #. Everywhere
 #: crates/gryt-core/src/storage.rs
@@ -19535,7 +19557,7 @@ msgstr "{size}. Filene blir borte for alle, og meldingene viser at de er slettet
 #. Everywhere
 #: crates/gryt-core/src/storage.rs
 msgid "{used} / {limit} GB"
-msgstr "{used} / {limit} GB"
+msgstr "{used} / {limit} GB"
 
 #. Everywhere
 #: crates/gryt-core/src/storage.rs
@@ -19609,12 +19631,12 @@ msgstr "full"
 #. Everywhere
 #: crates/gryt-core/src/stream_quality.rs
 msgid "{size}, {fps} fps"
-msgstr "{size}, {fps} fps"
+msgstr "{size}, {fps} fps"
 
 #. Everywhere
 #: crates/gryt-core/src/stream_quality.rs
 msgid "{width}×{height}, {fps} fps"
-msgstr "{width}×{height}, {fps} fps"
+msgstr "{width}×{height}, {fps} fps"
 
 #. Everywhere
 #: crates/gryt-core/src/templates.rs
@@ -20150,7 +20172,7 @@ msgstr "{failing} av {total}"
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
 msgid "{ms}ms"
-msgstr "{ms} ms"
+msgstr "{ms} ms"
 
 #. Everywhere
 #: crates/gryt-core/src/theme/fonts.rs
@@ -22092,12 +22114,12 @@ msgstr "Best kvalitet"
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Best quality · about 40 ms"
-msgstr "Best kvalitet · rundt 40 ms"
+msgstr "Best kvalitet · rundt 40 ms"
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Compression amount: {percent}%"
-msgstr "Komprimering: {percent} %"
+msgstr "Komprimering: {percent} %"
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
@@ -22112,7 +22134,7 @@ msgstr "Enheter"
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "During calls, Gryt keeps the output you picked above to itself. Delay can drop from 10 ms to 3 ms. Pick your headset's chat output and leave game sound on another. A system default is never taken."
-msgstr "I samtaler har Gryt utgangen du valgte over, for seg selv. Forsinkelsen kan gå ned fra 10 ms til 3 ms. Velg chat-utgangen på hodesettet, og la spillyden gå til en annen. Gryt tar aldri over standardenheten i systemet."
+msgstr "I samtaler har Gryt utgangen du valgte over, for seg selv. Forsinkelsen kan gå ned fra 10 ms til 3 ms. Velg chat-utgangen på hodesettet, og la spillyden gå til en annen. Gryt tar aldri over standardenheten i systemet."
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
@@ -22122,7 +22144,7 @@ msgstr "I samtaler kan ingen andre apper bruke mikrofonen du valgte over, så ta
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Everything off, push to talk, and your voice sent in 10 ms pieces. The lowest delay Gryt has."
-msgstr "Alt av, men «Trykk for å snakke» på. Stemmen din sendes i biter på 10 ms. Det er den laveste forsinkelsen Gryt har."
+msgstr "Alt av, men «Trykk for å snakke» på. Stemmen din sendes i biter på 10 ms. Det er den laveste forsinkelsen Gryt har."
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
@@ -22152,12 +22174,12 @@ msgstr "Lav forsinkelse · ingen behandling"
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Microphone volume: {percent}%"
-msgstr "Mikrofonvolum: {percent} %"
+msgstr "Mikrofonvolum: {percent} %"
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Noise gate: {percent}%"
-msgstr "Støysperre: {percent} %"
+msgstr "Støysperre: {percent} %"
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
@@ -22167,12 +22189,12 @@ msgstr "Støydemping er på – bakgrunnsstøy filtreres bort"
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Noise suppression, auto gain and the compressor are on. Noise suppression adds about 40 ms before your voice is sent."
-msgstr "Støydemping, automatisk volum og kompressoren er på. Støydempingen gir rundt 40 ms ekstra før stemmen din sendes."
+msgstr "Støydemping, automatisk volum og kompressoren er på. Støydempingen gir rundt 40 ms ekstra før stemmen din sendes."
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Noise suppression, auto gain and the compressor off, the gate at 0 and volume at 100%, so your microphone skips processing entirely. With voice activity your mic is always open; push to talk below keeps it closed until you hold the key."
-msgstr "Støydemping, automatisk volum og kompressoren er av, støysperren står på 0 og volumet på 100 %, så lyden fra mikrofonen sendes helt ubehandlet. Med «Taleaktivering» er mikrofonen alltid åpen. Med «Trykk for å snakke» nedenfor er den lukket til du holder inne tasten."
+msgstr "Støydemping, automatisk volum og kompressoren er av, støysperren står på 0 og volumet på 100 %, så lyden fra mikrofonen sendes helt ubehandlet. Med «Taleaktivering» er mikrofonen alltid åpen. Med «Trykk for å snakke» nedenfor er den lukket til du holder inne tasten."
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
@@ -22182,7 +22204,7 @@ msgstr "Utgang"
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Output volume: {percent}%"
-msgstr "Lydvolum: {percent} %"
+msgstr "Lydvolum: {percent} %"
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
@@ -22192,7 +22214,7 @@ msgstr "Oppdater enhetslisten"
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Release: {ms} ms"
-msgstr "Slipptid: {ms} ms"
+msgstr "Slipptid: {ms} ms"
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
@@ -22207,7 +22229,7 @@ msgstr "Velg lydutgang"
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Target level: {db} dB"
-msgstr "Målnivå: {db} dB"
+msgstr "Målnivå: {db} dB"
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
@@ -22301,6 +22323,7 @@ msgstr "Åpne lenken i en ny fane"
 
 #. Desktop
 #: crates/gryt-desktop/src/browser_page_menu.rs
+#: crates/gryt-desktop/src/browser_tab_menu.rs
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "Reload"
 msgstr "Last inn på nytt"
@@ -22316,6 +22339,44 @@ msgstr "Søk på Google etter «{text}»"
 #: crates/gryt-desktop/src/emote_import.rs
 msgid "Select all"
 msgstr "Velg alle"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+msgid "Close other tabs"
+msgstr "Lukk de andre fanene"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Close tab"
+msgstr "Lukk fanen"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+msgid "Close tabs to the right"
+msgstr "Lukk fanene til høyre"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+msgid "Duplicate"
+msgstr "Dupliser"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Mute this tab"
+msgstr "Demp fanen"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+msgid "Reopen closed tab"
+msgstr "Åpne lukket fane på nytt"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Unmute this tab"
+msgstr "Slå på lyden i fanen"
 
 #. Desktop
 #: crates/gryt-desktop/src/browser_tile.rs
@@ -22422,17 +22483,17 @@ msgstr "Kamerabildet beskjæres for å passe i ruten, så et ansikt langt ute p�
 #. Desktop
 #: crates/gryt-desktop/src/camera_settings.rs
 msgid "Damping: {percent}%"
-msgstr "Demping: {percent} %"
+msgstr "Demping: {percent} %"
 
 #. Desktop
 #: crates/gryt-desktop/src/camera_settings.rs
 msgid "Damping: {percent}%, overshoots a little"
-msgstr "Demping: {percent} %, går litt for langt"
+msgstr "Demping: {percent} %, går litt for langt"
 
 #. Desktop
 #: crates/gryt-desktop/src/camera_settings.rs
 msgid "Deadzone: {percent}% of the frame"
-msgstr "Dødsone: {percent} % av bildet"
+msgstr "Dødsone: {percent} % av bildet"
 
 #. Desktop
 #: crates/gryt-desktop/src/camera_settings.rs
@@ -22482,7 +22543,7 @@ msgstr "Styrken sier hvor langt mot ansiktet ditt utsnittet flyttes. Dødsonen e
 #. Desktop
 #: crates/gryt-desktop/src/camera_settings.rs
 msgid "Strength: {percent}%"
-msgstr "Styrke: {percent} %"
+msgstr "Styrke: {percent} %"
 
 #. Desktop
 #: crates/gryt-desktop/src/camera_settings.rs
@@ -22676,7 +22737,7 @@ msgstr "Andre farge"
 #. Desktop
 #: crates/gryt-desktop/src/channel_look.rs
 msgid "Shade {percent}%"
-msgstr "Mørklegging {percent} %"
+msgstr "Mørklegging {percent} %"
 
 #. Desktop, Phones
 #: crates/gryt-desktop/src/channel_look.rs
@@ -23024,7 +23085,7 @@ msgstr "Redigerte meldinger kan ha høyst 4 000 tegn."
 #. Desktop
 #: crates/gryt-desktop/src/composer.rs
 msgid "File \"{file}\" is too large. Max file size is {max} MB."
-msgstr "Filen «{file}» er for stor. Største filstørrelse er {max} MB."
+msgstr "Filen «{file}» er for stor. Største filstørrelse er {max} MB."
 
 #. Desktop
 #: crates/gryt-desktop/src/composer.rs
@@ -23350,7 +23411,7 @@ msgstr "Dekkevne for bildet"
 #. Desktop
 #: crates/gryt-desktop/src/display.rs
 msgid "Preview text at {font}px"
-msgstr "Eksempeltekst i {font} px"
+msgstr "Eksempeltekst i {font} px"
 
 #. Desktop
 #: crates/gryt-desktop/src/display.rs
@@ -23360,7 +23421,7 @@ msgstr "Forhåndsvisning:"
 #. Desktop
 #: crates/gryt-desktop/src/display.rs
 msgid "Reset to 100%"
-msgstr "Tilbake til 100 %"
+msgstr "Tilbake til 100 %"
 
 #. Desktop
 #: crates/gryt-desktop/src/dm_list.rs
@@ -23402,7 +23463,7 @@ msgstr "Gjør bakgrunnen mørkere"
 #. Desktop
 #: crates/gryt-desktop/src/dm_theme_custom.rs
 msgid "Held at {percent}% so small text stays readable."
-msgstr "Begrenset til {percent} %, så liten tekst fortsatt kan leses."
+msgstr "Begrenset til {percent} %, så liten tekst fortsatt kan leses."
 
 #. Desktop
 #: crates/gryt-desktop/src/dm_theme_custom.rs
@@ -23598,12 +23659,12 @@ msgstr "svarte ikke i tide"
 #. Desktop
 #: crates/gryt-desktop/src/doctor.rs
 msgid "{address} — {ms} ms"
-msgstr "{address} – {ms} ms"
+msgstr "{address} – {ms} ms"
 
 #. Desktop
 #: crates/gryt-desktop/src/doctor.rs
 msgid "{host} answered in {ms} ms"
-msgstr "{host} svarte på {ms} ms"
+msgstr "{host} svarte på {ms} ms"
 
 #. Desktop
 #: crates/gryt-desktop/src/doctor.rs
@@ -23618,7 +23679,7 @@ msgstr "{host} {why}. Både chatten og det å bli med på serveren går via denn
 #. Desktop
 #: crates/gryt-desktop/src/doctor.rs
 msgid "{url} accepted a connection in {ms} ms"
-msgstr "{url} godtok en tilkobling på {ms} ms"
+msgstr "{url} godtok en tilkobling på {ms} ms"
 
 #. Desktop
 #: crates/gryt-desktop/src/doctor.rs
@@ -23733,8 +23794,8 @@ msgstr "Last opp nye emojier"
 #: crates/gryt-desktop/src/emoji_upload.rs
 msgid "{count} too large (>{max} MB)"
 msgid_plural "{count} too large (>{max} MB)"
-msgstr[0] "{count} er for stor (over {max} MB)"
-msgstr[1] "{count} er for store (over {max} MB)"
+msgstr[0] "{count} er for stor (over {max} MB)"
+msgstr[1] "{count} er for store (over {max} MB)"
 
 #. Desktop
 #: crates/gryt-desktop/src/emoji_upload.rs
@@ -24155,7 +24216,7 @@ msgstr "Nettverk"
 #. Desktop
 #: crates/gryt-desktop/src/latency_panel.rs
 msgid "Network {ms}ms"
-msgstr "Nettverk {ms} ms"
+msgstr "Nettverk {ms} ms"
 
 #. Desktop
 #: crates/gryt-desktop/src/latency_panel.rs
@@ -24782,7 +24843,7 @@ msgstr "den andre"
 #. Desktop
 #: crates/gryt-desktop/src/noise_model.rs
 msgid "Install ({mb} MB)"
-msgstr "Installer ({mb} MB)"
+msgstr "Installer ({mb} MB)"
 
 #. Desktop
 #: crates/gryt-desktop/src/noise_model.rs
@@ -25467,7 +25528,7 @@ msgstr "Spillmodus"
 #. Desktop
 #: crates/gryt-desktop/src/screen_share_settings.rs
 msgid "Gives fast-moving content like games 50% more bitrate, so motion stays smooth."
-msgstr "Gir innhold med mye fart, som spill, 50 % høyere bitrate, så bevegelsene holder seg jevne."
+msgstr "Gir innhold med mye fart, som spill, 50 % høyere bitrate, så bevegelsene holder seg jevne."
 
 #. Desktop
 #: crates/gryt-desktop/src/screen_share_settings.rs
@@ -25502,17 +25563,17 @@ msgstr "Gir deg høye bildefrekvenser (144 og 165 bilder i sekundet) når du del
 #. Desktop
 #: crates/gryt-desktop/src/screen_share_settings.rs
 msgid "{fps} FPS"
-msgstr "{fps} fps"
+msgstr "{fps} fps"
 
 #. Desktop
 #: crates/gryt-desktop/src/screen_share_settings.rs
 msgid "{fps} FPS (Native)"
-msgstr "{fps} fps (opprinnelig)"
+msgstr "{fps} fps (opprinnelig)"
 
 #. Desktop
 #: crates/gryt-desktop/src/screen_share_settings.rs
 msgid "{mbps} Mbps"
-msgstr "{mbps} Mbps"
+msgstr "{mbps} Mbps"
 
 #. Desktop
 #: crates/gryt-desktop/src/sealed_files.rs
@@ -25888,7 +25949,7 @@ msgstr "Systeminnstillinger → Personvern og sikkerhet → Skjermopptak"
 #. Desktop
 #: crates/gryt-desktop/src/share_ui.rs
 msgid "Use {height}p at {fps} fps"
-msgstr "Bruk {height}p med {fps} fps"
+msgstr "Bruk {height}p med {fps} fps"
 
 #. Desktop
 #: crates/gryt-desktop/src/share_ui.rs
@@ -25935,11 +25996,6 @@ msgstr "Kan ikke bli med i nettlesere"
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "Clear browsing data"
 msgstr "Slett nettleserdata"
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
-msgid "Close tab"
-msgstr "Lukk fanen"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -25995,11 +26051,6 @@ msgstr "Hører på"
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "Minimise and keep listening"
 msgstr "Minimer og hør videre"
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
-msgid "Mute this tab"
-msgstr "Demp fanen"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26105,11 +26156,6 @@ msgstr "Den delte nettleseren er borte."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Unmute this tab"
-msgstr "Slå på lyden i fanen"
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Who can use it"
 msgstr "Hvem kan bruke den"
 
@@ -26168,12 +26214,7 @@ msgstr "{name} er her"
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "{name} is over 100 MB."
-msgstr "{name} er på over 100 MB."
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
-msgid "{name} opened this"
-msgstr "{name} åpnet denne"
+msgstr "{name} er på over 100 MB."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26244,7 +26285,7 @@ msgstr "Utseende"
 #: crates/gryt-desktop/src/sidebar_edit.rs
 #: crates/gryt-ffi/src/channels.rs
 msgid "Lowest latency: PTT, no noise suppression, 128 kbps bitrate, 10ms Opus"
-msgstr "Lavest forsinkelse: «Trykk for å snakke», ingen støydemping, bitrate på 128 kbps, Opus på 10 ms"
+msgstr "Lavest forsinkelse: «Trykk for å snakke», ingen støydemping, bitrate på 128 kbps, Opus på 10 ms"
 
 #. Desktop, Phones
 #: crates/gryt-desktop/src/sidebar_edit.rs
@@ -26344,12 +26385,12 @@ msgstr "Filen er for stor"
 #. Desktop
 #: crates/gryt-desktop/src/sound_settings.rs
 msgid "Please choose a file smaller than 1MB. Your file: {size}MB"
-msgstr "Velg en fil som er mindre enn 1 MB. Filen din er på {size} MB"
+msgstr "Velg en fil som er mindre enn 1 MB. Filen din er på {size} MB"
 
 #. Desktop
 #: crates/gryt-desktop/src/sound_settings.rs
 msgid "Reset to default ({percent}%)"
-msgstr "Tilbakestill til standard ({percent} %)"
+msgstr "Tilbakestill til standard ({percent} %)"
 
 #. Desktop
 #: crates/gryt-desktop/src/sound_settings.rs
@@ -26616,7 +26657,7 @@ msgstr "Laster eldre svar …"
 #. Desktop
 #: crates/gryt-desktop/src/tile_picker.rs
 msgid "Active — noise suppression off, noise gate bypassed, PTT enabled, 128kbps cap, ptime=10ms"
-msgstr "Aktiv – støydemping av, støysperre av, «Trykk for å snakke» på, maks 128 kbps, ptime=10ms"
+msgstr "Aktiv – støydemping av, støysperre av, «Trykk for å snakke» på, maks 128 kbps, ptime=10ms"
 
 #. Desktop
 #: crates/gryt-desktop/src/tile_picker.rs
@@ -27217,7 +27258,7 @@ msgstr "Tekstchatten i {channel}"
 #. Desktop
 #: crates/gryt-desktop/src/voice_view.rs
 msgid "{fps} fps"
-msgstr "{fps} fps"
+msgstr "{fps} fps"
 
 #. Desktop
 #: crates/gryt-desktop/src/voice_view.rs
@@ -27855,8 +27896,8 @@ msgstr "Den dukker opp her når serveren har gjort den klar."
 #: crates/gryt-ffi/src/server_editors.rs
 msgid "Left out {count} that isn’t a picture up to 5 MB."
 msgid_plural "Left out {count} that aren’t a picture up to 5 MB."
-msgstr[0] "{count} ble ikke tatt med, fordi den ikke er et bilde på opptil 5 MB."
-msgstr[1] "{count} ble ikke tatt med, fordi de ikke er bilder på opptil 5 MB."
+msgstr[0] "{count} ble ikke tatt med, fordi den ikke er et bilde på opptil 5 MB."
+msgstr[1] "{count} ble ikke tatt med, fordi de ikke er bilder på opptil 5 MB."
 
 #. Phones
 #: crates/gryt-ffi/src/server_editors.rs
@@ -27911,7 +27952,7 @@ msgstr "Banneret dekker fargen. Fjern banneret hvis du vil velge en."
 #. Phones
 #: crates/gryt-ffi/src/server_editors.rs
 msgid "There were no pictures in that. Emoji can be PNG, JPEG, GIF, WebP or AVIF, up to 5 MB."
-msgstr "Fant ingen bilder der. Emojier kan være PNG, JPEG, GIF, WebP eller AVIF, opptil 5 MB."
+msgstr "Fant ingen bilder der. Emojier kan være PNG, JPEG, GIF, WebP eller AVIF, opptil 5 MB."
 
 #. Phones
 #: crates/gryt-ffi/src/server_editors.rs
@@ -28254,7 +28295,7 @@ msgstr "Ingen database."
 #: crates/gryt-server/src/backgrounds.rs
 msgctxt "server"
 msgid "No pictures found. Backgrounds can be PNG, JPEG, WebP or AVIF, up to 10 MB each."
-msgstr "Fant ingen bilder. Bakgrunner kan være PNG, JPEG, WebP eller AVIF, opptil 10 MB hver."
+msgstr "Fant ingen bilder. Bakgrunner kan være PNG, JPEG, WebP eller AVIF, opptil 10 MB hver."
 
 #. Server
 #: crates/gryt-server/src/backgrounds.rs
@@ -29563,7 +29604,7 @@ msgstr "Forespørselen finnes ikke."
 #: crates/gryt-server/src/json_body.rs
 msgctxt "server"
 msgid "The body is too large. The limit is {round} KB."
-msgstr "Innholdet er for stort. Grensen er {round} kB."
+msgstr "Innholdet er for stort. Grensen er {round} kB."
 
 #. Server
 #: crates/gryt-server/src/json_body.rs
@@ -29730,14 +29771,14 @@ msgstr "Fant ikke vedlegget: {id}"
 #: crates/gryt-server/src/mls.rs
 msgctxt "server"
 msgid "Each KeyPackage has to be binary and under 16 kB."
-msgstr "Hver KeyPackage må være binær og under 16 kB."
+msgstr "Hver KeyPackage må være binær og under 16 kB."
 
 #. Server
 #: crates/gryt-server/src/mls.rs
 #: crates/gryt-server/src/send.rs
 msgctxt "server"
 msgid "File \"{name}\" is too large. Max {size}MB."
-msgstr "Filen «{name}» er for stor. Maks {size} MB."
+msgstr "Filen «{name}» er for stor. Maks {size} MB."
 
 #. Server
 #: crates/gryt-server/src/mls.rs
@@ -30514,7 +30555,7 @@ msgstr "Serveren har ikke noe ikon"
 #: crates/gryt-server/src/server_icon.rs
 msgctxt "server"
 msgid "This icon has {frames} frames and the limit is {max} — about {size} seconds at 60fps. Shorten it or lower its frame rate and upload it again."
-msgstr "Ikonet har {frames} bilder, og grensen er {max}, altså rundt {size} sekunder i 60 fps. Gjør det kortere eller senk bildefrekvensen, og last det opp på nytt."
+msgstr "Ikonet har {frames} bilder, og grensen er {max}, altså rundt {size} sekunder i 60 fps. Gjør det kortere eller senk bildefrekvensen, og last det opp på nytt."
 
 #. Server
 #: crates/gryt-server/src/server_icon.rs
@@ -30598,7 +30639,7 @@ msgstr "SVG-filen mangler viewBox eller størrelse, så det er ikke sikkert den 
 #: crates/gryt-server/src/svg_sanitize.rs
 msgctxt "server"
 msgid "That SVG is too large (max {size}KB)."
-msgstr "SVG-filen er for stor (maks {size} kB)."
+msgstr "SVG-filen er for stor (maks {size} kB)."
 
 #. Server
 #: crates/gryt-server/src/svg_sanitize.rs
@@ -30676,13 +30717,13 @@ msgstr "Filen er for stor."
 #: crates/gryt-server/src/upload_post.rs
 msgctxt "server"
 msgid "File too large. Max {megabytes}MB."
-msgstr "Filen er for stor. Maks {megabytes} MB."
+msgstr "Filen er for stor. Maks {megabytes} MB."
 
 #. Server
 #: crates/gryt-server/src/upload_post.rs
 msgctxt "server"
 msgid "Images are capped at {size}MB so they can be checked before they are stored."
-msgstr "Bilder kan være på høyst {size} MB, så de kan sjekkes før de lagres."
+msgstr "Bilder kan være på høyst {size} MB, så de kan sjekkes før de lagres."
 
 #. Server
 #: crates/gryt-server/src/upload_post.rs
@@ -30712,7 +30753,7 @@ msgstr "Bildebehandlingen tok for lang tid."
 #: crates/gryt-server/src/upload_post.rs
 msgctxt "server"
 msgid "This file would take the server past its {size} GB of storage. Delete old files, or ask the owner to upgrade."
-msgstr "Med denne filen går serveren over lagringsplassen på {size} GB. Slett gamle filer, eller be eieren om å oppgradere."
+msgstr "Med denne filen går serveren over lagringsplassen på {size} GB. Slett gamle filer, eller be eieren om å oppgradere."
 
 #. Server
 #: crates/gryt-server/src/upload_post.rs
@@ -30730,7 +30771,7 @@ msgstr "Kunne ikke lese bildet."
 #: crates/gryt-server/src/upload_post.rs
 msgctxt "server"
 msgid "This server has used all of its {size} GB of storage. Delete old files, or ask the owner to upgrade."
-msgstr "Denne serveren har brukt opp lagringsplassen på {size} GB. Slett gamle filer, eller be eieren om å oppgradere."
+msgstr "Denne serveren har brukt opp lagringsplassen på {size} GB. Slett gamle filer, eller be eieren om å oppgradere."
 
 #. Server
 #: crates/gryt-server/src/upload_post.rs

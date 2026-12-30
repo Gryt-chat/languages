@@ -2,7 +2,7 @@
 // Brings every language up to date with the English and the pictures in the README. node scripts/sync.mjs [new gryt.pot]
 import { copyFileSync, writeFileSync } from "node:fs";
 import { draw } from "./cards.mjs";
-import { done, key, languages, parse, read } from "./po.mjs";
+import { key, languages, parse, percent, read } from "./po.mjs";
 
 if (process.argv[2]) copyFileSync(process.argv[2], new URL("../gryt.pot", import.meta.url));
 const english = parse(read("gryt.pot")).entries;
@@ -20,8 +20,7 @@ const percents = languages().map(({ code }) => {
     return [...above.slice(0, at), ...notes, ...above.slice(at), ...strings].join("\n");
   });
   writeFileSync(new URL(`../${code}.po`, import.meta.url), `${[po.header, ...blocks].join("\n\n")}\n`);
-  const ready = english.filter((e) => mine.has(key(e)) && done(mine.get(key(e)))).length;
-  return Math.floor((ready / english.length) * 100);
+  return percent(parse(read(`${code}.po`)), english);
 });
 const { cards, thanks } = await draw(languages(), percents);
 const put = (readme, name, what) => readme.replace(new RegExp(`(<!-- ${name} -->\\n)[^]*(<!-- /${name} -->)`), (_, a, b) => `${a}\n${what}\n\n${b}`);
