@@ -1,5 +1,5 @@
 [
-  { "code": "nb", "name": "Norsk bokmål", "english": "Norwegian", "hello": "Hei!", "inApp": true, "translators": [{ "name": "AI" }], "reviewers": [] },
+  { "code": "nb", "name": "Norsk bokmål", "english": "Norwegian", "hello": "Hei!", "inApp": true, "translators": [{ "name": "Sivert", "github": "sivert-io" }, { "name": "AI" }], "reviewers": [] },
   { "code": "pt-BR", "name": "Português (Brasil)", "english": "Brazilian Portuguese", "hello": "Oi!", "inApp": false, "translators": [], "reviewers": [] },
   { "code": "zh-CN", "name": "简体中文", "english": "Simplified Chinese", "hello": "你好！", "inApp": false, "translators": [], "reviewers": [] }
 ]

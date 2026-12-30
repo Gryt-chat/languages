@@ -51,7 +51,11 @@ You become a contributor, and we thank you right here next to the translators. [
 
 <!-- thanks -->
 
-Nobody's here yet. Translate a language, or read one through, and the first spot is yours.
+These people translated Gryt. Help out, and you're next.
+
+<div align="center">
+<a href="https://github.com/sivert-io"><img src="cards/by-sivert-io.svg" width="264" alt="Sivert. Norwegian." /></a>
+</div>
 
 <!-- /thanks -->
 
