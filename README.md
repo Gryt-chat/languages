@@ -3,7 +3,6 @@
   <h1>Gryt languages</h1>
   <p>The texts in <a href="https://github.com/Gryt-chat/gryt">Gryt</a>, in every language people have helped with.<br />One file covers Windows, Mac, Linux, iPhone and Android.</p>
   <p>
-    <a href="GUIDE.md"><img src="https://img.shields.io/badge/guide-start%20translating-968FF8?style=flat-square" alt="Guide: start translating" /></a>
     <a href="https://github.com/Gryt-chat/languages/graphs/contributors"><img src="https://img.shields.io/github/contributors/Gryt-chat/languages?style=flat-square&label=contributors&color=968FF8&cacheSeconds=3600" alt="Contributors" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-968FF8?style=flat-square" alt="License: AGPL-3.0" /></a>
     <a href="https://docs.gryt.chat"><img src="https://img.shields.io/badge/docs-docs.gryt.chat-968FF8?style=flat-square" alt="Docs" /></a>
@@ -12,17 +11,25 @@
 
 <br />
 
+<div align="center">
+<a href="GUIDE.md"><img src="cards/start.svg" width="800" alt="Want Gryt in your language? Help us out and start translating" /></a>
+</div>
+
+<br />
+
 <!-- languages -->
 
+<div align="center">
 <a href="nb.po"><img src="cards/nb.svg" width="264" alt="Norsk bokmål, 100% translated" /></a>
 <a href="pt-BR.po"><img src="cards/pt-BR.svg" width="264" alt="Português (Brasil), 0% translated" /></a>
 <a href="zh-CN.po"><img src="cards/zh-CN.svg" width="264" alt="简体中文, 0% translated" /></a>
+</div>
 
 <!-- /languages -->
 
-## Help translate
+## How to help
 
-You don't need to know how to program. You can do it by hand or with AI, a few lines at a time or a whole language.
+You don't need to know how to program, and AI is fine.
 
 1. Read [the guide](GUIDE.md).
 2. Open an issue to say which language you're on, so nobody does the same work twice.
