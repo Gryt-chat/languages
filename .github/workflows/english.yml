@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency: english
 jobs:
   english:
@@ -14,7 +15,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: |
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
           curl -fsSL https://raw.githubusercontent.com/Gryt-chat/grytrs/main/crates/gryt-core/lang/gryt.pot -o "$RUNNER_TEMP/gryt.pot"
           node sync.mjs "$RUNNER_TEMP/gryt.pot"
           node check.mjs
@@ -23,3 +26,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -am "Take in the app's newest English"
           git push
+          # A push made with this token doesn't start other workflows.
+          gh workflow run publish.yml
