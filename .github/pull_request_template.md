@@ -1,43 +1,35 @@
 <!-- Not a translation? Delete all of this and write what you changed. -->
 
-## Which language?
+**Language:** _write it here_
 
-`…` for example German (`de.po`)
+**What's in here:** _a new language, more texts, or corrections_
 
-**What's in here?**
-
-- [ ] A new language
-- [ ] More texts in a language that's already here
-- [ ] Corrections
-
-## How well do you speak it?
+### How well do you speak it?
 
 - [ ] I grew up with it
 - [ ] Fluent (C1 or C2)
 - [ ] Well enough to chat about most things (B1 or B2), so please find somebody to read it too
 - [ ] I'm a beginner (A1 or A2)
 
-## How did you translate it?
+### How did you translate it?
 
-- [ ] By hand
-- [ ] With AI: `…` for example Claude Opus 5.5, high effort
-- [ ] Both: `…` for example AI first, then I rewrote chat and settings
+> _Write here, in your own words. If you did it all by hand, just say so._
+>
+> _If you used AI: which model, how hard was it set to think, what did you give it, and what did you change afterwards?_
+>
+> _For example: "Claude Opus 5.5 on high effort, 100 texts at a time with the guide and glossary. I rewrote most of the buttons, because they came out too long."_
 
-## What have you read through yourself?
+### What have you read through yourself?
 
-- [ ] Every line
-- [ ] Some of it: `…` for example chat, voice and settings
-- [ ] Nothing yet
+> _Write here. For example: "Every line in chat, voice and settings. I only skimmed the theme editor."_
 
-**Anything you weren't sure about?** Words you went back and forth on, or texts you couldn't place:
+### What weren't you sure about?
 
-`…`
+> _Write here. Words you went back and forth on, or texts you couldn't place. It shows a reviewer where to look._
 
-## Thank you! How should we credit you?
+### How should we credit you?
 
-- [ ] With my GitHub picture. I've added myself to `languages.json`
-- [ ] Only by name: `…`
-- [ ] No credit, please
+> _Your name, and whether we may show your GitHub picture. Add yourself to `languages.json` too. Thank you for helping!_
 
 ---
 
