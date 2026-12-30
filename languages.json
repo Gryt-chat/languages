@@ -1,5 +1,5 @@
 [
-  { "code": "nb", "name": "Norsk bokmål", "inApp": false, "translators": [{ "name": "AI" }], "reviewers": [] },
-  { "code": "pt-BR", "name": "Português (Brasil)", "inApp": false, "translators": [], "reviewers": [] },
-  { "code": "zh-CN", "name": "简体中文", "inApp": false, "translators": [], "reviewers": [] }
+  { "code": "nb", "name": "Norsk bokmål", "english": "Norwegian", "inApp": false, "translators": [{ "name": "AI" }], "reviewers": [] },
+  { "code": "pt-BR", "name": "Português (Brasil)", "english": "Brazilian Portuguese", "inApp": false, "translators": [], "reviewers": [] },
+  { "code": "zh-CN", "name": "简体中文", "english": "Simplified Chinese", "inApp": false, "translators": [], "reviewers": [] }
 ]

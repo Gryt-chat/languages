@@ -17,7 +17,7 @@ msgstr "Aktive og tidligere invitasjoner"
 #: apple/App/Gryt/Admin.swift
 #: crates/gryt-core/src/invites.rs
 msgid "Anybody joining on this link arrives holding that role, so the link is worth as much as the role is. Set the uses or an expiry unless you mean to hand it out forever. Only roles you have marked as invite-grantable appear here, and only ones below your own."
-msgstr "Alle som blir med via denne lenken, får rollen, så lenken er like mye verdt som rollen er. Sett en grense for antall bruk eller en utløpstid, med mindre du vil dele den ut for alltid. Du ser bare roller som du har tillatt i invitasjoner, og som er lavere enn din egen."
+msgstr "Alle som blir med via denne lenken, får rollen, så lenken er like mye verdt som rollen. Sett en grense for antall bruk eller en utløpstid, med mindre du vil dele den ut for alltid. Du ser bare roller som kan gis med en invitasjon, og som er lavere enn din egen."
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/Admin.kt
@@ -59,6 +59,7 @@ msgstr "Koder som slipper folk inn"
 #: apple/App/Gryt/Admin.swift
 #: crates/gryt-core/src/invites.rs
 #: crates/gryt-desktop/src/app_menu.rs
+#: crates/gryt-desktop/src/browser_page_menu.rs
 #: crates/gryt-desktop/src/chat.rs
 #: crates/gryt-desktop/src/identity_prompts.rs
 msgid "Copy"
@@ -186,7 +187,7 @@ msgstr "Administrer i Gryt Cloud"
 #: android/app/src/main/kotlin/chat/gryt/app/Admin.kt
 #: crates/gryt-ffi/src/admin.rs
 msgid "Manage server permission required."
-msgstr "Du må ha tillatelse til å administrere serveren."
+msgstr "Du må ha tillatelsen «Administrere serveren»."
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/Admin.kt
@@ -255,7 +256,7 @@ msgstr "Ingen invitasjoner ennå."
 #: apple/App/Gryt/Admin.swift
 #: crates/gryt-core/src/invites.rs
 msgid "No role can be handed out by an invite yet, so there’s nothing to pick here. Turn on “Can be given out by an invite” for a role in the Role editor and it’ll show up. Owner, admin, and any role that can hand out permissions are never eligible."
-msgstr "Ingen roller kan gis med en invitasjon ennå, så det er ingenting å velge her. Slå på «Kan gis med en invitasjon» for en rolle i rolleredigeringen, så dukker den opp. Eier, administrator og roller som kan gi andre tillatelser, kan aldri brukes."
+msgstr "Ingen roller kan gis med en invitasjon ennå, så det er ingenting å velge her. Slå på «Kan gis med en invitasjon» for en rolle i rolleredigeringen, så dukker den opp. Eier, administrator og roller som kan gi andre tillatelser, kan aldri gis slik."
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/Admin.kt
@@ -411,7 +412,7 @@ msgstr "Dataoverføring denne måneden: {used}"
 #: android/app/src/main/kotlin/chat/gryt/app/Admin.kt
 #: apple/App/Gryt/Admin.swift
 msgid "Who is banned, and unbanning"
-msgstr "Hvem som er utestengt, og oppheving av utestengelser"
+msgstr "Se hvem som er utestengt, og opphev utestengelser"
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/Admin.kt
@@ -508,6 +509,7 @@ msgstr "Sjekker …"
 #: crates/gryt-desktop/src/readme.rs
 #: crates/gryt-desktop/src/search_window.rs
 #: crates/gryt-desktop/src/server_plugins.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-desktop/src/sidebar_edit.rs
 #: crates/gryt-desktop/src/theme_editor.rs
 #: crates/gryt-desktop/src/user_settings.rs
@@ -633,7 +635,7 @@ msgstr "Del"
 #: apple/App/Gryt/Attachments.swift
 #: apple/App/Gryt/VoiceNotes.swift
 msgid "Still getting it"
-msgstr "Henter den fortsatt"
+msgstr "Hentes fortsatt"
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Attachments.kt
@@ -653,7 +655,7 @@ msgstr[1] "{count} bilder er lagret"
 #: android/app/src/main/kotlin/chat/gryt/app/Attachments.kt
 #: apple/App/Gryt/Attachments.swift
 msgid "{name}, still being checked"
-msgstr "{name}, blir fortsatt sjekket"
+msgstr "{name}, sjekkes fortsatt"
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Attachments.kt
@@ -669,7 +671,7 @@ msgstr "{number} av {total}"
 #: android/app/src/main/kotlin/chat/gryt/app/AuthServer.kt
 #: apple/App/Gryt/AuthServer.swift
 msgid "A Keycloak realm. This is the URL that appears in a token's issuer."
-msgstr "Et Keycloak-realm. Dette er URL-en som står som utsteder i et token."
+msgstr "En Keycloak-realm. Dette er URL-en som står som utsteder i et token."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/AuthServer.kt
@@ -733,7 +735,7 @@ msgstr "FORHÅNDSVALG"
 #: android/app/src/main/kotlin/chat/gryt/app/AuthServer.kt
 #: apple/App/Gryt/AuthServer.swift
 msgid "Saved, and signed out. Sign in again from the You tab."
-msgstr "Lagret, og du er logget ut. Logg inn igjen fra fanen Du."
+msgstr "Lagret, og du er logget ut. Logg inn igjen fra fanen «Du»."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/AuthServer.kt
@@ -745,7 +747,7 @@ msgstr "Fyll ut begge eller ingen. Ingenting blir lagret før du gjør det. Et t
 #: android/app/src/main/kotlin/chat/gryt/app/AuthServer.kt
 #: apple/App/Gryt/AuthServer.swift
 msgid "Signs the certificate that proves your account to a Gryt server. A separate host from the auth server, so it has to be set too."
-msgstr "Signerer sertifikatet som beviser kontoen din for en Gryt-server. Den ligger på en annen adresse enn innloggingsserveren, så den må også fylles ut."
+msgstr "Signerer sertifikatet som beviser overfor en Gryt-server at kontoen er din. Den ligger på en annen adresse enn innloggingsserveren, så den må også fylles ut."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/AuthServer.kt
@@ -776,7 +778,7 @@ msgstr "Svar"
 #. Android
 #: android/app/src/main/kotlin/chat/gryt/app/Calls.kt
 msgid "Calls"
-msgstr "Samtaler"
+msgstr "Anrop"
 
 #. Android, iPhone, Everywhere, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Calls.kt
@@ -805,7 +807,7 @@ msgstr "Kameraet startet ikke."
 #. Android
 #: android/app/src/main/kotlin/chat/gryt/app/ChannelDraft.kt
 msgid "Check the previous send and reattach any missing files."
-msgstr "Sjekk det du sendte sist, og legg ved filene som mangler, på nytt."
+msgstr "Sjekk det du sendte sist, og legg ved filene som mangler."
 
 #. Android
 #: android/app/src/main/kotlin/chat/gryt/app/ChannelDraft.kt
@@ -998,7 +1000,7 @@ msgstr "Lagre"
 #: android/app/src/main/kotlin/chat/gryt/app/ChannelEditor.kt
 #: apple/App/Gryt/ChannelEditor.swift
 msgid "Saved as you change them"
-msgstr "Lagres mens du endrer"
+msgstr "Lagres etter hvert som du endrer"
 
 #. Android, iPhone, Desktop, Phones
 #: android/app/src/main/kotlin/chat/gryt/app/ChannelEditor.kt
@@ -1023,13 +1025,13 @@ msgstr "Kanalen «{name}» og alt som hører til den, blir slettet for godt. Det
 #: android/app/src/main/kotlin/chat/gryt/app/ChannelEditor.kt
 #: apple/App/Gryt/ChannelEditor.swift
 msgid "Voice and notifications"
-msgstr "Tale og varsler"
+msgstr "Lyd og varsler"
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/ChannelEditor.kt
 #: apple/App/Gryt/ChannelEditor.swift
 msgid "What people pick from when they post"
-msgstr "Det folk kan velge mellom når de publiserer"
+msgstr "Det folk kan velge mellom når de legger ut noe"
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/ChannelLook.kt
@@ -1092,12 +1094,14 @@ msgstr "Tillatt"
 #: crates/gryt-core/src/pairing.rs
 #: crates/gryt-core/src/tour.rs
 #: crates/gryt-desktop/src/add_server.rs
+#: crates/gryt-desktop/src/browser_page_menu.rs
 #: crates/gryt-desktop/src/discord_import.rs
 #: crates/gryt-desktop/src/discord_setup.rs
 #: crates/gryt-desktop/src/main.rs
 #: crates/gryt-desktop/src/pages.rs
 #: crates/gryt-desktop/src/phone_size.rs
 #: crates/gryt-desktop/src/search_panel.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Back"
 msgstr "Tilbake"
 
@@ -1225,7 +1229,7 @@ msgstr "Søk i #{channel}"
 #: android/app/src/main/kotlin/chat/gryt/app/ChannelSearch.kt
 #: apple/App/Gryt/ChannelSheet.swift
 msgid "Search didn’t work this time. Try again in a moment."
-msgstr "Søket virket ikke denne gangen. Prøv igjen om litt."
+msgstr "Søket fungerte ikke denne gangen. Prøv igjen om litt."
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/ChannelSearch.kt
@@ -1328,12 +1332,12 @@ msgstr "Kamera"
 #: apple/App/Gryt/ChannelScreen.swift
 #: apple/App/Gryt/DmView.swift
 msgid "Camera access is off for Gryt. Turn it on in Settings."
-msgstr "Gryt har ikke tilgang til kameraet. Slå det på i Innstillinger."
+msgstr "Gryt har ikke tilgang til kameraet. Gi tilgang i Innstillinger."
 
 #. Android
 #: android/app/src/main/kotlin/chat/gryt/app/Chat.kt
 msgid "Channel options"
-msgstr "Kanalvalg"
+msgstr "Valg for kanalen"
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/Chat.kt
@@ -1552,7 +1556,7 @@ msgstr "1. Åpne Innstillinger → Data og personvern → Be om alle dataene min
 #: android/app/src/main/kotlin/chat/gryt/app/DiscordImport.kt
 #: apple/App/Gryt/DiscordImport.swift
 msgid "2. Tick Account, Messages and Servers. Discord emails you a .zip, usually within a few days."
-msgstr "2. Huk av for Konto, Meldinger og Servere. Discord sender deg en .zip på e-post, som regel i løpet av noen dager."
+msgstr "2. Huk av for Konto, Meldinger og Servere. Discord sender deg en .zip-fil på e-post, som regel i løpet av noen dager."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/DiscordImport.kt
@@ -1628,6 +1632,7 @@ msgstr "Ta med deg Discord-samtalen med {peer} hit. Gryt logger ikke inn på Dis
 #: crates/gryt-desktop/src/report_user.rs
 #: crates/gryt-desktop/src/server_theme_ui.rs
 #: crates/gryt-desktop/src/share_ui.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-desktop/src/sidebar_edit.rs
 #: crates/gryt-desktop/src/theme_import.rs
 #: crates/gryt-desktop/src/user_replace.rs
@@ -1752,7 +1757,7 @@ msgstr "Stopp"
 #: apple/App/Gryt/DiscordImport.swift
 #: crates/gryt-ffi/src/server_editors.rs
 msgid "That file couldn’t be read."
-msgstr "Filen kunne ikke leses."
+msgstr "Kunne ikke lese filen."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/DiscordImport.kt
@@ -1814,8 +1819,8 @@ msgstr[1] "{count} meldinger fra deg"
 #: apple/App/Gryt/DiscordImport.swift
 msgid "{count} message imports here in a few minutes. The {files} with files come over when you import the same package in Gryt on your computer."
 msgid_plural "{count} messages import here in a few minutes. The {files} with files come over when you import the same package in Gryt on your computer."
-msgstr[0] "{count} melding importeres her i løpet av noen minutter. De {files} med filer kommer når du importerer den samme pakken i Gryt på datamaskinen."
-msgstr[1] "{count} meldinger importeres her i løpet av noen minutter. De {files} med filer kommer når du importerer den samme pakken i Gryt på datamaskinen."
+msgstr[0] "{count} melding importeres her i løpet av noen minutter. Meldinger med filer ({files}) kommer når du importerer den samme pakken i Gryt på datamaskinen."
+msgstr[1] "{count} meldinger importeres her i løpet av noen minutter. Meldinger med filer ({files}) kommer når du importerer den samme pakken i Gryt på datamaskinen."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/DiscordImport.kt
@@ -2188,7 +2193,7 @@ msgstr "Den andre henter Discord-samtalen deres hit"
 #: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
 #: apple/App/Gryt/DmInfo.swift
 msgid "Your half is in your own Discord data. Add your messages from here. Your files need the desktop app."
-msgstr "Din halvdel ligger i dine egne Discord-data. Legg til meldingene dine herfra. Filene dine krever Gryt på datamaskinen."
+msgstr "Din halvdel ligger i dine egne Discord-data. Legg til meldingene dine herfra. Filene må du legge til i Gryt på datamaskinen."
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
@@ -2251,7 +2256,7 @@ msgstr "Skjul"
 #: android/app/src/main/kotlin/chat/gryt/app/DmList.kt
 #: apple/App/Gryt/DmList.swift
 msgid "It comes back when either of you writes. Search finds it too."
-msgstr "Den kommer tilbake når en av dere skriver. Du finner den også med søk."
+msgstr "Den kommer tilbake når en av dere skriver. Den dukker også opp når du søker."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/DmList.kt
@@ -2699,7 +2704,7 @@ msgstr "Sitat"
 #. Android
 #: android/app/src/main/kotlin/chat/gryt/app/EditorTools.kt
 msgid "Strike"
-msgstr "Gjennomstreket"
+msgstr "Gjennomstreking"
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/EditorTools.kt
@@ -2819,13 +2824,13 @@ msgstr "Ingenting passer med dette filteret."
 #: android/app/src/main/kotlin/chat/gryt/app/Forum.kt
 #: apple/App/Gryt/Forum.swift
 msgid "Post topic"
-msgstr "Publiser emnet"
+msgstr "Legg ut emnet"
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Forum.kt
 #: apple/App/Gryt/Forum.swift
 msgid "Posting…"
-msgstr "Publiserer …"
+msgstr "Legger ut …"
 
 #. Android, iPhone, Everywhere, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Forum.kt
@@ -2947,6 +2952,7 @@ msgstr "Meldingsforespørsler"
 #: crates/gryt-desktop/src/chat.rs
 #: crates/gryt-desktop/src/media_player.rs
 #: crates/gryt-desktop/src/member_card.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "More"
 msgstr "Mer"
 
@@ -3008,7 +3014,7 @@ msgstr "Noen"
 #: android/app/src/main/kotlin/chat/gryt/app/Friends.kt
 #: apple/App/Gryt/Friends.swift
 msgid "The server says you’re friends. Until you add them here, they can’t call you on this phone."
-msgstr "Serveren sier at dere er venner. Legg til personen her for å kunne få anrop på denne telefonen."
+msgstr "Serveren sier at dere er venner, men du får ikke anrop på denne telefonen før du har lagt til vennen din her også."
 
 #. Android, iPhone, Everywhere, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Friends.kt
@@ -3267,7 +3273,7 @@ msgstr "Ingen servere ennå. Bli med på en, så dukker den opp her."
 #: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
 #: apple/App/Gryt/Identity.swift
 msgid "On a device that already has your Gryt, open You, then Link a device, and type this code."
-msgstr "Åpne fanen Du på en enhet der du allerede bruker Gryt, velg «Koble til en enhet» og skriv inn denne koden."
+msgstr "Åpne fanen «Du» på en enhet der du allerede bruker Gryt, velg «Koble til en enhet» og skriv inn denne koden."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
@@ -3357,7 +3363,7 @@ msgstr "Den andre enheten"
 #: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
 #: apple/App/Gryt/Identity.swift
 msgid "These words are your identity, not a password for it. Anyone who reads them is you on every server you've joined, and if you lose them you lose those memberships. The key is worked out from the words and isn't stored anywhere else."
-msgstr "Ordene er selve identiteten din, ikke et passord til den. Alle som leser dem, kan være deg på alle serverne du er med på, og mister du ordene, mister du også medlemskapene. Nøkkelen blir regnet ut fra ordene og er ikke lagret noe annet sted."
+msgstr "Ordene er selve identiteten din, ikke et passord til den. Alle som leser dem, kan utgi seg for å være deg på alle serverne du er med på. Mister du ordene, mister du også medlemskapene. Nøkkelen regnes ut fra ordene og er ikke lagret noe annet sted."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
@@ -3473,14 +3479,14 @@ msgstr "Identiteten din"
 #: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
 #: apple/App/Gryt/Identity.swift
 msgid "Your servers and DMs will see a new person. You can only get back to who you were with your 24 words or your backup."
-msgstr "Serverne og direktemeldingene dine ser deg som en ny person. Du kan bare bli deg selv igjen med de 24 ordene eller sikkerhetskopien din."
+msgstr "På serverne og i direktemeldingene dine blir du en ny person. Du kan bare bli deg selv igjen med de 24 ordene eller sikkerhetskopien din."
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
 #: apple/App/Gryt/Identity.swift
 #: crates/gryt-core/src/pairing.rs
 msgid "Your sign-in server can’t approve this from inside Gryt, so it opened in your browser. Choose Yes there, then come back here."
-msgstr "Innloggingsserveren din kan ikke godkjenne dette inne i Gryt, så det ble åpnet i nettleseren. Velg «Ja» der, og kom tilbake hit."
+msgstr "Innloggingsserveren din kan ikke godkjenne dette inne i Gryt, så siden ble åpnet i nettleseren. Velg «Ja» der, og kom tilbake hit."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
@@ -3505,7 +3511,7 @@ msgstr "{device} vil koble seg til. Sjekk at den viser disse fire, i denne rekke
 #: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
 #: apple/App/Gryt/Identity.swift
 msgid "{device} won't get new encrypted DMs on {server} anymore. The next time it connects, it deletes the encrypted DMs it has from there. To use it again, approve it like a new device."
-msgstr "{device} får ikke nye krypterte direktemeldinger på {server} lenger. Neste gang enheten kobler til, sletter den de krypterte direktemeldingene den har derfra. For å bruke den igjen må du godkjenne den som en ny enhet."
+msgstr "{device} får ikke nye krypterte direktemeldinger på {server} lenger. Neste gang enheten kobler seg til, sletter den de krypterte direktemeldingene den har derfra. For å bruke den igjen må du godkjenne den som en ny enhet."
 
 #. Android, iPhone, Everywhere, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Inbox.kt
@@ -3513,6 +3519,7 @@ msgstr "{device} får ikke nye krypterte direktemeldinger på {server} lenger. N
 #: crates/gryt-core/src/hosted_servers.rs
 #: crates/gryt-core/src/hotkeys.rs
 #: crates/gryt-desktop/src/inbox.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-desktop/src/welcome.rs
 msgid "Clear"
 msgstr "Tøm"
@@ -3549,7 +3556,7 @@ msgstr "Du har forlatt den serveren"
 #: android/app/src/main/kotlin/chat/gryt/app/LinkCards.kt
 #: apple/App/Gryt/LinkCards.swift
 msgid "A link's picture loads from its site, which sees who looked, so it waits until you tap Show picture."
-msgstr "Bildet til en lenke hentes fra nettstedet, som da ser hvem som har sett på det. Derfor venter det til du trykker på «Vis bildet»."
+msgstr "Bildet til en lenke hentes fra nettstedet det ligger på, og nettstedet ser hvem som har sett på det. Derfor lastes det først når du trykker på «Vis bildet»."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/LinkCards.kt
@@ -3574,7 +3581,7 @@ msgstr "Bilder fra lenker"
 #: android/app/src/main/kotlin/chat/gryt/app/LinkCards.kt
 #: apple/App/Gryt/LinkCards.swift
 msgid "Loading preview for {site}"
-msgstr "Laster forhåndsvisning for {site}"
+msgstr "Laster forhåndsvisning av {site}"
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/LinkCards.kt
@@ -3643,7 +3650,7 @@ msgstr "Venter på medlemslisten."
 #: android/app/src/main/kotlin/chat/gryt/app/MessageStyle.kt
 #: apple/App/Gryt/MessageStyle.swift
 msgid "Avatars, and a run of messages from one person grouped under one name."
-msgstr "Profilbilder, og flere meldinger på rad fra samme person samles under ett navn."
+msgstr "Profilbilder, og flere meldinger på rad fra samme person samlet under ett navn."
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/MessageStyle.kt
@@ -3705,7 +3712,7 @@ msgstr "Til høyre"
 #: apple/App/Gryt/MessageStyle.swift
 #: crates/gryt-core/src/message_style.rs
 msgid "With everyone else's."
-msgstr "Sammen med alle andres."
+msgstr "Sammen med de andres."
 
 #. Android, iPhone, Desktop, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/MessageTimes.kt
@@ -3945,7 +3952,7 @@ msgstr "Mikrofonen virker."
 #: android/app/src/main/kotlin/chat/gryt/app/MicTest.kt
 #: apple/App/Gryt/MicTest.swift
 msgid "WHAT THIS IS"
-msgstr "HVA DETTE ER"
+msgstr "OM TESTEN"
 
 #. Android, iPhone, Everywhere, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Moderation.kt
@@ -4033,7 +4040,7 @@ msgstr "Varighet"
 #: apple/App/Gryt/Moderation.swift
 #: crates/gryt-core/src/report_user.rs
 msgid "Following me between channels and repeating it after I asked them to stop"
-msgstr "Fulgte etter meg fra kanal til kanal og fortsatte etter at jeg ba om at det måtte slutte"
+msgstr "Fulgte etter meg fra kanal til kanal og fortsatte etter at jeg ba om å få være i fred"
 
 #. Android, iPhone, Everywhere, Desktop, Phones
 #: android/app/src/main/kotlin/chat/gryt/app/Moderation.kt
@@ -4071,7 +4078,7 @@ msgstr "For alltid"
 #: apple/App/Gryt/Moderation.swift
 #: crates/gryt-core/src/server_confirm.rs
 msgid "Reason (optional — shown to them)"
-msgstr "Grunn (valgfritt, vises til personen)"
+msgstr "Grunn (valgfritt, vises for personen)"
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/Moderation.kt
@@ -4193,7 +4200,7 @@ msgstr "Lag samtale"
 #: android/app/src/main/kotlin/chat/gryt/app/NewMessage.kt
 #: apple/App/Gryt/NewMessage.swift
 msgid "Finding people…"
-msgstr "Finner folk …"
+msgstr "Leter etter folk …"
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/NewMessage.kt
@@ -4230,7 +4237,7 @@ msgstr "Ingen treff på «{query}»."
 #: android/app/src/main/kotlin/chat/gryt/app/NewMessage.kt
 #: apple/App/Gryt/NewMessage.swift
 msgid "Nobody on your servers takes messages from you yet. Add them as a friend first."
-msgstr "Ingen på serverne dine tar imot meldinger fra deg ennå. Legg dem til som venn først."
+msgstr "Ingen på serverne dine tar imot meldinger fra deg ennå. Legg til noen som venn først."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/NewMessage.kt
@@ -4294,7 +4301,7 @@ msgstr "Når dere bare er to, blir det en direktemelding."
 #: android/app/src/main/kotlin/chat/gryt/app/Notifications.kt
 #: apple/App/Gryt/Notifications.swift
 msgid "A server you turn on here can wake this phone for whatever your notification settings let through. The others never reach the push service at all."
-msgstr "Servere du slår på her, kan vekke telefonen for det varselinnstillingene dine slipper gjennom. De andre er aldri i kontakt med varseltjenesten i det hele tatt."
+msgstr "Servere du slår på her, kan vekke telefonen for det varselinnstillingene dine slipper gjennom. De andre har aldri kontakt med varseltjenesten."
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/Notifications.kt
@@ -4302,7 +4309,7 @@ msgstr "Servere du slår på her, kan vekke telefonen for det varselinnstillinge
 #: crates/gryt-core/src/notification_prefs.rs
 #: crates/gryt-core/src/settings_index_data.rs
 msgid "Applies to every server. It can only quieten one, never make one louder — a server you have already muted stays muted."
-msgstr "Gjelder alle servere. Den kan bare gi færre varsler fra en server, aldri flere. En server du allerede har dempet, forblir dempet."
+msgstr "Gjelder alle servere. Innstillingen kan bare gi færre varsler fra en server, aldri flere. En server du allerede har dempet, forblir dempet."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Notifications.kt
@@ -4314,7 +4321,7 @@ msgstr "Hvor mye hver server varsler. Du kan også endre det i menyen når du ho
 #: android/app/src/main/kotlin/chat/gryt/app/Notifications.kt
 #: apple/App/Gryt/Notifications.swift
 msgid "Limited to mentions by your notification level"
-msgstr "Begrenset til omtaler av varselnivået ditt"
+msgstr "Varselnivået ditt slipper bare gjennom omtaler"
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Notifications.kt
@@ -4627,7 +4634,7 @@ msgstr "Velg minst én rolle."
 #: android/app/src/main/kotlin/chat/gryt/app/Poll.kt
 #: apple/App/Gryt/PollSheet.swift
 msgid "Post"
-msgstr "Publiser"
+msgstr "Legg ut"
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Poll.kt
@@ -4953,7 +4960,7 @@ msgstr "Slutt å redigere"
 #: android/app/src/main/kotlin/chat/gryt/app/Scanner.kt
 #: apple/App/Gryt/Scanner.swift
 msgid "Gryt can’t use the camera. Turn it on for Gryt in Settings, or type it instead."
-msgstr "Gryt har ikke tilgang til kameraet. Slå det på for Gryt i Innstillinger, eller skriv inn koden i stedet."
+msgstr "Gryt har ikke tilgang til kameraet. Gi tilgang i Innstillinger, eller skriv inn koden i stedet."
 
 #. Android
 #: android/app/src/main/kotlin/chat/gryt/app/Scanner.kt
@@ -5086,7 +5093,7 @@ msgstr "Lag kanal i denne mappen"
 #: android/app/src/main/kotlin/chat/gryt/app/ServerScreen.kt
 #: apple/App/Gryt/ServerScreen.swift
 msgid "Every Gryt server is run by somebody who uses it. Join one with an invite, or with its address if you know it."
-msgstr "Alle Gryt-servere drives av noen som bruker dem selv. Bli med på en med en invitasjon, eller med adressen hvis du kan den."
+msgstr "Alle Gryt-servere drives av noen som bruker dem selv. Bli med på en server med en invitasjon, eller med adressen hvis du har den."
 
 #. Android, iPhone, Everywhere, Desktop, Phones
 #: android/app/src/main/kotlin/chat/gryt/app/ServerScreen.kt
@@ -5241,7 +5248,7 @@ msgstr "Gi Gryt tilgang i Innstillinger, eller skriv inn koden i stedet."
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
 #: apple/App/Gryt/DmView.swift
 msgid "Another app may be using it."
-msgstr "Kanskje en annen app bruker det."
+msgstr "Kanskje en annen app bruker mikrofonen."
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
@@ -5274,7 +5281,7 @@ msgstr "Invitasjonslenken er kopiert"
 #: apple/App/Gryt/Servers.swift
 #: apple/App/Gryt/You.swift
 msgid "Couldn't read that picture"
-msgstr "Kunne ikke lese bildet"
+msgstr "Kunne ikke lese bildet."
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
@@ -5286,7 +5293,7 @@ msgstr "Enheten er fjernet"
 #. Android
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
 msgid "Discovery fell behind. Try scanning again."
-msgstr "Søket på nettverket hang ikke med. Prøv å skanne igjen."
+msgstr "Søket på nettverket hang ikke med. Søk på nytt."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
@@ -5304,7 +5311,7 @@ msgstr "Gryt har ikke tilgang til mikrofonen"
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
 #: apple/App/Gryt/Servers.swift
 msgid "Gryt is joining your servers with it now."
-msgstr "Gryt blir med på serverne dine med den nå."
+msgstr "Gryt bruker den nå til å bli med på serverne dine."
 
 #. Android
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
@@ -5320,13 +5327,13 @@ msgstr "Legg på for å spille inn en talemelding."
 #. Android
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
 msgid "It clears from the clipboard in a minute."
-msgstr "Det forsvinner fra utklippstavlen om et minutt."
+msgstr "Ordene forsvinner fra utklippstavlen om et minutt."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
 #: apple/App/Gryt/Servers.swift
 msgid "It might be down, or this network can’t see it. Gryt keeps trying in the background."
-msgstr "Den kan være nede, eller så når ikke dette nettverket den. Gryt fortsetter å prøve i bakgrunnen."
+msgstr "Den kan være nede, eller så får ikke dette nettverket kontakt med den. Gryt fortsetter å prøve i bakgrunnen."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
@@ -5398,7 +5405,7 @@ msgstr "Når du gjenoppretter, kobler Gryt til alle serverne på nytt."
 #: crates/gryt-desktop/src/theme_pictures.rs
 #: crates/gryt-ffi/src/dm_theme.rs
 msgid "That picture couldn’t be read."
-msgstr "Bildet kunne ikke leses."
+msgstr "Kunne ikke lese bildet."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
@@ -5429,7 +5436,7 @@ msgstr "Prøv igjen når den er ferdig."
 #: apple/App/Gryt/Attachments.swift
 #: apple/App/Gryt/DmView.swift
 msgid "Turn it on for Gryt in Settings."
-msgstr "Slå det på for Gryt i Innstillinger."
+msgstr "Gi Gryt tilgang i Innstillinger."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
@@ -5485,7 +5492,7 @@ msgstr "Kunne ikke lese bildet."
 #: android/app/src/main/kotlin/chat/gryt/app/SettingsForm.kt
 #: apple/App/Gryt/SettingsForm.swift
 msgid "Files can be several pictures, or a zip of them."
-msgstr "Du kan velge flere bilder, eller en zip med bilder."
+msgstr "Du kan velge flere bilder, eller en zip-fil med bilder."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/SettingsForm.kt
@@ -5620,7 +5627,7 @@ msgstr "Det er bare meg som holder det i gang, så noe er fortsatt litt uferdig.
 #: apple/App/Gryt/Sheets.swift
 #: crates/gryt-core/src/first_run.rs
 msgid "I’m really glad you’re here, and that you decided to give it a go. It’s all built by me, a senior product engineer from Norway 🇳🇴"
-msgstr "Jeg er skikkelig glad for at du er her, og at du ville prøve. Alt er laget av meg, en senior produktutvikler fra Norge 🇳🇴"
+msgstr "Jeg er skikkelig glad for at du er her, og at du ville prøve. Alt er laget av meg, en erfaren produktutvikler fra Norge 🇳🇴"
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Sheets.kt
@@ -6023,7 +6030,7 @@ msgstr "Ikke koblet til denne serveren"
 #: android/app/src/main/kotlin/chat/gryt/app/Threads.kt
 #: apple/App/Gryt/Threads.swift
 msgid "Nothing is deleted, and you can open it again."
-msgstr "Ingenting blir slettet, og du kan åpne den igjen."
+msgstr "Ingenting blir slettet, og du kan åpne emnet igjen."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Threads.kt
@@ -6062,7 +6069,7 @@ msgstr "Disse meldingene er borte."
 #: apple/App/Gryt/Threads.swift
 #: crates/gryt-desktop/src/thread_panel.rs
 msgid "This thread is closed, so you can’t reply to it. Nothing is deleted, and the author or a moderator can open it again."
-msgstr "Denne tråden er lukket, så du kan ikke svare i den. Ingenting er slettet, og den som startet den, eller en moderator kan åpne den igjen."
+msgstr "Denne tråden er lukket, så du kan ikke svare i den. Ingenting er slettet, og en moderator eller den som startet tråden, kan åpne den igjen."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Threads.kt
@@ -6122,7 +6129,7 @@ msgstr "Hopp over"
 #: android/app/src/main/kotlin/chat/gryt/app/TwitchCard.kt
 #: apple/App/Gryt/TwitchCard.swift
 msgid "LIVE"
-msgstr "Direkte"
+msgstr "DIREKTE"
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/TwitchCard.kt
@@ -6194,6 +6201,7 @@ msgstr "Slå av lyden"
 #: android/app/src/main/kotlin/chat/gryt/app/Voice.kt
 #: apple/App/Gryt/Voice.swift
 #: crates/gryt-desktop/src/media_player.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-desktop/src/voice_view.rs
 msgid "Exit fullscreen"
 msgstr "Avslutt fullskjerm"
@@ -6415,7 +6423,7 @@ msgstr "Hastighet"
 #: android/app/src/main/kotlin/chat/gryt/app/VoiceNotes.kt
 #: apple/App/Gryt/VoiceNotes.swift
 msgid "That voice message couldn’t be played"
-msgstr "Talemeldingen kunne ikke spilles av"
+msgstr "Kunne ikke spille av talemeldingen"
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/VoiceNotes.kt
@@ -6428,13 +6436,13 @@ msgstr "Kast"
 #: android/app/src/main/kotlin/chat/gryt/app/You.kt
 #: apple/App/Gryt/You.swift
 msgid "A call rings inside a conversation. Let somebody message you first."
-msgstr "Anrop skjer i en samtale. Noen må få lov til å sende deg meldinger først."
+msgstr "Du må la noen sende deg meldinger før de kan ringe deg."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/You.kt
 #: apple/App/Gryt/You.swift
 msgid "A message arriving, and somebody joining or leaving a call. Silent when the phone is."
-msgstr "Når det kommer en melding, og når noen blir med i eller forlater en samtale. Lydløst når telefonen er det."
+msgstr "Når det kommer en melding, og når noen blir med i eller forlater en samtale. Stille når telefonen er lydløs."
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/You.kt
@@ -6766,7 +6774,7 @@ msgstr "Vis temaer i samtaler"
 #: android/app/src/main/kotlin/chat/gryt/app/You.kt
 #: apple/App/Gryt/You.swift
 msgid "Show the tour again"
-msgstr "Vis omvisningen på nytt"
+msgstr "Ta omvisningen på nytt"
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/You.kt
@@ -7034,7 +7042,7 @@ msgstr "Fjern blokkeringen av {name}"
 #. iPhone
 #: apple/App/Gryt/Identity.swift
 msgid "It stays on this phone and clears from the clipboard in a minute."
-msgstr "Det blir på denne telefonen og forsvinner fra utklippstavlen om et minutt."
+msgstr "Ordene blir på denne telefonen og forsvinner fra utklippstavlen om et minutt."
 
 #. iPhone
 #: apple/App/Gryt/Identity.swift
@@ -7124,7 +7132,7 @@ msgstr "Invitasjonslenke eller serveradresse"
 #. iPhone
 #: apple/App/Gryt/Sheets.swift
 msgid "Local network access is off, so nothing here can be found. Turn it on in Settings. You can still add a server by address."
-msgstr "Tilgang til lokalnettverket er slått av, så Gryt finner ingenting her. Slå det på i Innstillinger. Du kan fortsatt legge til en server med adressen."
+msgstr "Tilgang til lokalnettet er slått av, så Gryt finner ingenting her. Slå den på i Innstillinger. Du kan fortsatt legge til en server med adressen."
 
 #. iPhone
 #: apple/App/Gryt/Voice.swift
@@ -7202,8 +7210,9 @@ msgstr "Spiller"
 msgid "Using"
 msgstr "Bruker"
 
-#. Everywhere
+#. Everywhere, Desktop
 #: crates/gryt-core/src/activity.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Watching"
 msgstr "Ser på"
 
@@ -7231,7 +7240,7 @@ msgstr "serveren"
 #. Everywhere
 #: crates/gryt-core/src/actor.rs
 msgid "the {plugin} plugin"
-msgstr "tillegget {plugin}"
+msgstr "utvidelsen {plugin}"
 
 #. Everywhere
 #: crates/gryt-core/src/add_server.rs
@@ -7259,12 +7268,12 @@ msgstr "Be om å få bli med"
 #. Everywhere
 #: crates/gryt-core/src/add_server.rs
 msgid "Asked. Somebody who runs this server has to let you in. It is in your server list now and will open on its own once they do."
-msgstr "Forespørselen er sendt. En av dem som driver serveren, må slippe deg inn. Den ligger i serverlisten din nå og åpner seg selv når de har gjort det."
+msgstr "Forespørselen er sendt. En av dem som driver serveren, må slippe deg inn. Serveren ligger i listen din nå og åpnes av seg selv når det er i orden."
 
 #. Everywhere
 #: crates/gryt-core/src/add_server.rs
 msgid "Asked. Somebody who runs this server has to let you in. It is in your server list now, marked as waiting, and opens on its own once they do. You can close this."
-msgstr "Forespørselen er sendt. En av dem som driver serveren, må slippe deg inn. Den ligger i serverlisten din nå, merket som ventende, og åpner seg selv når de har gjort det. Du kan lukke dette."
+msgstr "Forespørselen er sendt. En av dem som driver serveren, må slippe deg inn. Serveren ligger i listen din nå, merket som ventende, og åpnes av seg selv når det er i orden. Du kan lukke dette."
 
 #. Everywhere
 #: crates/gryt-core/src/add_server.rs
@@ -7284,7 +7293,7 @@ msgstr "Kunne ikke bli med på serveren: {why}"
 #. Everywhere
 #: crates/gryt-core/src/add_server.rs
 msgid "Glad you’re here. Got an invite from a friend? Paste it below. Or start a server of your own."
-msgstr "Så fint at du er her. Har du fått en invitasjon fra en venn? Lim den inn under. Eller start en egen server."
+msgstr "Så fint at du er her. Har du fått en invitasjon fra en venn? Lim den inn nedenfor. Eller start en egen server."
 
 #. Everywhere
 #: crates/gryt-core/src/add_server.rs
@@ -7317,6 +7326,7 @@ msgstr "Invitasjon eller serveradresse"
 #: crates/gryt-core/src/hosted_servers.rs
 #: crates/gryt-core/src/invite_dialog.rs
 #: crates/gryt-core/src/lan_discovery.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-desktop/src/theme_import.rs
 msgid "Join"
 msgstr "Bli med"
@@ -7437,7 +7447,7 @@ msgstr "Velkommen til Gryt"
 #. Everywhere
 #: crates/gryt-core/src/add_server.rs
 msgid "You were let in to {name}"
-msgstr "Du har sluppet inn på {name}"
+msgstr "Du er sluppet inn på {name}"
 
 #. Everywhere
 #: crates/gryt-core/src/add_server.rs
@@ -7663,7 +7673,7 @@ msgstr "Bruk de 24 ordene dine i stedet"
 #. Everywhere
 #: crates/gryt-core/src/approve_ticket.rs
 msgid "You said you don’t know that device. Most likely someone else has your password. The device didn’t get your key, so it can’t read your messages. Change your password so it can’t sign in again."
-msgstr "Du sa at du ikke kjenner den enheten. Da har sannsynligvis noen andre passordet ditt. Enheten fikk ikke nøkkelen din, så den kan ikke lese meldingene dine. Bytt passord, så den ikke kan logge inn igjen."
+msgstr "Du sa at du ikke kjenner den enheten. Da har trolig noen andre passordet ditt. Enheten fikk ikke nøkkelen din, så den kan ikke lese meldingene dine. Bytt passord, så den ikke kan logge inn igjen."
 
 #. Everywhere
 #: crates/gryt-core/src/approve_ticket.rs
@@ -7729,7 +7739,7 @@ msgstr "Test mikrofonen"
 #. Everywhere
 #: crates/gryt-core/src/binding_pop.rs
 msgid "A binding's time is a whole number of seconds."
-msgstr "Tiden i en nøkkelbinding er et helt antall sekunder."
+msgstr "Tiden i en nøkkelbinding må være et helt antall sekunder."
 
 #. Everywhere
 #: crates/gryt-core/src/binding_pop.rs
@@ -7907,7 +7917,7 @@ msgstr "Android"
 #. Everywhere
 #: crates/gryt-core/src/bug_report.rs
 msgid "Bug report received"
-msgstr "Feilmeldingen er mottatt"
+msgstr "Feilrapporten er mottatt"
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/bug_report.rs
@@ -7916,9 +7926,8 @@ msgstr "Feilmeldingen er mottatt"
 msgid "Channel"
 msgstr "Kanal"
 
-#. Everywhere, Desktop
+#. Everywhere
 #: crates/gryt-core/src/bug_report.rs
-#: crates/gryt-desktop/src/now_playing.rs
 msgid "Chrome"
 msgstr "Chrome"
 
@@ -7965,7 +7974,7 @@ msgstr "I samtale"
 #. Everywhere
 #: crates/gryt-core/src/bug_report.rs
 msgid "Include the app’s recent log. It makes a bug far easier to find, and it can contain personal information — a failed connection records the address of the server, which for a self-hosted one is often a home address."
-msgstr "Ta med den siste loggen fra appen. Den gjør det mye lettere å finne feilen, men kan inneholde personlige opplysninger. En mislykket tilkobling lagrer adressen til serveren, og kjører noen den selv, er det ofte adressen hjem til dem."
+msgstr "Ta med den siste loggen fra appen. Den gjør det mye lettere å finne feilen, men kan inneholde personlige opplysninger. Når en tilkobling mislykkes, lagres adressen til serveren, og for servere folk kjører selv, er det ofte hjemmeadressen."
 
 #. Everywhere
 #: crates/gryt-core/src/bug_report.rs
@@ -8182,7 +8191,7 @@ msgstr "{minutes} min"
 #. Everywhere
 #: crates/gryt-core/src/bug_report.rs
 msgid "{seconds} sec"
-msgstr "{seconds} sek"
+msgstr "{seconds} s"
 
 #. Everywhere
 #: crates/gryt-core/src/call_bubbles.rs
@@ -8219,7 +8228,7 @@ msgstr "Mikrofon"
 #. Everywhere
 #: crates/gryt-core/src/call_devices.rs
 msgid "Microphone options"
-msgstr "Mikrofonvalg"
+msgstr "Valg for mikrofonen"
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/call_devices.rs
@@ -8237,7 +8246,7 @@ msgstr "Åpne lydinnstillingene"
 #. Everywhere
 #: crates/gryt-core/src/call_devices.rs
 msgid "Speaker options"
-msgstr "Høyttalervalg"
+msgstr "Valg for høyttaleren"
 
 #. Everywhere
 #: crates/gryt-core/src/call_devices.rs
@@ -8534,7 +8543,7 @@ msgstr "Harbourtown SMP"
 #. Everywhere
 #: crates/gryt-core/src/card_editor.rs
 msgid "Held at {percent}% so the small text on your card stays readable."
-msgstr "Holdes på {percent} % så den lille teksten på kortet ditt fortsatt kan leses."
+msgstr "Begrenset til {percent} %, så den lille teksten på kortet ditt fortsatt kan leses."
 
 #. Everywhere
 #: crates/gryt-core/src/card_editor.rs
@@ -8587,6 +8596,7 @@ msgstr "Ingen uttoning"
 #: crates/gryt-core/src/channel_poster.rs
 #: crates/gryt-desktop/src/channel_look.rs
 #: crates/gryt-desktop/src/dm_theme_custom.rs
+#: crates/gryt-desktop/src/tab_motion.rs
 #: crates/gryt-ffi/src/editors.rs
 msgid "None"
 msgstr "Ingen"
@@ -9140,7 +9150,7 @@ msgstr "Venter på serveren"
 #. Everywhere
 #: crates/gryt-core/src/chat_view.rs
 msgid "You replied to you"
-msgstr "Du svarte deg"
+msgstr "Du svarte deg selv"
 
 #. Everywhere
 #: crates/gryt-core/src/chat_view.rs
@@ -9212,7 +9222,7 @@ msgstr "Den ble slettet {date}, sammen med meldingene og filene."
 #. Everywhere
 #: crates/gryt-core/src/cloud.rs
 msgid "Its owner cancelled it."
-msgstr "Eieren sa den opp."
+msgstr "Eieren sa opp abonnementet."
 
 #. Everywhere
 #: crates/gryt-core/src/cloud.rs
@@ -9244,7 +9254,7 @@ msgstr "Gryt Cloud-maskinen den kjører på, har sluttet å svare. Det er en fei
 #. Everywhere
 #: crates/gryt-core/src/cloud.rs
 msgid "They can still restore it until {date}, and then it’s deleted."
-msgstr "De kan fortsatt hente den tilbake til og med {date}. Etter det blir den slettet."
+msgstr "De kan fortsatt hente den tilbake fram til {date}. Etter det blir den slettet."
 
 #. Everywhere
 #: crates/gryt-core/src/cloud.rs
@@ -9259,7 +9269,7 @@ msgstr "Velkommen til din helt nye server! 🎉"
 #. Everywhere
 #: crates/gryt-core/src/cloud.rs
 msgid "What the server sent this month. It starts again at zero on the 1st."
-msgstr "Det serveren har sendt denne måneden. Den begynner på null igjen den 1."
+msgstr "Det serveren har sendt denne måneden. Telleren begynner på null igjen den 1. hver måned."
 
 #. Everywhere
 #: crates/gryt-core/src/cloud.rs
@@ -9269,7 +9279,7 @@ msgstr "{name} er nede på grunn av en feil hos Gryt Cloud. Den kommer tilbake a
 #. Everywhere
 #: crates/gryt-core/src/cloud.rs
 msgid "{name} is paused. Its owner cancelled it."
-msgstr "{name} er satt på pause. Eieren sa den opp."
+msgstr "{name} er satt på pause. Eieren sa opp abonnementet."
 
 #. Everywhere
 #: crates/gryt-core/src/cloud.rs
@@ -9345,6 +9355,24 @@ msgstr "Drage"
 
 #. Everywhere
 #: crates/gryt-core/src/cursor_look.rs
+#: crates/gryt-core/src/theme/editor.rs
+msgid "Large"
+msgstr "Stor"
+
+#. Everywhere
+#: crates/gryt-core/src/cursor_look.rs
+#: crates/gryt-core/src/theme/editor.rs
+msgid "Medium"
+msgstr "Middels"
+
+#. Everywhere
+#: crates/gryt-core/src/cursor_look.rs
+#: crates/gryt-core/src/theme/editor.rs
+msgid "Small"
+msgstr "Liten"
+
+#. Everywhere
+#: crates/gryt-core/src/cursor_look.rs
 msgid "Star"
 msgstr "Stjerne"
 
@@ -9391,7 +9419,7 @@ msgstr "Store servere tar en stund. Kopieringen går på serveren, så du kan lu
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
 msgid "Bot token"
-msgstr "Bot-token"
+msgstr "Bottoken"
 
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
@@ -9406,7 +9434,7 @@ msgstr "Ta med en Discord-server"
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
 msgid "Bring it here: name, picture, channels, emoji and every message. You can keep both in step afterwards."
-msgstr "Ta den med hit, med navn, bilde, kanaler, emojier og alle meldinger. Etterpå kan du holde begge oppdatert."
+msgstr "Ta med alt hit: navn, bilde, kanaler, emojier og alle meldinger. Etterpå kan du holde begge oppdatert."
 
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
@@ -9441,7 +9469,7 @@ msgstr "Kopier alt hit, og la nye meldinger fortsette å komme. Discord er forts
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
 msgid "Copy the application ID and the bot token into the boxes below."
-msgstr "Kopier Application ID og bot-tokenet inn i feltene under."
+msgstr "Kopier Application ID og bottokenet inn i feltene under."
 
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
@@ -9504,7 +9532,7 @@ msgstr "Endringer"
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
 msgid "Every Discord message back to the first one, with files and reactions. It slots in by date around the messages already here. Messages from before today don’t go to Discord."
-msgstr "Alle Discord-meldinger tilbake til den aller første, med filer og reaksjoner. De legger seg etter dato mellom meldingene som allerede er her. Meldinger fra før i dag blir ikke sendt til Discord."
+msgstr "Alle Discord-meldinger tilbake til den aller første, med filer og reaksjoner. De sorteres etter dato sammen med meldingene som allerede er her. Meldinger fra før i dag blir ikke sendt til Discord."
 
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
@@ -9524,7 +9552,7 @@ msgstr "Inviter boten"
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
 msgid "It runs on the server, so you can close this. New messages already come through live."
-msgstr "Det går på serveren, så du kan lukke dette. Nye meldinger kommer allerede inn direkte."
+msgstr "Kopieringen går på serveren, så du kan lukke dette. Nye meldinger kommer allerede inn direkte."
 
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
@@ -9595,12 +9623,12 @@ msgstr "Koble sammen kanalene"
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
 msgid "Members posted to Discord"
-msgstr "Medlemmer som sendes til Discord"
+msgstr "Medlemmer som får meldingene sine sendt til Discord"
 
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
 msgid "New bot token"
-msgstr "Nytt bot-token"
+msgstr "Nytt bottoken"
 
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
@@ -9625,7 +9653,7 @@ msgstr "Ikke koblet til · velg et medlem"
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
 msgid "Off, and a channel made on Discord later is left out until you add it here."
-msgstr "Når dette er av, kommer ikke kanaler som lages på Discord senere, med før du legger dem til her."
+msgstr "Når dette er av, må du selv legge til kanaler som lages på Discord senere."
 
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
@@ -9818,7 +9846,7 @@ msgstr "Du kan endre dette senere i steget «Direkte»."
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
 msgid "You need Manage Server there. The link asks only for what the bot uses: reading and sending messages, webhooks, reactions, pins and threads. Not Administrator."
-msgstr "Du må ha Manage Server der. Lenken ber bare om det boten bruker: lese og sende meldinger, webhooks, reaksjoner, festing og tråder. Ikke Administrator."
+msgstr "Du må ha Manage Server der. Lenken ber bare om det boten bruker: lese og sende meldinger, webhooker, reaksjoner, festing og tråder. Ikke Administrator."
 
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
@@ -9957,8 +9985,8 @@ msgstr "✓ Navn og bilde: «{server}» blir {discord}"
 #: crates/gryt-core/src/discord_bridge.rs
 msgid "✓ {count} channel, with names, topics, folders and order. Voice channels too, without the voice."
 msgid_plural "✓ {count} channels, with names, topics, folders and order. Voice channels too, without the voice."
-msgstr[0] "✓ {count} kanal, med navn, emner, mapper og rekkefølge. Talekanaler også, men uten lyden."
-msgstr[1] "✓ {count} kanaler, med navn, emner, mapper og rekkefølge. Talekanaler også, men uten lyden."
+msgstr[0] "✓ {count} kanal, med navn, beskrivelser, mapper og rekkefølge. Talekanaler også, men uten lyden."
+msgstr[1] "✓ {count} kanaler, med navn, beskrivelser, mapper og rekkefølge. Talekanaler også, men uten lyden."
 
 #. Everywhere
 #: crates/gryt-core/src/discord_bridge.rs
@@ -9977,7 +10005,7 @@ msgstr[1] "✓ {count} roller, med navn og farger. Folk får rollene sine når d
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
 msgid "A browser can only download pictures, videos and text from Discord, so PDFs, zips and similar need the Gryt desktop app."
-msgstr "En nettleser kan bare laste ned bilder, videoer og tekst fra Discord. PDF-er, zip-filer og lignende krever Gryt-appen for datamaskin."
+msgstr "En nettleser kan bare laste ned bilder, videoer og tekst fra Discord. PDF-er, zip-filer og lignende krever skrivebordsappen til Gryt."
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/discord_import.rs
@@ -10018,7 +10046,7 @@ msgstr "Vi fikk dem ikke fra Discord."
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
 msgid "Discord didn’t hand these over. In a browser, PDFs, zips and similar need the Gryt desktop app. Otherwise, a newer package from Discord can have working links."
-msgstr "Vi fikk ikke disse fra Discord. I en nettleser må du ha Gryt-appen for datamaskin for å få med PDF-er, zip-filer og lignende. Ellers kan en nyere pakke fra Discord ha lenker som virker."
+msgstr "Vi fikk ikke disse fra Discord. I en nettleser må du ha skrivebordsappen til Gryt for å få med PDF-er, zip-filer og lignende. Ellers kan en nyere pakke fra Discord ha lenker som virker."
 
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
@@ -10053,7 +10081,7 @@ msgstr "Alt kom med."
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
 msgid "Files download to this computer first, a few at a time, so they’re safe before the links stop working. Then they go up to the server encrypted, as fast as your upload allows. You can pause and pick up later."
-msgstr "Filene lastes først ned til denne datamaskinen, noen få om gangen, så de er trygge før lenkene slutter å virke. Så sendes de kryptert til serveren, så fort opplastingen din klarer. Du kan ta pause og fortsette senere."
+msgstr "Filene lastes først ned til denne datamaskinen, noen få om gangen, så de er trygge før lenkene slutter å virke. Deretter sendes de kryptert til serveren, så fort opplastingen din klarer. Du kan ta pause og fortsette senere."
 
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
@@ -10108,7 +10136,7 @@ msgstr "Pakken din har bare det du selv skrev. {peer} ser meldingene dine komme 
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
 msgid "Raise this server’s upload limit to at least {mb} MB in Server settings, then try again."
-msgstr "Øk opplastingsgrensen til denne serveren til minst {mb} MB i Serverinnstillinger, og prøv igjen."
+msgstr "Øk opplastingsgrensen til denne serveren til minst {mb} MB i serverinnstillingene, og prøv igjen."
 
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
@@ -10175,7 +10203,7 @@ msgstr "De lenkene har allerede sluttet å virke, så bare meldingene dine komme
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
 msgid "Tick {account}, {messages} and {servers}. Discord emails you a .zip, usually within a few days."
-msgstr "Huk av for {account}, {messages} og {servers}. Discord sender deg en .zip på e-post, som regel i løpet av noen dager."
+msgstr "Huk av for {account}, {messages} og {servers}. Discord sender deg en .zip-fil på e-post, som regel i løpet av noen dager."
 
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
@@ -10270,7 +10298,7 @@ msgstr "{drop} eller {choose}"
 #: crates/gryt-desktop/src/discord_import.rs
 #: crates/gryt-desktop/src/main.rs
 msgid "{hh}:{minute} {ampm}"
-msgstr "{hh}:{minute} {ampm}"
+msgstr "{hour24}:{minute}"
 
 #. Everywhere
 #: crates/gryt-core/src/discord_import.rs
@@ -10323,7 +10351,7 @@ msgstr "{name} på Discord"
 #: crates/gryt-core/src/discord_import.rs
 #: crates/gryt-desktop/src/discord_import.rs
 msgid "{wday}, {mon} {day}, {hh}:{minute} {ampm}"
-msgstr "{wday} {day}. {mon}, {hh}:{minute} {ampm}"
+msgstr "{wday} {day}. {mon}, {hour24}:{minute}"
 
 #. Everywhere
 #: crates/gryt-core/src/discord_import_job.rs
@@ -10442,7 +10470,7 @@ msgstr "Anropet ble avslått"
 #. Everywhere
 #: crates/gryt-core/src/dm_call.rs
 msgid "No answer"
-msgstr "Ikke svar"
+msgstr "Ikke besvart"
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/dm_info.rs
@@ -10555,7 +10583,7 @@ msgstr "Skjul denne samtalen"
 #. Everywhere
 #: crates/gryt-core/src/dm_rows.rs
 msgid "Only on this device. Comes back if they write."
-msgstr "Bare på denne enheten. Den kommer tilbake hvis de skriver."
+msgstr "Bare på denne enheten. Den kommer tilbake hvis den andre skriver."
 
 #. Everywhere
 #: crates/gryt-core/src/dm_rows.rs
@@ -10634,7 +10662,7 @@ msgstr "Sommer"
 #. Everywhere
 #: crates/gryt-core/src/dm_theme.rs
 msgid "These backgrounds are made with AI for now. We’re working with an artist to replace them."
-msgstr "Disse bakgrunnene er laget med KI foreløpig. Vi jobber med en kunstner for å bytte dem ut."
+msgstr "Disse bakgrunnene er foreløpig laget med KI. Vi jobber med en kunstner for å bytte dem ut."
 
 #. Everywhere
 #: crates/gryt-core/src/dm_theme.rs
@@ -10671,19 +10699,19 @@ msgstr "Serveren kan ikke nås"
 #. Everywhere
 #: crates/gryt-core/src/doctor.rs
 msgid "The address advertised for voice answers."
-msgstr "Adressen som er oppgitt for tale, svarer."
+msgstr "Adressen som er oppgitt for samtaler, svarer."
 
 #. Everywhere
 #: crates/gryt-core/src/doctor.rs
 msgid "The {count} address advertised for voice answers."
 msgid_plural "All {count} addresses advertised for voice answer."
-msgstr[0] "Den {count} adressen som er oppgitt for tale, svarer."
-msgstr[1] "Alle de {count} adressene som er oppgitt for tale, svarer."
+msgstr[0] "{count} adresse er oppgitt for samtaler, og den svarer."
+msgstr[1] "Alle de {count} adressene som er oppgitt for samtaler, svarer."
 
 #. Everywhere
 #: crates/gryt-core/src/doctor.rs
 msgid "Voice and video path"
-msgstr "Lyd- og videovei"
+msgstr "Veien for lyd og video"
 
 #. Everywhere
 #: crates/gryt-core/src/doctor.rs
@@ -10698,7 +10726,7 @@ msgstr "Talesignaleringen kan nås"
 #. Everywhere
 #: crates/gryt-core/src/doctor.rs
 msgid "{reachable} of {total} addresses advertised for voice answer from here. That is normal when a server advertises a LAN address and a public one."
-msgstr "{reachable} av {total} adresser som er oppgitt for tale, svarer herfra. Det er normalt når en server oppgir både en LAN-adresse og en offentlig adresse."
+msgstr "{reachable} av {total} adresser som er oppgitt for samtaler, svarer herfra. Det er normalt når en server oppgir både en LAN-adresse og en offentlig adresse."
 
 #. Everywhere
 #: crates/gryt-core/src/embedded_config.rs
@@ -10738,7 +10766,7 @@ msgstr "Bruk IPv4-adresser eller fullstendige vertsnavn uten port, og en adresse
 #. Everywhere
 #: crates/gryt-core/src/embedded_config.rs
 msgid "voice and video"
-msgstr "tale og video"
+msgstr "lyd og video"
 
 #. Everywhere
 #: crates/gryt-core/src/embedded_config.rs
@@ -10774,9 +10802,10 @@ msgstr "Last inn"
 msgid "Loads from {host}, which can see that you opened it."
 msgstr "Lastes inn fra {host}, som kan se at du åpnet det."
 
-#. Everywhere, Phones
+#. Everywhere, Desktop, Phones
 #: crates/gryt-core/src/embeds.rs
 #: crates/gryt-core/src/gallery.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-ffi/src/editors.rs
 msgid "Picture"
 msgstr "Bilde"
@@ -10941,7 +10970,7 @@ msgstr "Støttes ikke: {files}"
 #. Everywhere
 #: crates/gryt-core/src/emote_import.rs
 msgid "A Twitch channel (its BetterTTV emotes), a BetterTTV user or emote, or an emoji.gg user, pack or emoji."
-msgstr "En Twitch-kanal (BetterTTV-emotene til kanalen), en BetterTTV-bruker eller -emote, eller en bruker, pakke eller emoji fra emoji.gg."
+msgstr "En Twitch-kanal (emojiene den har på BetterTTV), en bruker eller emoji fra BetterTTV, eller en bruker, pakke eller emoji fra emoji.gg."
 
 #. Everywhere
 #: crates/gryt-core/src/emote_import.rs
@@ -10956,7 +10985,7 @@ msgstr "Samme navn to ganger. Den animerte blir importert."
 #. Everywhere
 #: crates/gryt-core/src/emote_import.rs
 msgid "Link not recognised. Paste a Twitch channel, a BetterTTV user or emote, or an emoji.gg user, pack or emoji."
-msgstr "Kjenner ikke igjen lenken. Lim inn en Twitch-kanal, en BetterTTV-bruker eller -emote, eller en bruker, pakke eller emoji fra emoji.gg."
+msgstr "Kjenner ikke igjen lenken. Lim inn en Twitch-kanal, en bruker eller emoji fra BetterTTV, eller en bruker, pakke eller emoji fra emoji.gg."
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/emote_import.rs
@@ -10967,12 +10996,12 @@ msgstr "Erstatter den gamle"
 #. Everywhere
 #: crates/gryt-core/src/emote_import.rs
 msgid "Single emote"
-msgstr "Én emote"
+msgstr "Én emoji"
 
 #. Everywhere
 #: crates/gryt-core/src/first_run.rs
 msgid "Can't reach Gryt accounts right now. You can keep using Gryt without signing in."
-msgstr "Får ikke kontakt med Gryt-kontoer akkurat nå. Du kan fortsette å bruke Gryt uten å logge inn."
+msgstr "Får ikke kontakt med kontotjenesten til Gryt akkurat nå. Du kan fortsette å bruke Gryt uten å logge inn."
 
 #. Everywhere
 #: crates/gryt-core/src/first_run.rs
@@ -11139,7 +11168,7 @@ msgstr "På {server}"
 #. Everywhere
 #: crates/gryt-core/src/friend_button.rs
 msgid "Requested"
-msgstr "Forespurt"
+msgstr "Forespørsel sendt"
 
 #. Everywhere
 #: crates/gryt-core/src/friend_button.rs
@@ -11164,7 +11193,7 @@ msgstr "{name} har deg allerede som venn på en annen enhet"
 #. Everywhere
 #: crates/gryt-core/src/friend_button.rs
 msgid "{name} is your friend now"
-msgstr "{name} er nå vennen din"
+msgstr "Du og {name} er venner nå"
 
 #. Everywhere
 #: crates/gryt-core/src/friend_button.rs
@@ -11194,7 +11223,7 @@ msgstr "Spiller {game}"
 #. Everywhere
 #: crates/gryt-core/src/friend_list.rs
 msgid "The server says you’re friends. Until you add them here, they can’t call you on this device."
-msgstr "Serveren sier at dere er venner. Legg til personen her for å kunne få anrop på denne enheten."
+msgstr "Serveren sier at dere er venner, men du får ikke anrop på denne enheten før du har lagt til vennen din her også."
 
 #. Everywhere
 #: crates/gryt-core/src/gallery.rs
@@ -11210,7 +11239,7 @@ msgstr "Et spill"
 #. Everywhere
 #: crates/gryt-core/src/game_detect.rs
 msgid "Gryt spotted it. People on your servers see it on your card while it’s on."
-msgstr "Gryt oppdaget det. Folk på serverne dine ser det på kortet ditt så lenge det er på."
+msgstr "Gryt oppdaget det. Folk på serverne dine ser det på kortet ditt så lenge det kjører."
 
 #. Everywhere
 #: crates/gryt-core/src/game_detect.rs
@@ -11241,7 +11270,7 @@ msgstr "Alle her kan endre navnet. Ingen kan fjerne andre."
 #: crates/gryt-core/src/group_dialog.rs
 #: crates/gryt-core/src/new_message.rs
 msgid "Both are optional, and you can change them later in Group settings."
-msgstr "Begge er valgfrie, og du kan endre dem senere i Gruppeinnstillinger."
+msgstr "Begge er valgfrie, og du kan endre dem senere i gruppeinnstillingene."
 
 #. Everywhere
 #: crates/gryt-core/src/group_dialog.rs
@@ -11416,7 +11445,7 @@ msgstr "Hvis Windows spør om Gryt kan bruke nettverket, må du tillate det. Ell
 #. Everywhere
 #: crates/gryt-core/src/hosted_servers.rs
 msgid "If people can chat but nobody can hear anyone, this is the first thing to check: voice connects directly to these addresses, so an address that is wrong, or a UDP port that is not forwarded, breaks audio and nothing else. It can only be tested from outside your network."
-msgstr "Hvis folk kan chatte, men ingen hører hverandre, er dette det første du bør sjekke. Talen går direkte til disse adressene, så en feil adresse eller en UDP-port som ikke er videresendt, ødelegger lyden og ingenting annet. Det kan bare testes utenfra, fra et annet nettverk."
+msgstr "Hvis folk kan chatte, men ingen hører hverandre, er dette det første du bør sjekke. Lyden går direkte til disse adressene, så en feil adresse eller en UDP-port som ikke er videresendt, stopper lyden og ingenting annet. Det kan bare testes utenfra, fra et annet nettverk."
 
 #. Everywhere
 #: crates/gryt-core/src/hosted_servers.rs
@@ -11482,7 +11511,7 @@ msgstr "På nettverket ditt"
 #. Everywhere
 #: crates/gryt-core/src/hosted_servers.rs
 msgid "Open these on this machine, and forward them on your router as well if anyone is joining from outside your network. The UDP one is the one people miss: it is a different protocol from the other two, and everything except voice works without it."
-msgstr "Åpne disse på denne maskinen, og videresend dem på ruteren også hvis noen skal bli med fra et annet nettverk. UDP-porten er lett å glemme. Den bruker en annen protokoll enn de to andre, og alt unntatt tale virker uten den."
+msgstr "Åpne disse på denne maskinen, og videresend dem på ruteren også hvis noen skal bli med fra et annet nettverk. UDP-porten er lett å glemme. Den bruker en annen protokoll enn de to andre, og alt unntatt samtaler virker uten den."
 
 #. Everywhere
 #: crates/gryt-core/src/hosted_servers.rs
@@ -11575,8 +11604,9 @@ msgstr "Start en egen, eller bli med på en som noen andre har."
 msgid "Start your own"
 msgstr "Start din egen"
 
-#. Everywhere
+#. Everywhere, Desktop
 #: crates/gryt-core/src/hosted_servers.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Starting…"
 msgstr "Starter …"
 
@@ -11640,7 +11670,7 @@ msgstr "Dette sletter serveren og alt på den: meldingene, medlemmene, opplastin
 #. Everywhere
 #: crates/gryt-core/src/hosted_servers.rs
 msgid "UDP, voice and video"
-msgstr "UDP, tale og video"
+msgstr "UDP, lyd og video"
 
 #. Everywhere
 #: crates/gryt-core/src/hosted_servers.rs
@@ -11680,7 +11710,7 @@ msgstr "Samtaler bruker nå {addresses}. Gryt legger automatisk til adresser fra
 #. Everywhere
 #: crates/gryt-core/src/hosted_servers.rs
 msgid "Voice signalling is shared by every server this app hosts, so changing those two changes them for all of them."
-msgstr "Talesignaleringen deles av alle servere denne appen kjører, så endrer du de to, endres de for alle."
+msgstr "Talesignaleringen deles av alle servere denne appen kjører, så endrer du de to portene, endres de for alle."
 
 #. Everywhere
 #: crates/gryt-core/src/hosted_servers.rs
@@ -11772,7 +11802,7 @@ msgstr "Backspace"
 #. Everywhere
 #: crates/gryt-core/src/hotkeys.rs
 msgid "Bind a key, or the middle or a side mouse button. In the desktop app they work while Gryt is in the background. Press Escape to cancel binding."
-msgstr "Velg en tast, eller den midterste eller en av sideknappene på musen. I skrivebordsappen virker de også når Gryt ligger i bakgrunnen. Trykk på Esc for å avbryte."
+msgstr "Velg en tast, midtknappen eller en sideknapp på musen. I skrivebordsappen virker snarveiene også når Gryt ligger i bakgrunnen. Trykk på Esc for å avbryte."
 
 #. Everywhere
 #: crates/gryt-core/src/hotkeys.rs
@@ -11814,7 +11844,7 @@ msgstr "Enter"
 #: crates/gryt-core/src/hotkeys.rs
 msgctxt "key"
 msgid "Equal"
-msgstr "Er lik"
+msgstr "Likhetstegn"
 
 #. Everywhere
 #: crates/gryt-core/src/hotkeys.rs
@@ -11897,7 +11927,7 @@ msgstr "Trykk på en tast eller knapp …"
 #: crates/gryt-core/src/hotkeys.rs
 msgctxt "key"
 msgid "Quote"
-msgstr "Sitat"
+msgstr "Apostrof"
 
 #. Everywhere
 #: crates/gryt-core/src/hotkeys.rs
@@ -11955,7 +11985,7 @@ msgstr "Slå mikrofonen din av eller på."
 #. Everywhere
 #: crates/gryt-core/src/hotkeys.rs
 msgid "Your desktop has no global shortcuts portal. Mute, deafen and disconnect only work while Gryt is in front, and push to talk doesn't work at all. KDE Plasma 6 and Hyprland have it."
-msgstr "Skrivebordsmiljøet ditt har ikke globale snarveier. Demping, lyd av og frakobling virker bare når Gryt er i forgrunnen, og trykk for å snakke virker ikke i det hele tatt. KDE Plasma 6 og Hyprland har støtte for det."
+msgstr "Skrivebordsmiljøet ditt har ikke globale snarveier. Demping, lyd av og frakobling virker bare når Gryt er i forgrunnen, og «Trykk for å snakke» virker ikke i det hele tatt. KDE Plasma 6 og Hyprland har støtte for det."
 
 #. Everywhere
 #: crates/gryt-core/src/identity_backup.rs
@@ -12102,7 +12132,7 @@ msgstr "Alle kan bli med på denne serveren."
 #. Everywhere
 #: crates/gryt-core/src/invite_dialog.rs
 msgid "Asked. Somebody who runs this server has to let you in. It’s in your server list now, marked as waiting, and opens on its own once they do."
-msgstr "Forespørselen er sendt. En av dem som driver serveren, må slippe deg inn. Den ligger i serverlisten din nå, merket som ventende, og åpner seg selv når de har gjort det."
+msgstr "Forespørselen er sendt. En av dem som driver serveren, må slippe deg inn. Serveren ligger i listen din nå, merket som ventende, og åpnes av seg selv når det er i orden."
 
 #. Everywhere
 #: crates/gryt-core/src/invite_dialog.rs
@@ -12244,7 +12274,7 @@ msgstr "Du må ha en Gryt-konto for å bli med. Logg inn, så kommer du tilbake 
 #. Everywhere
 #: crates/gryt-core/src/invite_dialog.rs
 msgid "You stop being a member of {name}. Your messages stay and keep your name on them, but your picture there is deleted, and if the server is invite-only you will need a new invite to come back."
-msgstr "Du er ikke lenger medlem av {name}. Meldingene dine blir liggende med navnet ditt på, men bildet ditt der blir slettet. Krever serveren invitasjon, trenger du en ny for å komme tilbake."
+msgstr "Da er du ikke lenger medlem av {name}. Meldingene dine blir liggende med navnet ditt på, men bildet ditt der blir slettet. Krever serveren invitasjon, trenger du en ny for å komme tilbake."
 
 #. Everywhere
 #: crates/gryt-core/src/invite_dialog.rs
@@ -12336,7 +12366,7 @@ msgstr "Legg til en offentlig IP-adresse eller et vertsnavn under Innstillinger 
 #. Everywhere
 #: crates/gryt-core/src/invites.rs
 msgid "Anyone can join this server without a code. Make an invite code when you want to limit uses or time, or give people a role."
-msgstr "Alle kan bli med på denne serveren uten kode. Lag en invitasjonskode når du vil begrense bruk eller tid, eller gi folk en rolle."
+msgstr "Alle kan bli med på denne serveren uten kode. Lag en invitasjonskode når du vil begrense antall bruk eller hvor lenge den varer, eller gi folk en rolle."
 
 #. Everywhere
 #: crates/gryt-core/src/invites.rs
@@ -12346,7 +12376,7 @@ msgstr "Alle som kan bli med på denne serveren, kan bruke denne lenken."
 #. Everywhere
 #: crates/gryt-core/src/invites.rs
 msgid "Copied invite link for {server}"
-msgstr "Kopierte invitasjonslenken til {server}"
+msgstr "Invitasjonslenken til {server} er kopiert"
 
 #. Everywhere
 #: crates/gryt-core/src/invites.rs
@@ -12407,7 +12437,7 @@ msgstr "Kontoen din har fått en ny nøkkel"
 #. Everywhere
 #: crates/gryt-core/src/key_wording.rs
 msgid "A different identity key is vouching for their message key than the one seen before."
-msgstr "En annen identitetsnøkkel enn før går god for meldingsnøkkelen deres."
+msgstr "En annen identitetsnøkkel enn før går god for meldingsnøkkelen."
 
 #. Everywhere
 #: crates/gryt-core/src/key_wording.rs
@@ -12444,7 +12474,7 @@ msgstr "Meldingsnøkkelen er en annen enn før, men den samme identitetsnøkkele
 #. Everywhere
 #: crates/gryt-core/src/lan_discovery.rs
 msgid "Gryt servers announce themselves on the local network. Anything running on the same Wi-Fi or LAN turns up here on its own — no invite needed for the ones that are open to it."
-msgstr "Gryt-servere gir seg til kjenne på lokalnettverket. Alt som kjører på samme wifi eller LAN, dukker opp her av seg selv. Du trenger ikke invitasjon til dem som er åpne for det."
+msgstr "Gryt-servere gir seg til kjenne på lokalnettet. De som kjører på samme wifi eller nettverk, dukker opp her av seg selv. Du trenger ikke invitasjon til dem som er åpne for alle."
 
 #. Everywhere, Phones
 #: crates/gryt-core/src/lan_discovery.rs
@@ -13148,7 +13178,7 @@ msgstr "Serveren avviste det."
 #. Everywhere
 #: crates/gryt-core/src/mls_notice.rs
 msgid "This device can't use encrypted DMs here because your account has the most devices allowed. Remove the ones you no longer use."
-msgstr "Denne enheten kan ikke bruke krypterte direktemeldinger her fordi kontoen din har så mange enheter som er tillatt. Fjern dem du ikke bruker lenger."
+msgstr "Denne enheten kan ikke bruke krypterte direktemeldinger her fordi kontoen din har nådd grensen for antall enheter. Fjern dem du ikke bruker lenger."
 
 #. Everywhere
 #: crates/gryt-core/src/mls_notice.rs
@@ -13178,7 +13208,7 @@ msgstr "Denne enheten er fjernet fra krypterte direktemeldinger på denne server
 #. Everywhere
 #: crates/gryt-core/src/mls_notice.rs
 msgid "This device was taken out of your chat with {peer}. Ask to be added again, and {peer}'s app or another of your devices adds it back."
-msgstr "Denne enheten er tatt ut av samtalen din med {peer}. Be om å bli lagt til igjen, så ordner appen til {peer} eller en av de andre enhetene dine det."
+msgstr "Denne enheten er tatt ut av samtalen din med {peer}. Be om å bli lagt til igjen, så gjør appen til {peer} eller en av de andre enhetene dine det for deg."
 
 #. Everywhere
 #: crates/gryt-core/src/mls_notice.rs
@@ -13249,7 +13279,7 @@ msgstr "Ikke koblet til serveren ennå."
 #. Everywhere
 #: crates/gryt-core/src/moderation.rs
 msgid "Only fills up while {setting} is set to asking first. Approving somebody does not pull them in — they get in the next time they try."
-msgstr "Fylles bare opp når «{setting}» er satt til å spørre først. Å godkjenne noen henter dem ikke inn. De slipper inn neste gang de prøver."
+msgstr "Fylles bare opp når «{setting}» er satt til å spørre først. De du godkjenner, kommer ikke inn med en gang. De slipper inn neste gang de prøver."
 
 #. Everywhere
 #: crates/gryt-core/src/moderation.rs
@@ -13370,7 +13400,7 @@ msgstr "Hvor mye hver server varsler. Du kan også endre det i høyreklikkmenyen
 #. Everywhere
 #: crates/gryt-core/src/notification_prefs.rs
 msgid "Limited to mentions by your global level"
-msgstr "Begrenset til omtaler av det generelle nivået ditt"
+msgstr "Det generelle nivået ditt slipper bare gjennom omtaler"
 
 #. Everywhere
 #: crates/gryt-core/src/notification_prefs.rs
@@ -13408,7 +13438,7 @@ msgstr "Vis et varsel når det kommer en melding et sted du ikke ser på. Det la
 #: crates/gryt-core/src/notification_prefs.rs
 #: crates/gryt-core/src/settings_index_data.rs
 msgid "Show an unread message count on the taskbar icon when the app is not focused."
-msgstr "Vis antall uleste meldinger på ikonet i oppgavelinjen når appen ikke er i fokus."
+msgstr "Vis antall uleste meldinger på ikonet i oppgavelinjen når du bruker en annen app."
 
 #. Everywhere
 #: crates/gryt-core/src/notification_prefs.rs
@@ -13434,7 +13464,7 @@ msgstr "bare omtaler"
 #. Everywhere
 #: crates/gryt-core/src/oidc.rs
 msgid "That didn't go through. Try again."
-msgstr "Det gikk ikke gjennom. Prøv igjen."
+msgstr "Det gikk ikke. Prøv igjen."
 
 #. Everywhere
 #: crates/gryt-core/src/oidc.rs
@@ -13464,7 +13494,7 @@ msgstr "Alle størrelser, noen få kB"
 #. Everywhere
 #: crates/gryt-core/src/owl_designer.rs
 msgid "Avatar saved. Your servers get it next time you connect."
-msgstr "Profilbildet er lagret. Serverne dine får det neste gang du kobler til."
+msgstr "Profilbildet er lagret. Serverne dine får det neste gang du kobler deg til."
 
 #. Everywhere
 #: crates/gryt-core/src/owl_designer.rs
@@ -13675,7 +13705,7 @@ msgstr "{look} – ny"
 #. Everywhere
 #: crates/gryt-core/src/own_devices.rs
 msgid "Couldn't load your devices here."
-msgstr "Kunne ikke laste inn enhetene dine her."
+msgstr "Kunne ikke hente enhetene dine her."
 
 #. Everywhere
 #: crates/gryt-core/src/own_devices.rs
@@ -13685,7 +13715,7 @@ msgstr "Alle enhetene har vært brukt de siste 30 dagene."
 #. Everywhere
 #: crates/gryt-core/src/own_devices.rs
 msgid "None of them has been used for 30 days, on {servers}. They won't get new encrypted DMs there anymore, and if one connects again it deletes the encrypted DMs it has from there."
-msgstr "Ingen av dem har vært brukt på 30 dager, på {servers}. De får ikke nye krypterte direktemeldinger der lenger, og hvis en av dem kobler til igjen, sletter den de krypterte direktemeldingene den har derfra."
+msgstr "Ingen av dem er brukt på {servers} de siste 30 dagene. De får ikke nye krypterte direktemeldinger der lenger, og hvis en av dem kobler seg til igjen, sletter den de krypterte direktemeldingene den har derfra."
 
 #. Everywhere
 #: crates/gryt-core/src/own_devices.rs
@@ -13709,17 +13739,17 @@ msgstr[1] "Fjernet {count} ubrukte enheter"
 #. Everywhere
 #: crates/gryt-core/src/own_devices.rs
 msgid "Removed {removed}, {failed} didn't go through."
-msgstr "Fjernet {removed}, {failed} gikk ikke gjennom."
+msgstr "Fjernet {removed}, men {failed} kunne ikke fjernes."
 
 #. Everywhere
 #: crates/gryt-core/src/own_devices.rs
 msgid "That device won't get new encrypted DMs on {server} anymore. The next time it connects, it deletes the encrypted DMs it has from there. To use it again, sign in and approve it like a new device."
-msgstr "Den enheten får ikke nye krypterte direktemeldinger på {server} lenger. Neste gang den kobler til, sletter den de krypterte direktemeldingene den har derfra. For å bruke den igjen må du logge inn og godkjenne den som en ny enhet."
+msgstr "Den enheten får ikke nye krypterte direktemeldinger på {server} lenger. Neste gang den kobler seg til, sletter den de krypterte direktemeldingene den har derfra. For å bruke den igjen må du logge inn og godkjenne den som en ny enhet."
 
 #. Everywhere
 #: crates/gryt-core/src/own_devices.rs
 msgid "“{device}” won't get new encrypted DMs on {server} anymore. The next time it connects, it deletes the encrypted DMs it has from there. To use it again, sign in and approve it like a new device."
-msgstr "«{device}» får ikke nye krypterte direktemeldinger på {server} lenger. Neste gang enheten kobler til, sletter den de krypterte direktemeldingene den har derfra. For å bruke den igjen må du logge inn og godkjenne den som en ny enhet."
+msgstr "«{device}» får ikke nye krypterte direktemeldinger på {server} lenger. Neste gang enheten kobler seg til, sletter den de krypterte direktemeldingene den har derfra. For å bruke den igjen må du logge inn og godkjenne den som en ny enhet."
 
 #. Everywhere
 #: crates/gryt-core/src/pairing.rs
@@ -13789,12 +13819,12 @@ msgstr "Avslå"
 #. Everywhere
 #: crates/gryt-core/src/pairing.rs
 msgid "Finding the new device…"
-msgstr "Finner den nye enheten …"
+msgstr "Leter etter den nye enheten …"
 
 #. Everywhere
 #: crates/gryt-core/src/pairing.rs
 msgid "Get a new code"
-msgstr "Få en ny kode"
+msgstr "Hent en ny kode"
 
 #. Everywhere
 #: crates/gryt-core/src/pairing.rs
@@ -14018,7 +14048,7 @@ msgstr "Koden er utløpt. Den nye enheten viser en ny."
 #. Everywhere
 #: crates/gryt-core/src/pairing.rs
 msgid "That didn't go through. Try again in a moment."
-msgstr "Det gikk ikke gjennom. Prøv igjen om litt."
+msgstr "Det gikk ikke. Prøv igjen om litt."
 
 #. Everywhere
 #: crates/gryt-core/src/pairing.rs
@@ -14038,7 +14068,7 @@ msgstr "Koden er åtte bokstaver og tall, som 7KQM-X4TD."
 #. Everywhere
 #: crates/gryt-core/src/pairing.rs
 msgid "The code ran out before it was used, so an old one can't be approved by accident. Try again for a new one."
-msgstr "Koden utløp før den ble brukt, så ingen kan godkjenne en gammel kode ved en feil. Prøv igjen for å få en ny."
+msgstr "Koden utløp før den ble brukt, så ingen kan godkjenne en gammel kode ved et uhell. Prøv igjen for å få en ny."
 
 #. Everywhere
 #: crates/gryt-core/src/pairing.rs
@@ -14559,7 +14589,7 @@ msgstr "Nøkkelen til den nye enheten stemmer ikke med QR-koden."
 #. Everywhere
 #: crates/gryt-core/src/pairing_crypto.rs
 msgid "The new device's key doesn't match what it committed to."
-msgstr "Nøkkelen til den nye enheten stemmer ikke med den den oppga først."
+msgstr "Den nye enheten bruker en annen nøkkel enn den oppga først."
 
 #. Everywhere
 #: crates/gryt-core/src/pairing_crypto.rs
@@ -14795,22 +14825,22 @@ msgstr "Tilgangsnøkkel uten navn"
 #. Everywhere
 #: crates/gryt-core/src/peer_pins.rs
 msgid "Another member here has proved this key as theirs."
-msgstr "Et annet medlem her har bevist at de eier denne nøkkelen."
+msgstr "Et annet medlem her har bevist eierskapet til denne nøkkelen."
 
 #. Everywhere
 #: crates/gryt-core/src/peer_pins.rs
 msgid "Another member here proved this key first, so it stays theirs."
-msgstr "Et annet medlem her beviste denne nøkkelen først, så den tilhører fortsatt det medlemmet."
+msgstr "Et annet medlem her beviste eierskapet til denne nøkkelen først, så den tilhører fortsatt det medlemmet."
 
 #. Everywhere
 #: crates/gryt-core/src/peer_pins.rs
 msgid "Another member here proved this same key at the same time, so it's used for neither."
-msgstr "Et annet medlem her beviste den samme nøkkelen samtidig, så den brukes ikke for noen av dem."
+msgstr "Et annet medlem her beviste eierskapet til den samme nøkkelen samtidig, så den brukes ikke for noen av dem."
 
 #. Everywhere
 #: crates/gryt-core/src/peer_pins.rs
 msgid "This member proved this key before, and this binding doesn't."
-msgstr "Dette medlemmet har bevist denne nøkkelen før, men denne nøkkelbindingen gjør det ikke."
+msgstr "Dette medlemmet har bevist eierskapet til denne nøkkelen før, men det gjør ikke denne nøkkelbindingen."
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -14820,7 +14850,7 @@ msgstr "Behandle det som ligger der."
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Acting on other people. All of these still refuse against an equal or higher role."
-msgstr "Gjøre noe med andre. Ingenting av dette virker mot noen med lik eller høyere rolle."
+msgstr "Tiltak mot andre. Ingenting av dette virker mot noen med lik eller høyere rolle."
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -14842,11 +14872,11 @@ msgstr "Administrasjon"
 msgid "Answer bots at the door and decide what they may do."
 msgstr "Svare boter som vil inn, og bestemme hva de får gjøre."
 
-#. Everywhere, Desktop
+#. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
-#: crates/gryt-desktop/src/plus_menu.rs
+msgctxt "permission"
 msgid "Attach files"
-msgstr "Legg ved filer"
+msgstr "Legge ved filer"
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -14876,7 +14906,7 @@ msgstr "Endre selve serveren."
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Create and revoke webhooks."
-msgstr "Lage og trekke tilbake webhooks."
+msgstr "Lage og trekke tilbake webhooker."
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -14910,7 +14940,7 @@ msgstr "Slette andres meldinger."
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
-#: crates/gryt-core/src/server_confirm.rs
+msgctxt "permission"
 msgid "Disconnect from voice"
 msgstr "Koble fra samtalen"
 
@@ -15009,12 +15039,11 @@ msgstr "Administrere meldinger"
 msgid "Manage roles"
 msgstr "Administrere roller"
 
-#. Everywhere, Desktop
+#. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
-#: crates/gryt-desktop/src/rail_menu.rs
-#: crates/gryt-desktop/src/server_menu.rs
+msgctxt "permission"
 msgid "Manage server"
-msgstr "Administrer serveren"
+msgstr "Administrere serveren"
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -15024,7 +15053,7 @@ msgstr "Administrere sidelinjen"
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Manage webhooks"
-msgstr "Administrere webhooks"
+msgstr "Administrere webhooker"
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -15071,7 +15100,7 @@ msgstr "Åpne en offentlig nettleser"
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Open the server's browser empty, for everyone in the channel who may join it."
-msgstr "Åpne nettleseren på serveren tom, for alle i kanalen som har lov til å bli med i den."
+msgstr "Åpne en tom nettleser på serveren, for alle i kanalen som har lov til å bli med i den."
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -15106,7 +15135,7 @@ msgstr "Sende en melding til moderatorene."
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Put a picture across the top of their member card."
-msgstr "Sette et bilde øverst på medlemskortet sitt."
+msgstr "Sette et bilde øverst på profilkortet sitt."
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -15136,7 +15165,7 @@ msgstr "Se hvem som er utestengt, uten å kunne utestenge flere."
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Reading is a permission of its own — a role without it is here and cannot see the place."
-msgstr "Lesing er en egen tillatelse. En rolle uten den er her, men kan ikke se noe."
+msgstr "Lesing er en egen tillatelse. Uten den er de på serveren, men kan ikke lese noe."
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -15231,7 +15260,7 @@ msgstr "Skillelinjer, mellomrom og rekkefølgen ting står i."
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Server mute, and time somebody out."
-msgstr "Dempe noen på serveren, også for en stund."
+msgstr "Dempe noen på serveren, eventuelt bare for en stund."
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -15410,7 +15439,7 @@ msgstr "Lag en kode du kan dele med venner, og se hvem som har brukt den."
 #. Everywhere
 #: crates/gryt-core/src/phone_tour.rs
 msgid "Okay! You'll find the tour under You if you want it later."
-msgstr "Greit! Du finner omvisningen i fanen Du hvis du vil ha den senere."
+msgstr "Greit! Du finner omvisningen i fanen «Du» hvis du vil ha den senere."
 
 #. Everywhere
 #: crates/gryt-core/src/phone_tour.rs
@@ -15437,7 +15466,7 @@ msgstr "Trykk her for å hoppe mellom serverne du er med på, eller legge til en
 #. Everywhere
 #: crates/gryt-core/src/phone_tour.rs
 msgid "Tap the server's name for its menu. Server settings is in there."
-msgstr "Trykk på navnet til serveren for å åpne menyen. Der ligger Serverinnstillinger."
+msgstr "Trykk på navnet til serveren for å åpne menyen. Der finner du serverinnstillingene."
 
 #. Everywhere
 #: crates/gryt-core/src/phone_tour.rs
@@ -15478,7 +15507,7 @@ msgstr "Kunne ikke beskjære bildet"
 #. Everywhere
 #: crates/gryt-core/src/picture_crop.rs
 msgid "Couldn't set the server picture. You can set it in Server settings."
-msgstr "Kunne ikke sette serverbildet. Du kan gjøre det i Serverinnstillinger."
+msgstr "Kunne ikke bytte serverbildet. Du kan gjøre det i serverinnstillingene."
 
 #. Everywhere
 #: crates/gryt-core/src/picture_crop.rs
@@ -15579,7 +15608,7 @@ msgstr "Forny for å kunne skrive igjen"
 #. Everywhere
 #: crates/gryt-core/src/plan_mode.rs
 msgid "Renew · €{amount}"
-msgstr "Forny · €{amount}"
+msgstr "Forny · {amount} euro"
 
 #. Everywhere
 #: crates/gryt-core/src/plan_mode.rs
@@ -15618,17 +15647,17 @@ msgstr "Betalingen for {server} gikk ikke gjennom."
 #. Everywhere
 #: crates/gryt-core/src/plan_mode.rs
 msgid "This server is paused, so that didn't go through."
-msgstr "Denne serveren er satt på pause, så det gikk ikke gjennom."
+msgstr "Denne serveren er satt på pause, så det gikk ikke."
 
 #. Everywhere
 #: crates/gryt-core/src/plan_mode.rs
 msgid "This server is read-only right now, so that didn't go through."
-msgstr "Denne serveren er skrivebeskyttet akkurat nå, så det gikk ikke gjennom."
+msgstr "Denne serveren er skrivebeskyttet akkurat nå, så det gikk ikke."
 
 #. Everywhere
 #: crates/gryt-core/src/plan_mode.rs
 msgid "Until {date}"
-msgstr "Til og med {date}"
+msgstr "Fram til {date}"
 
 #. Everywhere
 #: crates/gryt-core/src/plan_mode.rs
@@ -15668,7 +15697,7 @@ msgstr "{server} er skrivebeskyttet inntil videre"
 #. Everywhere
 #: crates/gryt-core/src/plan_mode.rs
 msgid "€{amount} for {server} didn’t go through on {date}"
-msgstr "€{amount} for {server} gikk ikke gjennom {date}"
+msgstr "Betalingen på {amount} euro for {server} gikk ikke gjennom {date}"
 
 #. Everywhere
 #: crates/gryt-core/src/polls.rs
@@ -15719,7 +15748,7 @@ msgstr "Profilbildet er fjernet, men {failed} av de {total} serverne dine viser 
 #. Everywhere
 #: crates/gryt-core/src/profile_settings.rs
 msgid "Avatar removed. Your servers catch up next time you connect."
-msgstr "Profilbildet er fjernet. Serverne dine får det med seg neste gang du kobler til."
+msgstr "Profilbildet er fjernet. Serverne dine får det med seg neste gang du kobler deg til."
 
 #. Everywhere
 #: crates/gryt-core/src/profile_settings.rs
@@ -15817,15 +15846,15 @@ msgstr "Bruk på alle servere"
 #: crates/gryt-core/src/profile_settings.rs
 msgid "Synced, but avatar failed on {failed}/{count} server"
 msgid_plural "Synced, but avatar failed on {failed}/{count} servers"
-msgstr[0] "Oppdatert, men profilbildet mislyktes på {failed}/{count} server"
-msgstr[1] "Oppdatert, men profilbildet mislyktes på {failed}/{count} servere"
+msgstr[0] "Profilen er oppdatert, men profilbildet kom ikke med på {failed} av {count} server"
+msgstr[1] "Profilen er oppdatert, men profilbildet kom ikke med på {failed} av {count} servere"
 
 #. Everywhere
 #: crates/gryt-core/src/profile_settings.rs
 msgid "Synced, but the avatar could not be cleared on {failed}/{count} server"
 msgid_plural "Synced, but the avatar could not be cleared on {failed}/{count} servers"
-msgstr[0] "Oppdatert, men profilbildet kunne ikke fjernes på {failed}/{count} server"
-msgstr[1] "Oppdatert, men profilbildet kunne ikke fjernes på {failed}/{count} servere"
+msgstr[0] "Profilen er oppdatert, men profilbildet kunne ikke fjernes på {failed} av {count} server"
+msgstr[1] "Profilen er oppdatert, men profilbildet kunne ikke fjernes på {failed} av {count} servere"
 
 #. Everywhere
 #: crates/gryt-core/src/profile_settings.rs
@@ -15840,7 +15869,7 @@ msgstr "Du er bare på denne serveren, så det er ingen andre å kopiere til."
 #. Everywhere
 #: crates/gryt-core/src/profile_settings.rs
 msgid "This is how other people on {server} see you."
-msgstr "Slik ser andre på {server} deg."
+msgstr "Slik ser du ut for andre på {server}."
 
 #. Everywhere
 #: crates/gryt-core/src/profile_settings.rs
@@ -15915,7 +15944,7 @@ msgstr "Navnet ditt på hver server blir som før."
 #. Everywhere
 #: crates/gryt-core/src/profile_settings.rs
 msgid "Your video goes to the {some} of {total} servers that take one. The others keep your current avatar."
-msgstr "Videoen legges ut på {some} av {total} servere, de som støtter det. De andre beholder profilbildet du har nå."
+msgstr "Videoen legges ut på de {some} av {total} serverne dine som støtter det. De andre beholder profilbildet du har nå."
 
 #. Everywhere
 #: crates/gryt-core/src/profile_settings.rs
@@ -15930,7 +15959,7 @@ msgstr "Ukjent feil"
 #. Everywhere
 #: crates/gryt-core/src/push_to_talk.rs
 msgid "Bind push to talk"
-msgstr "Velg tast for trykk for å snakke"
+msgstr "Velg tast for «Trykk for å snakke»"
 
 #. Everywhere
 #: crates/gryt-core/src/push_to_talk.rs
@@ -15956,7 +15985,7 @@ msgstr "Trykk på noe annet for å endre, eller bekreft nedenfor."
 #: crates/gryt-core/src/push_to_talk.rs
 #: crates/gryt-core/src/settings_index_data.rs
 msgid "Push to Talk Key"
-msgstr "Tast for trykk for å snakke"
+msgstr "Tast for «Trykk for å snakke»"
 
 #. Everywhere
 #: crates/gryt-core/src/push_to_talk.rs
@@ -15967,7 +15996,7 @@ msgstr "Trykk for å dempe"
 #. Everywhere
 #: crates/gryt-core/src/push_to_talk.rs
 msgid "Push to talk is on, but nothing is bound to it yet. Press a key, or the middle or a side mouse button."
-msgstr "Trykk for å snakke er på, men du har ikke valgt noen tast ennå. Trykk på en tast, midtknappen eller en sideknapp på musen."
+msgstr "«Trykk for å snakke» er på, men du har ikke valgt noen tast ennå. Trykk på en tast, midtknappen eller en sideknapp på musen."
 
 #. Everywhere
 #: crates/gryt-core/src/rail_card.rs
@@ -16200,7 +16229,7 @@ msgstr "Personen fjernes nå, men kan bli med igjen. Meldingene blir liggende."
 #. Everywhere
 #: crates/gryt-core/src/reports.rs
 msgid "This came from an encrypted DM, so the server never had a copy. It's what the reporter's app says the message was."
-msgstr "Dette kommer fra en kryptert direktemelding, så serveren har aldri hatt noen kopi. Teksten er det appen til den som rapporterte, sier at det sto i meldingen."
+msgstr "Dette kommer fra en kryptert direktemelding, så serveren har aldri hatt noen kopi. Teksten er hentet fra appen til den som rapporterte, og kan ikke bekreftes."
 
 #. Everywhere
 #: crates/gryt-core/src/reports.rs
@@ -16279,12 +16308,12 @@ msgstr "Legg til et spill: {name}"
 #. Everywhere
 #: crates/gryt-core/src/rich_presence_page.rs
 msgid "Another program is holding the game connection, so games can’t reach Gryt."
-msgstr "Et annet program holder på spilltilkoblingen, så spill når ikke fram til Gryt."
+msgstr "Et annet program bruker spilltilkoblingen, så spill når ikke fram til Gryt."
 
 #. Everywhere
 #: crates/gryt-core/src/rich_presence_page.rs
 msgid "Discord application id: {id}\nName: {name}\n\nFound through Gryt's Rich Presence, where it showed as an unknown app."
-msgstr "Discord-program-ID: {id}\nNavn: {name}\n\nFunnet via Rich Presence i Gryt, der det dukket opp som et ukjent program."
+msgstr "Application ID hos Discord: {id}\nNavn: {name}\n\nFunnet via Rich Presence i Gryt, der det dukket opp som et ukjent program."
 
 #. Everywhere
 #: crates/gryt-core/src/rich_presence_page.rs
@@ -16294,7 +16323,7 @@ msgstr "Ikke vis"
 #. Everywhere
 #: crates/gryt-core/src/rich_presence_page.rs
 msgid "Every ten seconds Gryt checks which programs are running against a public list of about 10,000 games and a few apps. The list of what you have running never leaves this computer."
-msgstr "Hvert tiende sekund sjekker Gryt hvilke programmer som kjører, mot en offentlig liste over rundt 10 000 spill og noen få apper. Oversikten over hva du har åpent, forlater aldri denne datamaskinen."
+msgstr "Hvert tiende sekund sammenligner Gryt programmene som kjører, med en offentlig liste over rundt 10 000 spill og noen få apper. Oversikten over hva du har åpent, forlater aldri denne datamaskinen."
 
 #. Everywhere
 #: crates/gryt-core/src/rich_presence_page.rs
@@ -16469,12 +16498,12 @@ msgstr "{name} kom først til spilltilkoblingen, så spill sier fra til {name} i
 #. Everywhere
 #: crates/gryt-core/src/rich_presence_page.rs
 msgid "{name} is holding the game connection, so games can’t reach Gryt."
-msgstr "{name} holder på spilltilkoblingen, så spill når ikke fram til Gryt."
+msgstr "{name} bruker spilltilkoblingen, så spill når ikke fram til Gryt."
 
 #. Everywhere
 #: crates/gryt-core/src/rich_presence_page.rs
 msgid "{name} is holding the game connection, so games report to {name} instead of Gryt."
-msgstr "{name} holder på spilltilkoblingen, så spill sier fra til {name} i stedet for Gryt."
+msgstr "{name} bruker spilltilkoblingen, så spill sier fra til {name} i stedet for Gryt."
 
 #. Everywhere
 #: crates/gryt-core/src/role_grid.rs
@@ -16525,7 +16554,7 @@ msgstr "Tar bort: {permissions}"
 #. Everywhere
 #: crates/gryt-core/src/role_grid.rs
 msgid "The floor. Somebody with no role at all."
-msgstr "Bunnen. En som ikke har noen rolle."
+msgstr "Det laveste nivået. For dem som ikke har noen rolle."
 
 #. Everywhere
 #: crates/gryt-core/src/role_grid.rs
@@ -16727,12 +16756,12 @@ msgstr "Kan gis med en invitasjon"
 #. Everywhere
 #: crates/gryt-core/src/role_settings.rs
 msgid "Create role"
-msgstr "Opprett rolle"
+msgstr "Lag rolle"
 
 #. Everywhere
 #: crates/gryt-core/src/role_settings.rs
 msgid "Everything after this saves as you edit it."
-msgstr "Alt etter dette lagres mens du redigerer."
+msgstr "Når rollen er laget, lagres alt mens du redigerer."
 
 #. Everywhere
 #: crates/gryt-core/src/role_settings.rs
@@ -16742,12 +16771,12 @@ msgstr "Gi den et navn først."
 #. Everywhere
 #: crates/gryt-core/src/role_settings.rs
 msgid "Guests only reach this server at all if it accepts self-signed identities — GRYT_IDENTITY_TIERS on the server. Where it does not, the guest default is never used."
-msgstr "Gjester kommer bare inn på denne serveren hvis den godtar selvsignerte identiteter, altså GRYT_IDENTITY_TIERS på serveren. Gjør den ikke det, blir standardrollen for gjester aldri brukt."
+msgstr "Gjester kommer bare inn på denne serveren hvis den godtar selvsignerte identiteter (GRYT_IDENTITY_TIERS på serveren). Gjør den ikke det, blir standardrollen for gjester aldri brukt."
 
 #. Everywhere
 #: crates/gryt-core/src/role_settings.rs
 msgid "It only ever promotes. Nobody is moved down for going quiet, and anyone already holding a higher role is left where they are. Checked when somebody joins and after they post, so a role earned while they were away arrives the next time they turn up."
-msgstr "Den flytter bare folk oppover. Ingen flyttes ned fordi de har vært stille, og de som alt har en høyere rolle, beholder den. Det sjekkes når noen blir med og etter at de har skrevet noe, så en rolle du har gjort deg fortjent til mens du var borte, får du neste gang du er innom."
+msgstr "Den flytter bare folk oppover. Ingen flyttes ned fordi de har vært stille, og de som allerede har en høyere rolle, beholder den. Det sjekkes når noen blir med og etter at de har skrevet noe, så en rolle du har gjort deg fortjent til mens du var borte, får du neste gang du er innom."
 
 #. Everywhere
 #: crates/gryt-core/src/role_settings.rs
@@ -16767,7 +16796,7 @@ msgstr "Av for alle roller til du slår det på. Når det er på, kan en invitas
 #. Everywhere
 #: crates/gryt-core/src/role_settings.rs
 msgid "Split by how they proved who they are. An account is a durable identity a certificate authority vouched for; a guest is a key generated in the browser, which anybody can throw away and mint again. Only new members are affected — changing this never re-sorts the people already here."
-msgstr "Avhenger av hvordan de har vist hvem de er. En konto er en varig identitet som en sertifikatutsteder går god for. En gjest er en nøkkel laget i nettleseren, og den kan hvem som helst kaste og lage på nytt. Dette gjelder bare nye medlemmer. De som alt er her, beholder rollene sine."
+msgstr "Avhenger av hvordan de har vist hvem de er. En konto er en varig identitet som en sertifikatutsteder går god for. En gjest er en nøkkel laget i nettleseren, og den kan hvem som helst kaste og lage på nytt. Dette gjelder bare nye medlemmer. De som allerede er her, beholder rollene sine."
 
 #. Everywhere
 #: crates/gryt-core/src/role_settings.rs
@@ -16910,12 +16939,12 @@ msgstr "{roles} kan ikke se mappen eller noe i den."
 #. Everywhere
 #: crates/gryt-core/src/sealed_attachment.rs
 msgid "This file is damaged and can't be opened."
-msgstr "Filen er skadet og kan ikke åpnes."
+msgstr "Filen er ødelagt og kan ikke åpnes."
 
 #. Everywhere
 #: crates/gryt-core/src/sealed_message.rs
 msgid "A message with no recipients cannot be read by anybody."
-msgstr "En melding uten mottakere kan ikke leses av noen."
+msgstr "Ingen kan lese en melding uten mottakere."
 
 #. Everywhere
 #: crates/gryt-core/src/sealed_message.rs
@@ -16994,6 +17023,11 @@ msgstr "Utesteng fra serveren"
 #: crates/gryt-core/src/server_confirm.rs
 msgid "Delete item?"
 msgstr "Slette elementet?"
+
+#. Everywhere
+#: crates/gryt-core/src/server_confirm.rs
+msgid "Disconnect from voice"
+msgstr "Koble fra samtalen"
 
 #. Everywhere
 #: crates/gryt-core/src/server_confirm.rs
@@ -17104,7 +17138,7 @@ msgstr "Du kan dessverre ikke bli med på {host}."
 #. Everywhere
 #: crates/gryt-core/src/server_error.rs
 msgid "That action was refused."
-msgstr "Det ble avvist."
+msgstr "Handlingen ble avvist."
 
 #. Everywhere
 #: crates/gryt-core/src/server_error.rs
@@ -17124,7 +17158,7 @@ msgstr "Du må ha en Gryt-konto for å bli med på denne serveren."
 #. Everywhere
 #: crates/gryt-core/src/server_error.rs
 msgid "Too many incorrect invite attempts. Please wait."
-msgstr "For mange feil invitasjonsforsøk. Vent litt."
+msgstr "For mange forsøk med feil invitasjonskode. Vent litt."
 
 #. Everywhere
 #: crates/gryt-core/src/server_error.rs
@@ -17134,7 +17168,7 @@ msgstr "Du har ikke lov til å bli med på denne serveren."
 #. Everywhere
 #: crates/gryt-core/src/server_error.rs
 msgid "You can re-apply to join this server or remove it from your list. Check the server settings for more options."
-msgstr "Du kan be om å få bli med på nytt eller fjerne serveren fra listen din. Du finner flere valg i serverinnstillingene."
+msgstr "Du kan be på nytt om å få bli med, eller fjerne serveren fra listen din. Du finner flere valg i serverinnstillingene."
 
 #. Everywhere
 #: crates/gryt-core/src/server_error.rs
@@ -17154,12 +17188,12 @@ msgstr "Slipp dem inn under Medlemmer"
 #. Everywhere
 #: crates/gryt-core/src/server_home.rs
 msgid "Needs you"
-msgstr "Trenger deg"
+msgstr "Venter på deg"
 
 #. Everywhere
 #: crates/gryt-core/src/server_home.rs
 msgid "Nothing needs you right now."
-msgstr "Ingenting trenger deg akkurat nå."
+msgstr "Ingenting venter på deg akkurat nå."
 
 #. Everywhere
 #: crates/gryt-core/src/server_home.rs
@@ -17170,7 +17204,7 @@ msgstr "Pålogget nå"
 #: crates/gryt-core/src/server_home.rs
 #: crates/gryt-core/src/storage.rs
 msgid "Review"
-msgstr "Se på"
+msgstr "Se gjennom"
 
 #. Everywhere
 #: crates/gryt-core/src/server_home.rs
@@ -17356,7 +17390,7 @@ msgstr "Visningsnavn"
 #. Everywhere
 #: crates/gryt-core/src/server_overview.rs
 msgid "Each one loads through this server, so the server it’s from never sees who reads it. This server can’t check what the picture shows."
-msgstr "Alle lastes gjennom denne serveren, så serveren de kommer fra, ser aldri hvem som leser dem. Denne serveren kan ikke sjekke hva bildet viser."
+msgstr "Emojiene lastes gjennom denne serveren, så serveren de kommer fra, får aldri vite hvem som ser dem. Denne serveren kan ikke sjekke hva bildene viser."
 
 #. Everywhere
 #: crates/gryt-core/src/server_overview.rs
@@ -17595,12 +17629,12 @@ msgstr "Kanal for systemmeldinger"
 #. Everywhere
 #: crates/gryt-core/src/server_overview.rs
 msgid "The messages wait here for up to an hour, locked so this server can’t read them. Turned off, a member’s old messages stay on the device they link from, unless another of their servers carries them."
-msgstr "Meldingene ligger her i opptil en time, låst så denne serveren ikke kan lese dem. Når dette er av, blir de gamle meldingene liggende på enheten medlemmet kobler til fra, med mindre en annen av serverne deres tar dem med."
+msgstr "Meldingene ligger her i opptil en time, låst så denne serveren ikke kan lese dem. Når dette er av, blir de gamle meldingene liggende på den gamle enheten, med mindre en annen av serverne medlemmet er på, tar dem med."
 
 #. Everywhere
 #: crates/gryt-core/src/server_overview.rs
 msgid "This server can’t check uploads in a sandbox, so it shrinks pictures itself and can’t take videos. Hosting from the Gryt desktop app, or with Docker, does both."
-msgstr "Denne serveren kan ikke sjekke opplastinger i en sandkasse. Derfor krymper den bilder selv og tar ikke imot video. Kjører du serveren fra Gryt-appen på datamaskinen eller med Docker, får du begge deler."
+msgstr "Denne serveren kan ikke sjekke opplastinger i en sandkasse. Derfor krymper den bilder selv og tar ikke imot video. Kjører du serveren fra skrivebordsappen eller med Docker, får du begge deler."
 
 #. Everywhere
 #: crates/gryt-core/src/server_overview.rs
@@ -17637,7 +17671,7 @@ msgstr "Bruk et bilde i PNG, JPEG, WebP, GIF eller AVIF, eller en video i MP4 el
 #. Everywhere
 #: crates/gryt-core/src/server_overview.rs
 msgid "When disabled, the server’s public info endpoint is hidden. Non-members will not be able to see the server name, description, or member count before joining."
-msgstr "Når dette er av, skjules den offentlige informasjonen om serveren. De som ikke er medlem, kan da ikke se navn, beskrivelse eller antall medlemmer før de blir med."
+msgstr "Når dette er av, skjules den offentlige informasjonen om serveren. De som ikke er medlemmer, kan da ikke se navn, beskrivelse eller antall medlemmer før de blir med."
 
 #. Everywhere
 #: crates/gryt-core/src/server_overview.rs
@@ -17668,16 +17702,6 @@ msgstr "Blokkert: Serveren på denne adressen har en annen identitet enn den du 
 #: crates/gryt-core/src/server_pins.rs
 msgid "Blocked: this server proved its identity before and no longer does. If you rebuilt it on purpose, remove it from the blocked list in settings."
 msgstr "Blokkert: Denne serveren har bevist identiteten sin før, men gjør det ikke lenger. Hvis du har satt den opp på nytt med vilje, fjerner du den fra blokkeringslisten i innstillingene."
-
-#. Everywhere
-#: crates/gryt-core/src/server_pins.rs
-msgid "Error: Not an EC public JWK"
-msgstr "Error: Not an EC public JWK"
-
-#. Everywhere
-#: crates/gryt-core/src/server_pins.rs
-msgid "Error: Not base64url"
-msgstr "Error: Not base64url"
 
 #. Everywhere
 #: crates/gryt-core/src/server_pins.rs
@@ -17722,7 +17746,7 @@ msgstr "Beviset er utløpt"
 #. Everywhere
 #: crates/gryt-core/src/server_pins.rs
 msgid "Proof is not self-consistent."
-msgstr "Beviset stemmer ikke med seg selv."
+msgstr "Beviset er selvmotsigende."
 
 #. Everywhere
 #: crates/gryt-core/src/server_pins.rs
@@ -17752,12 +17776,12 @@ msgstr "Serveren ble blokkert."
 #. Everywhere
 #: crates/gryt-core/src/server_pins.rs
 msgid "This server's clock is about {time} ahead of yours, so its identity proof looked expired. If it is your server, turn on time sync."
-msgstr "Klokken på denne serveren går rundt {time} foran din, så identitetsbeviset så utløpt ut. Er det din server, bør du slå på tidssynkronisering."
+msgstr "Klokken på denne serveren går rundt {time} foran din. Derfor ser identitetsbeviset ut til å være utløpt. Er det din server, bør du slå på tidssynkronisering."
 
 #. Everywhere
 #: crates/gryt-core/src/server_pins.rs
 msgid "This server's clock is about {time} behind yours, so its identity proof looked expired. If it is your server, turn on time sync."
-msgstr "Klokken på denne serveren går rundt {time} etter din, så identitetsbeviset så utløpt ut. Er det din server, bør du slå på tidssynkronisering."
+msgstr "Klokken på denne serveren går rundt {time} etter din. Derfor ser identitetsbeviset ut til å være utløpt. Er det din server, bør du slå på tidssynkronisering."
 
 #. Everywhere
 #: crates/gryt-core/src/server_pins.rs
@@ -17950,7 +17974,7 @@ msgstr[1] "Søk blant {count} medlemmer"
 #. Everywhere
 #: crates/gryt-core/src/server_roles.rs
 msgid "Who holds which role. Somebody can hold several, and the roles add up. They can do anything any of their roles allows. What each role can do is on the Role editor tab. You can only give a role to somebody you outrank. And only roles below your own rank. Only the main owner can add or remove owners."
-msgstr "Hvem som har hvilken rolle. Du kan ha flere roller, og de legges sammen: Du får gjøre alt minst én av dem tillater. Hva hver rolle kan gjøre, ser du i fanen Rolleredigering. Du kan bare gi roller til folk med lavere rang enn deg, og bare roller under din egen rang. Bare hovedeieren kan legge til eller fjerne eiere."
+msgstr "Hvem som har hvilken rolle. Du kan ha flere roller, og de legges sammen: Du får gjøre alt minst én av dem tillater. Hva hver rolle kan gjøre, ser du i fanen «Rolleredigering». Du kan bare gi roller til folk med lavere rang enn deg, og bare roller under din egen rang. Bare hovedeieren kan legge til eller fjerne eiere."
 
 #. Everywhere, Phones
 #: crates/gryt-core/src/server_settings.rs
@@ -18037,7 +18061,7 @@ msgstr "Spør for hver server"
 #. Everywhere
 #: crates/gryt-core/src/server_theme.rs
 msgid "Change it later in Settings › Theme, or by right-clicking the server."
-msgstr "Du kan bytte senere under Innstillinger › Tema eller ved å høyreklikke på serveren."
+msgstr "Du kan bytte senere under Innstillinger → Tema eller ved å høyreklikke på serveren."
 
 #. Everywhere
 #: crates/gryt-core/src/server_theme.rs
@@ -18097,7 +18121,7 @@ msgstr "Temaene dine"
 #. Everywhere
 #: crates/gryt-core/src/service_status.rs
 msgid "Can't reach Gryt accounts right now. Servers you're already in still work. You can't sign in or out until accounts are back."
-msgstr "Får ikke kontakt med Gryt-kontoer akkurat nå. Servere du allerede er på, fungerer fortsatt. Du kan ikke logge inn eller ut før kontoene er oppe igjen."
+msgstr "Får ikke kontakt med kontotjenesten til Gryt akkurat nå. Servere du allerede er på, fungerer fortsatt. Du kan ikke logge inn eller ut før tjenesten er oppe igjen."
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/service_status.rs
@@ -18113,7 +18137,7 @@ msgstr "Du er ikke på nett, så Gryt kunne ikke sjekke kontoen din. Den sjekkes
 #. Everywhere
 #: crates/gryt-core/src/session.rs
 msgid "Failed to create the topic"
-msgstr "Kunne ikke opprette emnet"
+msgstr "Kunne ikke lage emnet"
 
 #. Everywhere
 #: crates/gryt-core/src/session.rs
@@ -18138,7 +18162,7 @@ msgstr "Svaret fra testrommet var ufullstendig."
 #. Everywhere
 #: crates/gryt-core/src/session.rs
 msgid "Thread failed"
-msgstr "Tråden mislyktes"
+msgstr "Noe gikk galt med tråden"
 
 #. Everywhere
 #: crates/gryt-core/src/session.rs
@@ -18163,7 +18187,7 @@ msgstr "Kunne ikke lese den lagrede innloggingen din. Logg inn på nytt for å k
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
 msgid "A floating overlay with live microphone information."
-msgstr "En visning over appen med direkte informasjon om mikrofonen."
+msgstr "En visning over appen med informasjon om mikrofonen, oppdatert hele tiden."
 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18183,7 +18207,7 @@ msgstr "Et bilde øverst på kortet ditt, på servere som lar deg laste opp et."
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
 msgid "A theme can name any typeface. Letting Gryt fetch the ones you do not already have means Google sees your address and that you are running Gryt. Off, a theme that names one falls back to a face you have."
-msgstr "Et tema kan be om hvilken som helst skrifttype. Hvis Gryt får hente dem du ikke har fra før, ser Google adressen din og at du bruker Gryt. Når dette er av, brukes en skrifttype du allerede har."
+msgstr "Et tema kan be om hvilken som helst skrifttype. Hvis Gryt får hente dem du ikke har fra før, ser Google IP-adressen din og at du bruker Gryt. Når dette er av, brukes en skrifttype du allerede har."
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18282,7 +18306,7 @@ msgstr "Kompressor"
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
 msgid "Cozy with pictures and names, Compact with one line per message, or Bubbles like most messaging apps. Only changes this device."
-msgstr "Luftig med bilder og navn, Kompakt med én linje per melding, eller Bobler som i de fleste meldingsapper. Endrer bare denne enheten."
+msgstr "Luftig med bilder og navn, Kompakt med én linje per melding, eller Bobler som i de fleste meldingsapper. Gjelder bare denne enheten."
 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18353,12 +18377,12 @@ msgstr "Maskinvareakselerasjon"
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
 msgid "Hold this key or mouse button to mute your microphone. Only shown while input mode is voice activity."
-msgstr "Hold inne denne tasten eller museknappen for å dempe mikrofonen. Vises bare når inndatamodus er taleaktivering."
+msgstr "Hold inne denne tasten eller museknappen for å dempe mikrofonen. Vises bare når inndatamodus er «Taleaktivering»."
 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
 msgid "Hold this key or mouse button to transmit your microphone. Only shown while input mode is push to talk."
-msgstr "Hold inne denne tasten eller museknappen for å sende lyd fra mikrofonen. Vises bare når inndatamodus er trykk for å snakke."
+msgstr "Hold inne denne tasten eller museknappen for å sende lyd fra mikrofonen. Vises bare når inndatamodus er «Trykk for å snakke»."
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18412,7 +18436,7 @@ msgstr "La meldingene du sender, stå til venstre sammen med alle andres, eller 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
 msgid "Keyboard and mouse-button shortcuts, including your push-to-talk key."
-msgstr "Snarveier på tastaturet og museknappene, også tasten for trykk for å snakke."
+msgstr "Snarveier på tastaturet og museknappene, også tasten du holder inne for å snakke."
 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18430,7 +18454,7 @@ msgstr "Last inn innhold fra lenker automatisk"
 #: crates/gryt-core/src/settings_index_data.rs
 #: crates/gryt-desktop/src/tile_picker.rs
 msgid "Lowest possible latency. Disables all audio processing, enables push-to-talk, caps bitrate at 128kbps (studio quality), and optimizes Opus packetization (10ms frames)."
-msgstr "Lavest mulig forsinkelse. Slår av all lydbehandling, slår på trykk for å snakke, begrenser bitraten til 128 kbps (studiokvalitet) og bruker korte Opus-pakker (10 ms)."
+msgstr "Lavest mulig forsinkelse. Slår av all lydbehandling, slår på «Trykk for å snakke», begrenser bitraten til 128 kbps (studiokvalitet) og bruker korte Opus-pakker (10 ms)."
 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18449,7 +18473,7 @@ msgstr "Mikrofonvolum"
 #: crates/gryt-core/src/settings_index_data.rs
 #: crates/gryt-core/src/user_settings.rs
 msgid "Minimize to tray on close"
-msgstr "Minimer til systemstatusfeltet ved lukking"
+msgstr "Minimer til systemstatusfeltet når du lukker vinduet"
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18512,7 +18536,7 @@ msgstr "Avspilling"
 #: crates/gryt-core/src/settings_index_data.rs
 #: crates/gryt-core/src/user_settings.rs
 msgid "Players from YouTube, Spotify, Twitch and the like, and pictures and videos linked from other sites, load from those sites, which can see that you opened them. Off, they wait for you to press Load. On an up-to-date server, pictures on link previews come through the server and show either way."
-msgstr "Avspillere fra blant annet YouTube, Spotify og Twitch, og bilder og videoer fra andre nettsteder, lastes fra nettstedene selv. De kan da se at du åpnet dem. Når dette er av, lastes de først når du trykker på Last inn. På en oppdatert server går bildene i forhåndsvisninger av lenker gjennom serveren, og de vises uansett."
+msgstr "Avspillere fra blant annet YouTube, Spotify og Twitch, og bilder og videoer fra andre nettsteder, lastes fra nettstedene selv. De kan da se at du åpnet dem. Når dette er av, lastes de først når du trykker på «Last inn». På en oppdatert server går bildene i forhåndsvisninger av lenker gjennom serveren, og de vises uansett."
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18608,7 +18632,7 @@ msgstr "Vises på kortet ditt når du ikke spiller noe."
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
 msgid "Shown under your name on your card."
-msgstr "Vises under navnet ditt på kortet ditt."
+msgstr "Vises under navnet på kortet ditt."
 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18675,7 +18699,7 @@ msgstr "Hvor store meldingene er, med en forhåndsvisning under."
 #: crates/gryt-core/src/settings_index_data.rs
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "The volume your voice is brought to. Lower is quieter, higher is louder."
-msgstr "Volumet stemmen din justeres til. Lavere er svakere, høyere er sterkere."
+msgstr "Volumet stemmen din justeres til. Lavere verdi gir svakere lyd, og høyere gir sterkere."
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18727,7 +18751,7 @@ msgstr "Bruker grafikkortet til å tegne appen. Slå det av hvis du ser feil på
 #: crates/gryt-core/src/settings_index_data.rs
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Voice activity transmits whenever you speak above the noise gate. Push to talk only transmits while you hold a key, and hides the gate below."
-msgstr "Taleaktivering sender når du snakker høyere enn støysperren. Trykk for å snakke sender bare mens du holder inne en tast, og skjuler støysperren nedenfor."
+msgstr "«Taleaktivering» sender når du snakker høyere enn støysperren. «Trykk for å snakke» sender bare mens du holder inne en tast, og skjuler støysperren nedenfor."
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18755,7 +18779,7 @@ msgstr "Måter å støtte prosjektet på."
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
 msgid "What a channel with exactly two people in it looks like. One large and one small puts the other person in the panel and you in the corner; same size gives you both the same tile, stacked in the sidebar and side by side once there is room."
-msgstr "Slik ser en kanal med akkurat to personer ut. «En stor og en liten» viser den andre i panelet og deg i hjørnet. «Samme størrelse» gir dere like store ruter, over hverandre i sidelinjen og ved siden av hverandre når det er plass."
+msgstr "Slik ser en kanal med akkurat to personer ut. «En stor og en liten» viser den andre i panelet og deg i hjørnet. «Samme størrelse» gir dere like store ruter, under hverandre i sidelinjen og ved siden av hverandre når det er plass."
 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
@@ -18771,7 +18795,7 @@ msgstr "Hvem som kan sende deg meldinger, og hvem som kan ringe deg."
 #: crates/gryt-core/src/settings_index_data.rs
 #: crates/gryt-core/src/voice_afk.rs
 msgid "You are marked AFK after this many minutes of silence, and only while you are connected to voice."
-msgstr "Du blir merket som borte når du har vært stille så mange minutter, og bare mens du er i en samtale."
+msgstr "Du blir merket som borte når du har vært stille i så mange minutter, og bare mens du er i en samtale."
 
 #. Everywhere
 #: crates/gryt-core/src/settings_index_data.rs
@@ -19358,8 +19382,9 @@ msgstr "Opprinnelig (størrelsen på vinduet)"
 msgid "Saves data"
 msgstr "Sparer data"
 
-#. Everywhere
+#. Everywhere, Desktop
 #: crates/gryt-core/src/stream_quality.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Sharp"
 msgstr "Skarpt"
 
@@ -19373,8 +19398,9 @@ msgstr "Skarp tekst"
 msgid "Sharpest text"
 msgstr "Skarpeste tekst"
 
-#. Everywhere
+#. Everywhere, Desktop
 #: crates/gryt-core/src/stream_quality.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Smooth"
 msgstr "Jevnt"
 
@@ -19416,7 +19442,7 @@ msgstr "Et sett med kanaltillatelser med eget navn. Endrer du det her, endres al
 #. Everywhere
 #: crates/gryt-core/src/templates.rs
 msgid "Create template"
-msgstr "Opprett mal"
+msgstr "Lag mal"
 
 #. Everywhere
 #: crates/gryt-core/src/templates.rs
@@ -19557,7 +19583,7 @@ msgstr "Mørklegging av bakgrunnen"
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
 msgid "Bend width"
-msgstr "Bredde på bøyen"
+msgstr "Bredde på kantbøyen"
 
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
@@ -19647,22 +19673,22 @@ msgstr "Bøy i kanten"
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
 msgid "Editing the dark half. The neutrals below belong to it and so do the hues."
-msgstr "Du redigerer den mørke halvdelen. Nøytralfargene nedenfor hører til den, og det gjør fargetonene også."
+msgstr "Du redigerer den mørke delen. Nøytralfargene nedenfor hører til den, og det gjør fargetonene også."
 
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
 msgid "Editing the dark half. The neutrals below belong to it; the hues are shared, because step 9 is the same colour in both."
-msgstr "Du redigerer den mørke halvdelen. Nøytralfargene nedenfor hører til den. Fargetonene er felles, fordi trinn 9 er den samme fargen i begge."
+msgstr "Du redigerer den mørke delen. Nøytralfargene nedenfor hører til den. Fargetonene er felles, fordi trinn 9 er den samme fargen i begge."
 
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
 msgid "Editing the light half. The neutrals below belong to it and so do the hues."
-msgstr "Du redigerer den lyse halvdelen. Nøytralfargene nedenfor hører til den, og det gjør fargetonene også."
+msgstr "Du redigerer den lyse delen. Nøytralfargene nedenfor hører til den, og det gjør fargetonene også."
 
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
 msgid "Editing the light half. The neutrals below belong to it; the hues are shared, because step 9 is the same colour in both."
-msgstr "Du redigerer den lyse halvdelen. Nøytralfargene nedenfor hører til den. Fargetonene er felles, fordi trinn 9 er den samme fargen i begge."
+msgstr "Du redigerer den lyse delen. Nøytralfargene nedenfor hører til den. Fargetonene er felles, fordi trinn 9 er den samme fargen i begge."
 
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
@@ -19707,11 +19733,6 @@ msgstr "Tekst på en sekundærknapp"
 
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
-msgid "Large"
-msgstr "Stor"
-
-#. Everywhere
-#: crates/gryt-core/src/theme/editor.rs
 msgid "Light has its own hues"
 msgstr "Lyst tema har egne fargetoner"
 
@@ -19729,11 +19750,6 @@ msgstr "Flytende glass"
 #: crates/gryt-core/src/theme/editor.rs
 msgid "Load one back"
 msgstr "Hent inn et tema"
-
-#. Everywhere
-#: crates/gryt-core/src/theme/editor.rs
-msgid "Medium"
-msgstr "Medium"
 
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
@@ -19821,11 +19837,6 @@ msgstr "Sekundær"
 #: crates/gryt-core/src/theme/editor.rs
 msgid "Secondary, light"
 msgstr "Sekundær, lys"
-
-#. Everywhere
-#: crates/gryt-core/src/theme/editor.rs
-msgid "Small"
-msgstr "Liten"
 
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
@@ -19962,7 +19973,7 @@ msgstr "{ms} ms"
 #. Everywhere
 #: crates/gryt-core/src/theme/fonts.rs
 msgid "A serif with opinions. Headings rather than body."
-msgstr "En seriffskrift med meninger. Til overskrifter mer enn brødtekst."
+msgstr "En seriffskrift med meninger. Til overskrifter heller enn brødtekst."
 
 #. Everywhere
 #: crates/gryt-core/src/theme/fonts.rs
@@ -19992,7 +20003,7 @@ msgstr "Georgia"
 #. Everywhere
 #: crates/gryt-core/src/theme/fonts.rs
 msgid "Grotesque with weight. Good for headings that carry."
-msgstr "Grotesk med tyngde. Fin til overskrifter som skal synes."
+msgstr "Groteskskrift med tyngde. Fin til overskrifter som skal synes."
 
 #. Everywhere
 #: crates/gryt-core/src/theme/fonts.rs
@@ -20032,7 +20043,7 @@ msgstr "Teknisk og litt kjølig, med en ordentlig fastbreddeskrift som passer ti
 #. Everywhere
 #: crates/gryt-core/src/theme/fonts.rs
 msgid "The default interface grotesque. Neutral to a fault."
-msgstr "Standardgrotesken i grensesnitt. Nøytral til det kjedelige."
+msgstr "Den vanlige groteskskriften i apper og på nett. Nøytral til det kjedelige."
 
 #. Everywhere
 #: crates/gryt-core/src/theme/fonts.rs
@@ -20057,7 +20068,7 @@ msgstr "Fastbreddeskriften som følger med Gryt."
 #. Everywhere
 #: crates/gryt-core/src/theme/fonts.rs
 msgid "Vercel's. What shadcn/ui is set in."
-msgstr "Skriften til Vercel. Den shadcn/ui bruker."
+msgstr "Skriften til Vercel. Det er den shadcn/ui bruker."
 
 #. Everywhere
 #: crates/gryt-core/src/theme/fonts.rs
@@ -20067,7 +20078,7 @@ msgstr "Skriften som følger med Gryt. Tegnet slik at bokstavene ikke kan forvek
 #. Everywhere
 #: crates/gryt-core/src/theme/fonts.rs
 msgid "Whatever this machine uses. Nothing to load."
-msgstr "Det denne maskinen bruker. Ingenting å laste ned."
+msgstr "Skriften denne maskinen bruker. Ingenting å laste ned."
 
 #. Everywhere
 #: crates/gryt-core/src/theme/library.rs
@@ -20108,7 +20119,7 @@ msgstr "Delt tema"
 #. Everywhere
 #: crates/gryt-core/src/theme/library.rs
 msgid "The theme is only on this machine. If you have the link it came from you can import it again; if you do not, this is the only copy."
-msgstr "Temaet finnes bare på denne maskinen. Har du lenken det kom fra, kan du importere det igjen. Hvis ikke er dette den eneste kopien."
+msgstr "Temaet finnes bare på denne maskinen. Har du lenken det kom fra, kan du importere det igjen. Har du den ikke, er dette den eneste kopien."
 
 #. Everywhere
 #: crates/gryt-core/src/theme/library.rs
@@ -20208,7 +20219,7 @@ msgstr "Bestem hvem som slipper inn"
 #. Everywhere
 #: crates/gryt-core/src/tour.rs
 msgid "Every server you join shows up in this rail, and the + adds another, a friend's or your own."
-msgstr "Alle serverne du blir med på, vises her på siden. Med + legger du til en ny, enten en venns eller din egen."
+msgstr "Alle serverne du blir med på, vises her i sidelinjen. Med + legger du til en ny, enten en venns eller din egen."
 
 #. Everywhere
 #: crates/gryt-core/src/tour.rs
@@ -20540,7 +20551,7 @@ msgstr "Ukjent"
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
 msgid "A different server answered at this address than the one you joined before."
-msgstr "En annen server svarte på denne adressen enn den du ble med på før."
+msgstr "Det var en annen server som svarte på denne adressen enn den du ble med på før."
 
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
@@ -20655,7 +20666,7 @@ msgstr "Glemme {host}?"
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
 msgid "Friends are people you've added on that server. Until you add your first one there, anybody you've written to one-to-one counts. Nobody also stops friend requests. This counts for every server, and you can right-click a server to give it its own answer. A server finds out the next time you connect to it. Your app checks every message too, so a server that ignores this still can't get them to you."
-msgstr "Venner er folk du har lagt til på den serveren. Til du har lagt til den første der, regnes alle du har skrevet med på tomannshånd. «Ingen» stopper også venneforespørsler. Dette gjelder alle servere, og du kan høyreklikke på en server for å velge noe eget der. En server får vite det neste gang du kobler til den. Appen din sjekker også hver melding, så en server som ikke bryr seg om dette, får dem likevel ikke fram til deg."
+msgstr "Venner er folk du har lagt til på den serveren. Til du har lagt til den første der, gjelder det alle du har skrevet med på tomannshånd. «Ingen» stopper også venneforespørsler. Dette gjelder alle servere, og du kan høyreklikke på en server for å velge noe eget der. En server får vite det neste gang du kobler til den. Appen din sjekker også hver melding, så en server som ikke bryr seg om dette, får dem likevel ikke fram til deg."
 
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
@@ -20670,7 +20681,7 @@ msgstr "Fikk i stedet"
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
 msgid "Gryt is free and open source. Stars, sponsors and donations help keep it going."
-msgstr "Gryt er gratis og har åpen kildekode. Stjerner, sponsorer og gaver holder det i gang."
+msgstr "Gryt er gratis og har åpen kildekode. Stjerner, sponsorer og gaver er med på å holde det i gang."
 
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
@@ -20685,7 +20696,7 @@ msgstr "Gryt glemmer identiteten som var forventet her, og stoler på det som sv
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
 msgid "Gryt will stop recognising this server's identity. The next time you connect it will be treated as a server you have never joined, and whatever answers will be trusted."
-msgstr "Gryt slutter å kjenne igjen identiteten til serveren. Neste gang du kobler til, regnes den som en server du aldri har vært med på, og Gryt stoler på det som svarer."
+msgstr "Gryt slutter å kjenne igjen identiteten til serveren. Neste gang du kobler deg til, regnes den som en server du aldri har vært med på, og Gryt stoler på det som svarer."
 
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
@@ -20695,7 +20706,7 @@ msgstr "Gryt fungerer uten konto. Med en konto har du en vei tilbake: Identitete
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
 msgid "If you downgraded this server to an older version, that would explain it. Otherwise treat it as suspicious."
-msgstr "Hvis du har nedgradert serveren til en eldre versjon, er det forklaringen. Hvis ikke bør du være på vakt."
+msgstr "Hvis du har nedgradert serveren til en eldre versjon, er det forklaringen. Har du ikke det, bør du være på vakt."
 
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
@@ -20847,7 +20858,7 @@ msgstr "Når du logger inn, beholder du serverne du allerede er med på. De flyt
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
 msgid "Sites that load without asking:"
-msgstr "Nettsteder som lastes uten å spørre:"
+msgstr "Nettsteder som lastes inn uten at du blir spurt:"
 
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
@@ -20882,7 +20893,7 @@ msgstr "Denne utgaven har ingen server innebygd, så det er ingenting å kjøre 
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
 msgid "This device doesn't have your message key yet. Show a code here and scan it with your phone, or type it on a device you already use."
-msgstr "Denne enheten har ikke meldingsnøkkelen din ennå. Vis en kode her og skann den med telefonen, eller skriv den inn på en enhet du allerede bruker."
+msgstr "Denne enheten har ikke meldingsnøkkelen din ennå. Vis en kode her, og skann den med telefonen, eller skriv den inn på en enhet du allerede bruker."
 
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
@@ -21023,7 +21034,7 @@ msgstr "Samtaler på denne serveren fungerer ikke med denne appen ennå, fordi t
 #. Everywhere
 #: crates/gryt-core/src/voice_lifecycle.rs
 msgid "You're joining too fast. Try again in {seconds}s."
-msgstr "Du blir med for fort. Prøv igjen om {seconds} s."
+msgstr "For mange forsøk på å bli med. Prøv igjen om {seconds} s."
 
 #. Everywhere
 #: crates/gryt-core/src/voice_note.rs
@@ -21058,7 +21069,7 @@ msgstr "Slik fungerer dette"
 #. Everywhere
 #: crates/gryt-core/src/watched_programs.rs
 msgid "List a program and Gryt says its name under yours while it’s running, instead of the line above. Nothing else you have open is looked at or sent anywhere."
-msgstr "Sett opp et program, så viser Gryt navnet på det under navnet ditt mens det kjører, i stedet for linjen over. Ingenting annet du har åpent, blir sett på eller sendt noe sted."
+msgstr "Sett opp et program, så viser Gryt navnet på det under navnet ditt mens det kjører, i stedet for linjen over. Gryt ser ikke på noe annet du har åpent, og sender det ikke noe sted."
 
 #. Everywhere
 #: crates/gryt-core/src/watched_programs.rs
@@ -21113,7 +21124,7 @@ msgstr "Kopier webhook-URL-en"
 #. Everywhere
 #: crates/gryt-core/src/webhooks.rs
 msgid "Create webhook"
-msgstr "Opprett webhook"
+msgstr "Lag webhook"
 
 #. Everywhere
 #: crates/gryt-core/src/webhooks.rs
@@ -21123,7 +21134,7 @@ msgstr "Slett webhooken"
 #. Everywhere
 #: crates/gryt-core/src/webhooks.rs
 msgid "Failed to create webhook"
-msgstr "Kunne ikke opprette webhooken"
+msgstr "Kunne ikke lage webhooken"
 
 #. Everywhere
 #: crates/gryt-core/src/webhooks.rs
@@ -21153,7 +21164,7 @@ msgstr "Ny webhook"
 #. Everywhere
 #: crates/gryt-core/src/webhooks.rs
 msgid "No text channels available. Create a text channel first."
-msgstr "Ingen tekstkanaler. Opprett en tekstkanal først."
+msgstr "Ingen tekstkanaler. Lag en tekstkanal først."
 
 #. Everywhere
 #: crates/gryt-core/src/webhooks.rs
@@ -21178,7 +21189,7 @@ msgstr "Webhook-URL-en er kopiert"
 #. Everywhere
 #: crates/gryt-core/src/webhooks.rs
 msgid "Webhook created"
-msgstr "Webhooken er opprettet"
+msgstr "Webhooken er laget"
 
 #. Everywhere
 #: crates/gryt-core/src/webhooks.rs
@@ -21223,7 +21234,7 @@ msgstr "Gryt CLI"
 #. Everywhere
 #: crates/gryt-core/src/whats_new.rs
 msgid "Gryt desktop app"
-msgstr "Gryt-skrivebordsappen"
+msgstr "Skrivebordsappen"
 
 #. Everywhere
 #: crates/gryt-core/src/whats_new.rs
@@ -21311,8 +21322,8 @@ msgstr "Den nyeste er {version}"
 #: crates/gryt-core/src/whats_new.rs
 msgid "The newest {count} release, up to {version}"
 msgid_plural "The newest {count} releases, up to {version}"
-msgstr[0] "Den nyeste versjonen ({count}), opp til {version}"
-msgstr[1] "De {count} nyeste versjonene, opp til {version}"
+msgstr[0] "Den nyeste versjonen ({count}), til og med {version}"
+msgstr[1] "De {count} nyeste versjonene, til og med {version}"
 
 #. Everywhere
 #: crates/gryt-core/src/whats_new.rs
@@ -21350,8 +21361,8 @@ msgstr "{command} viser navnet."
 #: crates/gryt-core/src/whats_new.rs
 msgid "{count} newer release, up to {version}"
 msgid_plural "{count} newer releases, up to {version}"
-msgstr[0] "{count} nyere versjon, opp til {version}"
-msgstr[1] "{count} nyere versjoner, opp til {version}"
+msgstr[0] "{count} nyere versjon, til og med {version}"
+msgstr[1] "{count} nyere versjoner, til og med {version}"
 
 #. Everywhere
 #: crates/gryt-core/src/whats_new.rs
@@ -21390,7 +21401,7 @@ msgstr "Zip-filen er for stor til å leses her."
 #. Everywhere
 #: crates/gryt-core/src/zip.rs
 msgid "{file} is damaged in the zip."
-msgstr "{file} er skadet i zip-filen."
+msgstr "{file} er ødelagt i zip-filen."
 
 #. Everywhere
 #: crates/gryt-core/src/zip.rs
@@ -21485,7 +21496,7 @@ msgstr "Du er ikke logget inn lenger."
 #. Desktop
 #: crates/gryt-desktop/src/account.rs
 msgid "Your session has expired. Sign in again on the Account page."
-msgstr "Økten din er utløpt. Logg inn igjen på siden Konto."
+msgstr "Økten din er utløpt. Logg inn igjen på siden «Konto»."
 
 #. Desktop
 #: crates/gryt-desktop/src/account.rs
@@ -21540,7 +21551,7 @@ msgstr "Fant ingen mappe å lagre kontoene dine i."
 #. Desktop
 #: crates/gryt-desktop/src/accounts.rs
 msgid "That account isn't on this PC any more."
-msgstr "Den kontoen er ikke på denne PC-en lenger."
+msgstr "Den kontoen er ikke på denne datamaskinen lenger."
 
 #. Desktop
 #: crates/gryt-desktop/src/accounts.rs
@@ -21570,7 +21581,7 @@ msgstr "Gryt fortsetter her når du er logget inn."
 #. Desktop
 #: crates/gryt-desktop/src/accounts_menu.rs
 msgid "Its servers and messages go from this PC. To read its private messages again you need another device with this account, or its 24 words."
-msgstr "Serverne og meldingene til kontoen forsvinner fra denne PC-en. Vil du lese de private meldingene igjen, trenger du en annen enhet med kontoen eller de 24 ordene."
+msgstr "Serverne og meldingene til kontoen forsvinner fra denne datamaskinen. Vil du lese de private meldingene igjen, trenger du enten en annen enhet med kontoen eller de 24 ordene."
 
 #. Desktop
 #: crates/gryt-desktop/src/accounts_menu.rs
@@ -21590,12 +21601,12 @@ msgstr "Mer for {name}"
 #. Desktop
 #: crates/gryt-desktop/src/accounts_menu.rs
 msgid "Only on this PC"
-msgstr "Bare på denne PC-en"
+msgstr "Bare på denne datamaskinen"
 
 #. Desktop
 #: crates/gryt-desktop/src/accounts_menu.rs
 msgid "Remove from this PC"
-msgstr "Fjern fra denne PC-en"
+msgstr "Fjern fra denne datamaskinen"
 
 #. Desktop, Phones
 #: crates/gryt-desktop/src/accounts_menu.rs
@@ -21642,7 +21653,7 @@ msgstr "Du forlater samtalen når du bytter til en annen konto."
 #. Desktop
 #: crates/gryt-desktop/src/accounts_menu.rs
 msgid "{name} is only on this PC. Without its 24 words, nobody can get it back."
-msgstr "{name} finnes bare på denne PC-en. Uten de 24 ordene kan ingen få kontoen tilbake."
+msgstr "{name} finnes bare på denne datamaskinen. Uten de 24 ordene kan ingen få kontoen tilbake."
 
 #. Desktop
 #: crates/gryt-desktop/src/accounts_menu.rs
@@ -21762,6 +21773,7 @@ msgstr "Om Gryt"
 
 #. Desktop
 #: crates/gryt-desktop/src/app_menu.rs
+#: crates/gryt-desktop/src/browser_page_menu.rs
 msgid "Cut"
 msgstr "Klipp ut"
 
@@ -21778,6 +21790,7 @@ msgstr "Minimer"
 
 #. Desktop
 #: crates/gryt-desktop/src/app_menu.rs
+#: crates/gryt-desktop/src/browser_page_menu.rs
 msgid "Paste"
 msgstr "Lim inn"
 
@@ -21821,7 +21834,7 @@ msgstr "Vis"
 #. Desktop
 #: crates/gryt-desktop/src/appearance.rs
 msgid "A theme can name any typeface. Turning this on lets Gryt fetch the ones that are not already on this machine from fonts.google.com, which means Google sees your address and that you are running Gryt. Off, a theme that names one of those falls back to a face you already have."
-msgstr "Et tema kan bruke hvilken som helst skrift. Når dette er på, henter Gryt skriftene denne maskinen mangler, fra fonts.google.com. Da ser Google adressen din og at du bruker Gryt. Når det er av, brukes en skrift du allerede har."
+msgstr "Et tema kan bruke hvilken som helst skrifttype. Når dette er på, henter Gryt skrifttypene denne maskinen mangler, fra fonts.google.com. Da ser Google IP-adressen din og at du bruker Gryt. Når det er av, brukes en skrifttype du allerede har."
 
 #. Desktop
 #: crates/gryt-desktop/src/appearance.rs
@@ -21831,7 +21844,7 @@ msgstr "Slå på Google Fonts"
 #. Desktop
 #: crates/gryt-desktop/src/appearance.rs
 msgid "Gryt draws emoji the same on every computer and phone. System uses the emoji that come with your device."
-msgstr "Gryt tegner emojier likt på alle datamaskiner og telefoner. System bruker emojiene som følger med enheten din."
+msgstr "Gryt tegner emojier likt på alle datamaskiner og telefoner. «System» bruker emojiene som følger med enheten din."
 
 #. Desktop
 #: crates/gryt-desktop/src/appearance.rs
@@ -21917,27 +21930,27 @@ msgstr "Enheter"
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "During calls, Gryt keeps the output you picked above to itself. Delay can drop from 10 ms to 3 ms. Pick your headset's chat output and leave game sound on another. A system default is never taken."
-msgstr "I samtaler har Gryt utgangen du valgte over, for seg selv. Forsinkelsen kan gå ned fra 10 ms til 3 ms. Velg chat-utgangen på hodesettet, og la spillyden gå til en annen. Systemstandarden blir aldri tatt."
+msgstr "I samtaler har Gryt utgangen du valgte over, for seg selv. Forsinkelsen kan gå ned fra 10 ms til 3 ms. Velg chat-utgangen på hodesettet, og la spillyden gå til en annen. Gryt tar aldri over standardenheten i systemet."
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "During calls, no other app can use the mic you picked above, so game voice chat won't hear you. Leave it off if you also talk in game. A system default is never taken."
-msgstr "I samtaler kan ingen andre apper bruke mikrofonen du valgte over, så talechatten i spill hører deg ikke. La dette være av hvis du også snakker i spillet. Systemstandarden blir aldri tatt."
+msgstr "I samtaler kan ingen andre apper bruke mikrofonen du valgte over, så talechatten i spill hører deg ikke. La dette være av hvis du også snakker i spillet. Gryt tar aldri over standardenheten i systemet."
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Everything off, push to talk, and your voice sent in 10 ms pieces. The lowest delay Gryt has."
-msgstr "Alt av, trykk for å snakke, og stemmen din sendes i biter på 10 ms. Den laveste forsinkelsen Gryt har."
+msgstr "Alt av, men «Trykk for å snakke» på. Stemmen din sendes i biter på 10 ms. Det er den laveste forsinkelsen Gryt har."
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Exclusive mic"
-msgstr "Egen mikrofon"
+msgstr "Mikrofon bare for Gryt"
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Exclusive output"
-msgstr "Egen lydutgang"
+msgstr "Lydutgang bare for Gryt"
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
@@ -21977,7 +21990,7 @@ msgstr "Støydemping, automatisk volum og kompressoren er på. Støydempingen gi
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
 msgid "Noise suppression, auto gain and the compressor off, the gate at 0 and volume at 100%, so your microphone skips processing entirely. With voice activity your mic is always open; push to talk below keeps it closed until you hold the key."
-msgstr "Støydemping, automatisk volum og kompressoren er av, støysperren står på 0 og volumet på 100 %, så lyden fra mikrofonen sendes helt ubehandlet. Med taleaktivering er mikrofonen alltid åpen. Med trykk for å snakke nedenfor er den lukket til du holder inne tasten."
+msgstr "Støydemping, automatisk volum og kompressoren er av, støysperren står på 0 og volumet på 100 %, så lyden fra mikrofonen sendes helt ubehandlet. Med «Taleaktivering» er mikrofonen alltid åpen. Med «Trykk for å snakke» nedenfor er den lukket til du holder inne tasten."
 
 #. Desktop
 #: crates/gryt-desktop/src/audio_settings.rs
@@ -22079,6 +22092,95 @@ msgid "not a picture this app reads"
 msgstr "ikke et bilde denne appen kan lese"
 
 #. Desktop
+#: crates/gryt-desktop/src/browser_page_menu.rs
+msgid "Copy image address"
+msgstr "Kopier bildeadressen"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_page_menu.rs
+msgid "Copy link address"
+msgstr "Kopier lenkeadressen"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_page_menu.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Forward"
+msgstr "Fram"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_page_menu.rs
+msgid "Open image in new tab"
+msgstr "Åpne bildet i en ny fane"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_page_menu.rs
+msgid "Open link in new tab"
+msgstr "Åpne lenken i en ny fane"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_page_menu.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Reload"
+msgstr "Last inn på nytt"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_page_menu.rs
+msgid "Search Google for “{text}”"
+msgstr "Søk på Google etter «{text}»"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_page_menu.rs
+#: crates/gryt-desktop/src/emoji_list.rs
+#: crates/gryt-desktop/src/emote_import.rs
+msgid "Select all"
+msgstr "Velg alle"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tile.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Close it for everyone"
+msgstr "Lukk for alle"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tile.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Join the browser"
+msgstr "Bli med i nettleseren"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tile.rs
+msgid "Mute the browser"
+msgstr "Demp nettleseren"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tile.rs
+msgid "Open {page}"
+msgstr "Åpne {page}"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tile.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+#: crates/gryt-desktop/src/voice_view.rs
+msgid "Shared browser"
+msgstr "Delt nettleser"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tile.rs
+msgid "Show the browser"
+msgstr "Vis nettleseren"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tile.rs
+#: crates/gryt-desktop/src/voice_view.rs
+msgid "Stop watching"
+msgstr "Slutt å se på"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tile.rs
+msgid "Unmute the browser"
+msgstr "Slå på lyden i nettleseren"
+
+#. Desktop
 #: crates/gryt-desktop/src/call_capsule.rs
 msgid "Back to the call"
 msgstr "Tilbake til samtalen"
@@ -22178,22 +22280,22 @@ msgstr "Velg et kamera"
 #. Desktop
 #: crates/gryt-desktop/src/camera_settings.rs
 msgid "Show detection"
-msgstr "Vis ansiktsgjenkjenningen"
+msgstr "Vis ansiktssporingen"
 
 #. Desktop
 #: crates/gryt-desktop/src/camera_settings.rs
 msgid "Shows the frame face detection looks at, each face it finds and where it aims the crop. It runs while this is open even when centering is off."
-msgstr "Viser bildet ansiktene letes etter i, hvert ansikt som blir funnet, og hvor utsnittet siktes inn. Dette kjører mens visningen er åpen, også når midtstilling er av."
+msgstr "Viser bildet Gryt leter etter ansikter i, hvert ansikt som blir funnet, og hvor utsnittet siktes inn. Dette kjører mens visningen er åpen, også når midtstilling er av."
 
 #. Desktop
 #: crates/gryt-desktop/src/camera_settings.rs
 msgid "Speed: {speed}"
-msgstr "Fart: {speed}"
+msgstr "Hastighet: {speed}"
 
 #. Desktop
 #: crates/gryt-desktop/src/camera_settings.rs
 msgid "Strength is how far toward your face the crop moves. Deadzone is how far you can move before it follows. Speed and damping set how crops glide on your screen, for everyone's camera."
-msgstr "Styrken sier hvor langt mot ansiktet ditt utsnittet flyttes. Dødsonen er hvor langt du kan flytte deg før det følger etter. Fart og demping styrer hvordan utsnittene glir på skjermen din, for alle kameraer."
+msgstr "Styrken sier hvor langt mot ansiktet ditt utsnittet flyttes. Dødsonen er hvor langt du kan flytte deg før det følger etter. Hastighet og demping styrer hvordan utsnittene glir på skjermen din, for alle kameraer."
 
 #. Desktop
 #: crates/gryt-desktop/src/camera_settings.rs
@@ -22287,6 +22389,7 @@ msgstr "Vindu {number}"
 #. Desktop
 #: crates/gryt-desktop/src/card_page.rs
 #: crates/gryt-desktop/src/dm_theme_custom.rs
+#: crates/gryt-desktop/src/tab_motion.rs
 msgid "Fade"
 msgstr "Uttoning"
 
@@ -22312,6 +22415,7 @@ msgstr "Rotasjon"
 #. Desktop, Phones
 #: crates/gryt-desktop/src/card_page.rs
 #: crates/gryt-desktop/src/dm_theme_custom.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-desktop/src/storage_files.rs
 #: crates/gryt-desktop/src/voice_view.rs
 #: crates/gryt-ffi/src/profile_editors.rs
@@ -22378,7 +22482,7 @@ msgstr "Velg et bilde eller en video."
 #: crates/gryt-desktop/src/channel_look.rs
 #: crates/gryt-ffi/src/editors.rs
 msgid "Search icons, like robot or megaphone"
-msgstr "Søk etter ikoner, for eksempel robot eller megaphone"
+msgstr "Søk etter ikoner på engelsk, som robot eller megaphone"
 
 #. Desktop, Phones
 #: crates/gryt-desktop/src/channel_look.rs
@@ -22416,7 +22520,7 @@ msgstr "Legg til reaksjon"
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
 msgid "Clear local history"
-msgstr "Tøm lokal historikk"
+msgstr "Slett lokal historikk"
 
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
@@ -22480,27 +22584,27 @@ msgstr "Fra kopien {name} har av samtalen"
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
 msgid "Gryt couldn't open your local history on this device. Until then, you can't send messages here. Nothing has been deleted."
-msgstr "Gryt kunne ikke åpne den lokale historikken din på denne enheten. Til det går, kan du ikke sende meldinger her. Ingenting er slettet."
+msgstr "Gryt kunne ikke åpne den lokale historikken din på denne enheten. Så lenge det er slik, kan du ikke sende meldinger her. Ingenting er slettet."
 
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
 msgid "Hide channels"
-msgstr "Skjul kanalene"
+msgstr "Skjul kanallisten"
 
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
 msgid "Hide members"
-msgstr "Skjul medlemmene"
+msgstr "Skjul medlemslisten"
 
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
 msgid "Image didn’t load"
-msgstr "Bildet ble ikke lastet"
+msgstr "Bildet ble ikke lastet inn"
 
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
 msgid "Image didn’t load. Try again"
-msgstr "Bildet ble ikke lastet. Prøv igjen"
+msgstr "Bildet ble ikke lastet inn. Prøv igjen"
 
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
@@ -22510,17 +22614,17 @@ msgstr "I samtalen · {time}"
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
 msgid "Jump to present"
-msgstr "Gå til de nyeste"
+msgstr "Gå til det nyeste"
 
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
 msgid "Keep channels open"
-msgstr "Hold kanalene åpne"
+msgstr "Hold kanallisten åpen"
 
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
 msgid "Keep members open"
-msgstr "Hold medlemmene åpne"
+msgstr "Hold medlemslisten åpen"
 
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
@@ -22609,7 +22713,7 @@ msgstr "Historikken begynner med den første meldingen."
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
 msgid "The image hasn’t loaded yet."
-msgstr "Bildet er ikke lastet ennå."
+msgstr "Bildet er ikke lastet inn ennå."
 
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
@@ -22645,7 +22749,7 @@ msgstr "tilpasset"
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
 msgid "press Escape to cancel"
-msgstr "trykk på Escape for å avbryte"
+msgstr "trykk på Esc for å avbryte"
 
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
@@ -22818,7 +22922,7 @@ msgstr "Det oppstod en uventet feil."
 #. Desktop
 #: crates/gryt-desktop/src/crash.rs
 msgid "The app closed without quitting."
-msgstr "Appen ble lukket uten å avslutte ordentlig."
+msgstr "Appen stoppet uten å bli avsluttet på vanlig måte."
 
 #. Desktop
 #: crates/gryt-desktop/src/create_channel.rs
@@ -22852,7 +22956,7 @@ msgstr "Ingen mappe"
 #. Desktop
 #: crates/gryt-desktop/src/create_channel.rs
 msgid "Set it up here — the channel is created only when you hit Create."
-msgstr "Sett den opp her. Kanalen opprettes først når du trykker på Opprett."
+msgstr "Sett den opp her. Kanalen blir først laget når du trykker på «Lag»."
 
 #. Desktop
 #: crates/gryt-desktop/src/create_channel.rs
@@ -23089,7 +23193,7 @@ msgstr "Velg bilde"
 #. Desktop
 #: crates/gryt-desktop/src/display.rs
 msgid "Ctrl+Plus / Ctrl+Minus to zoom, Ctrl+0 to reset"
-msgstr "Ctrl+pluss / Ctrl+minus for å zoome, Ctrl+0 for å nullstille"
+msgstr "Ctrl+Pluss / Ctrl+Minus for å zoome, Ctrl+0 for å nullstille"
 
 #. Desktop
 #: crates/gryt-desktop/src/display.rs
@@ -23307,7 +23411,7 @@ msgstr "Serveren ga ikke noe testrom i tide."
 #. Desktop
 #: crates/gryt-desktop/src/doctor.rs
 msgid "The temporary room timed out."
-msgstr "Det midlertidige rommet brukte for lang tid."
+msgstr "Det midlertidige rommet svarte ikke i tide."
 
 #. Desktop
 #: crates/gryt-desktop/src/doctor.rs
@@ -23357,12 +23461,12 @@ msgstr "{host} svarte på {ms} ms"
 #. Desktop
 #: crates/gryt-desktop/src/doctor.rs
 msgid "{host} did not answer. Chat and joining go over this address, so nothing will work until it does."
-msgstr "{host} svarte ikke. Chatten og det å bli med går via denne adressen, så ingenting fungerer før den svarer."
+msgstr "{host} svarte ikke. Både chatten og det å bli med på serveren går via denne adressen, så ingenting fungerer før den svarer."
 
 #. Desktop
 #: crates/gryt-desktop/src/doctor.rs
 msgid "{host} {why}. Chat and joining go over this address, so nothing will work until it does."
-msgstr "{host} {why}. Chatten og det å bli med går via denne adressen, så ingenting fungerer før den svarer som den skal."
+msgstr "{host} {why}. Både chatten og det å bli med på serveren går via denne adressen, så ingenting fungerer før den svarer som den skal."
 
 #. Desktop
 #: crates/gryt-desktop/src/doctor.rs
@@ -23440,12 +23544,6 @@ msgstr ":{from}: heter nå :{to}:"
 #: crates/gryt-desktop/src/emoji_list.rs
 msgid "Select"
 msgstr "Velg"
-
-#. Desktop
-#: crates/gryt-desktop/src/emoji_list.rs
-#: crates/gryt-desktop/src/emote_import.rs
-msgid "Select all"
-msgstr "Marker alt"
 
 #. Desktop
 #: crates/gryt-desktop/src/emoji_list.rs
@@ -23562,7 +23660,7 @@ msgstr "Erstattet av en nyere opplasting"
 #. Desktop
 #: crates/gryt-desktop/src/emote_import.rs
 msgid "Retry {failed} failed"
-msgstr "Prøv de {failed} mislykkede på nytt"
+msgstr "Prøv på nytt med {failed} som mislyktes"
 
 #. Desktop
 #: crates/gryt-desktop/src/emote_import.rs
@@ -23625,7 +23723,7 @@ msgstr "{done} av {total} importert · {failed} mislyktes"
 #. Desktop
 #: crates/gryt-desktop/src/forum.rs
 msgid "Create topic"
-msgstr "Opprett emne"
+msgstr "Lag emne"
 
 #. Desktop
 #: crates/gryt-desktop/src/forum.rs
@@ -23675,7 +23773,7 @@ msgstr "Ikke redigert. Meldingen er ikke lastet inn."
 #. Desktop
 #: crates/gryt-desktop/src/group_dm.rs
 msgid "Not edited: this conversation can't be encrypted right now, and the edit would go out readable."
-msgstr "Ikke redigert. Samtalen kan ikke krypteres akkurat nå, så endringen ville blitt sendt lesbar."
+msgstr "Ikke redigert. Samtalen kan ikke krypteres akkurat nå, så endringen ville blitt sendt ukryptert."
 
 #. Desktop
 #: crates/gryt-desktop/src/group_dm.rs
@@ -23789,11 +23887,6 @@ msgstr "Lagre og bruk"
 
 #. Desktop
 #: crates/gryt-desktop/src/identity_prompts.rs
-msgid "\"My phone isn't here\" and type them in, or scan the QR code from Your devices on a device that has your key."
-msgstr "«Telefonen min er ikke her» og skriv dem inn, eller skann QR-koden under Enhetene dine på en enhet som har nøkkelen din."
-
-#. Desktop
-#: crates/gryt-desktop/src/identity_prompts.rs
 msgid "Couldn't save your recovery key: {why}"
 msgstr "Kunne ikke lagre gjenopprettingsnøkkelen: {why}"
 
@@ -23834,8 +23927,8 @@ msgstr "Vis som kode"
 
 #. Desktop
 #: crates/gryt-desktop/src/identity_prompts.rs
-msgid "These 24 words are your encryption key. On a new device, sign in to Gryt and choose"
-msgstr "Disse 24 ordene er krypteringsnøkkelen din. På en ny enhet logger du inn i Gryt og velger"
+msgid "These 24 words are your encryption key. On a new device, sign in to Gryt and choose\n\"My phone isn't here\" and type them in, or scan the QR code from Your devices on a device that has your key."
+msgstr "Disse 24 ordene er krypteringsnøkkelen din. Logg inn i Gryt på den nye enheten, velg\n«Telefonen min er ikke her» og skriv dem inn, eller skann QR-koden under «Enhetene dine» på en enhet som har nøkkelen."
 
 #. Desktop
 #: crates/gryt-desktop/src/incoming_call.rs
@@ -23995,21 +24088,6 @@ msgstr "Legg til mellomrom"
 
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
-msgid "#7c5cff"
-msgstr "#7c5cff"
-
-#. Desktop
-#: crates/gryt-desktop/src/main.rs
-msgid "#ff7a59"
-msgstr "#ff7a59"
-
-#. Desktop
-#: crates/gryt-desktop/src/main.rs
-msgid "#ffffff"
-msgstr "#ffffff"
-
-#. Desktop
-#: crates/gryt-desktop/src/main.rs
 msgid "Add a public IP or hostname under Settings → My servers, then copy the link again."
 msgstr "Legg til en offentlig IP-adresse eller et vertsnavn under Innstillinger → Serverne mine, og kopier lenken på nytt."
 
@@ -24097,7 +24175,7 @@ msgstr "Spill"
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
 msgid "Henrik sent me, we play on Thursdays."
-msgstr "Henrik ba meg komme hit, vi spiller på torsdager."
+msgstr "Henrik sendte meg hit. Vi spiller på torsdager."
 
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
@@ -24112,7 +24190,7 @@ msgstr "Du har forlatt {server}"
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
 msgid "Linux, macOS, Voice…"
-msgstr "Linux, macOS, Tale …"
+msgstr "Linux, macOS, Lyd …"
 
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
@@ -24149,7 +24227,7 @@ msgstr "Støydemping er av"
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
 msgid "Push to Talk enabled"
-msgstr "Trykk for å snakke er på"
+msgstr "«Trykk for å snakke» er på"
 
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
@@ -24179,7 +24257,7 @@ msgstr "Innstillinger og konto, noe nytt"
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
 msgid "Settings restored to your defaults"
-msgstr "Innstillingene dine er tilbake til det du hadde"
+msgstr "Innstillingene er tilbake slik du hadde dem"
 
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
@@ -24317,18 +24395,18 @@ msgstr "{day}. {mon} {year}, {hour24}:{minute}"
 #: crates/gryt-desktop/src/main.rs
 #: crates/gryt-desktop/src/search_panel.rs
 msgid "{hour}:{minute} {ampm}"
-msgstr "{hour}:{minute} {ampm}"
+msgstr "{hour24}:{minute}"
 
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
 msgid "{month_number}/{day}/{year}, {hour}:{minute}:{second} {ampm}"
-msgstr "{day}.{month_number}.{year}, {hour}:{minute}:{second} {ampm}"
+msgstr "{day}.{month_number}.{year}, {hour24}:{minute}:{second}"
 
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
 #: crates/gryt-desktop/src/user_settings.rs
 msgid "{mon} {day}, {hour}:{minute} {ampm}"
-msgstr "{day}. {mon}, {hour}:{minute} {ampm}"
+msgstr "{day}. {mon}, {hour24}:{minute}"
 
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
@@ -24358,7 +24436,7 @@ msgstr "{weekday} {day}. {month} {year}"
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
 msgid "{weekday}, {month} {day}, {year} at {hour}:{minute}:{second} {ampm}"
-msgstr "{weekday} {day}. {month} {year}, {hour}:{minute}:{second} {ampm}"
+msgstr "{weekday} {day}. {month} {year}, {hour24}:{minute}:{second}"
 
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
@@ -24377,6 +24455,7 @@ msgstr "Avslutt fullskjerm (F)"
 
 #. Desktop
 #: crates/gryt-desktop/src/media_player.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-desktop/src/voice_view.rs
 msgid "Fullscreen"
 msgstr "Fullskjerm"
@@ -24399,7 +24478,7 @@ msgstr "Demp (M)"
 #. Desktop
 #: crates/gryt-desktop/src/media_player.rs
 msgid "Normal speed"
-msgstr "Vanlig fart"
+msgstr "Vanlig hastighet"
 
 #. Desktop
 #: crates/gryt-desktop/src/media_player.rs
@@ -24459,7 +24538,7 @@ msgstr "Fingeravtrykk"
 #. Desktop
 #: crates/gryt-desktop/src/member_card.rs
 msgid "Give or take roles"
-msgstr "Gi eller ta roller"
+msgstr "Gi eller fjern roller"
 
 #. Desktop
 #: crates/gryt-desktop/src/member_card.rs
@@ -24599,7 +24678,7 @@ msgstr "Et annet medlem her hadde nøkkelen til {name} først, så meldingene g�
 #. Desktop
 #: crates/gryt-desktop/src/not_encrypted.rs
 msgid "Ask {who} to update"
-msgstr "Be {who} oppdatere"
+msgstr "Be {who} om å oppdatere"
 
 #. Desktop
 #: crates/gryt-desktop/src/not_encrypted.rs
@@ -24702,26 +24781,6 @@ msgid "Play a sound while somebody is calling you"
 msgstr "Spill av en lyd når noen ringer deg"
 
 #. Desktop
-#: crates/gryt-desktop/src/now_playing.rs
-msgid "Apple Music"
-msgstr "Apple Music"
-
-#. Desktop
-#: crates/gryt-desktop/src/now_playing.rs
-msgid "Deezer"
-msgstr "Deezer"
-
-#. Desktop
-#: crates/gryt-desktop/src/now_playing.rs
-msgid "Edge"
-msgstr "Edge"
-
-#. Desktop
-#: crates/gryt-desktop/src/now_playing.rs
-msgid "Firefox"
-msgstr "Firefox"
-
-#. Desktop
 #: crates/gryt-desktop/src/owl_designer.rs
 msgid "Couldn't draw your owl. Try again."
 msgstr "Kunne ikke tegne uglen din. Prøv igjen."
@@ -24775,7 +24834,7 @@ msgstr "Støysperre"
 #. Desktop
 #: crates/gryt-desktop/src/panels.rs
 msgid "Nothing pinned yet. Right-click a message and pick Pin Message."
-msgstr "Ingenting er festet ennå. Høyreklikk på en melding og velg «Fest meldingen»."
+msgstr "Ingenting er festet ennå. Høyreklikk på en melding, og velg «Fest meldingen»."
 
 #. Desktop
 #: crates/gryt-desktop/src/panels.rs
@@ -24800,27 +24859,32 @@ msgstr "ingen rolle"
 #. Desktop
 #: crates/gryt-desktop/src/picture_crop.rs
 msgid "Resize from the bottom left"
-msgstr "Endre størrelse fra nederst til venstre"
+msgstr "Endre størrelsen fra nedre venstre hjørne"
 
 #. Desktop
 #: crates/gryt-desktop/src/picture_crop.rs
 msgid "Resize from the bottom right"
-msgstr "Endre størrelse fra nederst til høyre"
+msgstr "Endre størrelsen fra nedre høyre hjørne"
 
 #. Desktop
 #: crates/gryt-desktop/src/picture_crop.rs
 msgid "Resize from the top left"
-msgstr "Endre størrelse fra øverst til venstre"
+msgstr "Endre størrelsen fra øvre venstre hjørne"
 
 #. Desktop
 #: crates/gryt-desktop/src/picture_crop.rs
 msgid "Resize from the top right"
-msgstr "Endre størrelse fra øverst til høyre"
+msgstr "Endre størrelsen fra øvre høyre hjørne"
 
 #. Desktop
 #: crates/gryt-desktop/src/picture_crop.rs
 msgid "YOUR CARD"
 msgstr "KORTET DITT"
+
+#. Desktop
+#: crates/gryt-desktop/src/plus_menu.rs
+msgid "Attach files"
+msgstr "Legg ved filer"
 
 #. Desktop
 #: crates/gryt-desktop/src/poll_dialog.rs
@@ -24857,6 +24921,12 @@ msgstr "Inviter til serveren"
 #: crates/gryt-desktop/src/rail_menu.rs
 msgid "I’ve used this server before"
 msgstr "Jeg har brukt denne serveren før"
+
+#. Desktop
+#: crates/gryt-desktop/src/rail_menu.rs
+#: crates/gryt-desktop/src/server_menu.rs
+msgid "Manage server"
+msgstr "Administrer serveren"
 
 #. Desktop
 #: crates/gryt-desktop/src/rail_menu.rs
@@ -25166,7 +25236,7 @@ msgstr "Utesteng {name} fra serveren"
 #. Desktop
 #: crates/gryt-desktop/src/reports.rs
 msgid "Delete all messages from this person and ban them"
-msgstr "Slett alle meldingene fra denne personen og utesteng"
+msgstr "Slett alle meldingene fra denne personen, og utesteng personen"
 
 #. Desktop
 #: crates/gryt-desktop/src/reports.rs
@@ -25231,6 +25301,7 @@ msgstr "Over 60 krever skjermopptak rett fra systemet, og det har bare Windows-a
 
 #. Desktop
 #: crates/gryt-desktop/src/screen_share_settings.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Auto"
 msgstr "Auto"
 
@@ -25262,7 +25333,7 @@ msgstr "Bare H.264"
 #. Desktop
 #: crates/gryt-desktop/src/screen_share_settings.rs
 msgid "High FPS options (144, 165) are available under Frame rate above"
-msgstr "Høye bildefrekvenser (144 og 165) finner du under Bildefrekvens over"
+msgstr "Høye bildefrekvenser (144 og 165) finner du under «Bildefrekvens» over"
 
 #. Desktop
 #: crates/gryt-desktop/src/screen_share_settings.rs
@@ -25287,12 +25358,12 @@ msgstr "Gir deg høye bildefrekvenser (144 og 165 bilder i sekundet) når du del
 #. Desktop
 #: crates/gryt-desktop/src/screen_share_settings.rs
 msgid "{fps} FPS"
-msgstr "{fps} FPS"
+msgstr "{fps} fps"
 
 #. Desktop
 #: crates/gryt-desktop/src/screen_share_settings.rs
 msgid "{fps} FPS (Native)"
-msgstr "{fps} FPS (opprinnelig)"
+msgstr "{fps} fps (opprinnelig)"
 
 #. Desktop
 #: crates/gryt-desktop/src/screen_share_settings.rs
@@ -25489,7 +25560,7 @@ msgstr "Bytt serverikon"
 #: crates/gryt-desktop/src/server_menu.rs
 #: crates/gryt-desktop/src/sidebar_edit.rs
 msgid "Create folder"
-msgstr "Opprett mappe"
+msgstr "Lag mappe"
 
 #. Desktop
 #: crates/gryt-desktop/src/server_menu.rs
@@ -25702,13 +25773,196 @@ msgstr "macOS må ha tillatelse til skjermopptak. Slå på Gryt i {place}, og st
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+#: crates/gryt-desktop/src/tab_motion.rs
+msgid "Animations"
+msgstr "Animasjoner"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Best for video and games."
+msgstr "Best for video og spill."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Can't join browsers"
 msgstr "Kan ikke bli med i nettlesere"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Clear browsing data"
+msgstr "Slett nettleserdata"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Close tab"
+msgstr "Lukk fanen"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Close the browser"
+msgstr "Lukk nettleseren"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Closes it for everyone in the channel and deletes everything in it."
+msgstr "Nettleseren lukkes for alle i kanalen, og alt i den slettes."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Color"
+msgstr "Farge"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Cookies, cache and site data. Signs the browser out of every site."
+msgstr "Informasjonskapsler, hurtigbuffer og nettstedsdata. Nettleseren blir logget ut av alle nettsteder."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Every letter crisp. Fewer pictures a second."
+msgstr "Skarp tekst, men færre bilder i sekundet."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Everyone here"
 msgstr "Alle her"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Everything in it is deleted when everyone leaves."
+msgstr "Alt i den slettes når alle har gått ut."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Exit the browser"
+msgstr "Gå ut av nettleseren"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "If someone signs in to a site, everyone in the browser can use that account until it closes."
+msgstr "Hvis noen logger inn på et nettsted, kan alle i nettleseren bruke den kontoen til nettleseren lukkes."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Listening"
+msgstr "Hører på"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Minimise and keep listening"
+msgstr "Minimer og hør videre"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Mute this tab"
+msgstr "Demp fanen"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "New tab"
+msgstr "Ny fane"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Nobody is watching"
+msgstr "Ingen ser på"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Only people {owner} lets in can use this browser."
+msgstr "Bare de {owner} slipper inn, kan bruke denne nettleseren."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Only you can use it until you let someone in."
+msgstr "Bare du kan bruke den til du slipper inn noen."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Open a browser"
+msgstr "Åpne en nettleser"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Open to everyone here"
+msgstr "Åpen for alle her"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "People in the channel can join and watch."
+msgstr "De som er i kanalen, kan bli med og se på."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+#: crates/gryt-desktop/src/voice_view.rs
+msgid "Pop out"
+msgstr "Åpne i eget vindu"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Private"
+msgstr "Privat"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Public"
+msgstr "Åpen"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Public browser"
+msgstr "Åpen nettleser"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Search Google or type an address"
+msgstr "Søk på Google eller skriv en adresse"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Shape"
+msgstr "Form"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Sharp for reading, smooth when a video plays."
+msgstr "Skarpt når du leser, jevnt når en video spilles av."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Show your name"
+msgstr "Vis navnet ditt"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+#: crates/gryt-desktop/src/sound_settings.rs
+msgid "Sound"
+msgstr "Lyd"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Starts empty. Everyone who joins can use it."
+msgstr "Starter tom. Alle som blir med, kan bruke den."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "That's too much text to paste at once."
+msgstr "Det er for mye tekst å lime inn på én gang."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "The browser: hide it, stop watching or change its volume"
+msgstr "Nettleseren: Skjul den, slutt å se på eller endre volumet"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "The shared browser has left."
+msgstr "Den delte nettleseren er borte."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Unmute this tab"
+msgstr "Slå på lyden i fanen"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -25724,6 +25978,63 @@ msgstr "Du kan ikke bli med i nettlesere her."
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "You're the only one in the call."
 msgstr "Du er den eneste i samtalen."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Your cursor"
+msgstr "Pekeren din"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Your own tabs and sign-ins, saved on this server and locked with your key. Whoever runs the server can still get to them while it's open."
+msgstr "Dine egne faner og innlogginger, lagret på denne serveren og låst med nøkkelen din. Den som driver serveren, kan likevel få tak i dem mens nettleseren er åpen."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Your tabs and sign-ins are saved for next time."
+msgstr "Fanene og innloggingene dine er lagret til neste gang."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "the person who opened it"
+msgstr "den som åpnet den"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "{names} are here"
+msgstr "{names} er her"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "{name} and {count} other are here"
+msgid_plural "{name} and {count} others are here"
+msgstr[0] "{name} og {count} annen er her"
+msgstr[1] "{name} og {count} andre er her"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "{name} couldn't be read."
+msgstr "Kunne ikke lese {name}."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "{name} is here"
+msgstr "{name} er her"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "{name} is over 100 MB."
+msgstr "{name} er på over 100 MB."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "{name} opened this"
+msgstr "{name} åpnet denne"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "{name}’s browser"
+msgstr "Nettleseren til {name}"
 
 #. Desktop
 #: crates/gryt-desktop/src/side_fold.rs
@@ -25789,7 +26100,7 @@ msgstr "Utseende"
 #: crates/gryt-desktop/src/sidebar_edit.rs
 #: crates/gryt-ffi/src/channels.rs
 msgid "Lowest latency: PTT, no noise suppression, 128 kbps bitrate, 10ms Opus"
-msgstr "Lavest forsinkelse: trykk for å snakke, ingen støydemping, bitrate på 128 kbps, Opus på 10 ms"
+msgstr "Lavest forsinkelse: «Trykk for å snakke», ingen støydemping, bitrate på 128 kbps, Opus på 10 ms"
 
 #. Desktop, Phones
 #: crates/gryt-desktop/src/sidebar_edit.rs
@@ -25801,13 +26112,13 @@ msgstr "Høyeste bitrate"
 #: crates/gryt-desktop/src/sidebar_edit.rs
 #: crates/gryt-ffi/src/channels.rs
 msgid "Raw audio with no processing for lower latency"
-msgstr "Ubehandlet lyd, for lavere forsinkelse"
+msgstr "Ubehandlet lyd for lavere forsinkelse"
 
 #. Desktop, Phones
 #: crates/gryt-desktop/src/sidebar_edit.rs
 #: crates/gryt-ffi/src/channels.rs
 msgid "Require Push to Talk"
-msgstr "Krev trykk for å snakke"
+msgstr "Krev «Trykk for å snakke»"
 
 #. Desktop
 #: crates/gryt-desktop/src/sidebar_edit.rs
@@ -25849,7 +26160,7 @@ msgstr "Kopier kanalomtalen"
 #. Desktop
 #: crates/gryt-desktop/src/sidebar_menu.rs
 msgid "Create channel below"
-msgstr "Opprett kanal under"
+msgstr "Lag kanal under"
 
 #. Desktop
 #: crates/gryt-desktop/src/sound_settings.rs
@@ -25903,11 +26214,6 @@ msgstr "Tilbakestill til standardlyden"
 
 #. Desktop
 #: crates/gryt-desktop/src/sound_settings.rs
-msgid "Sound"
-msgstr "Lyd"
-
-#. Desktop
-#: crates/gryt-desktop/src/sound_settings.rs
 msgid "Sound File Saved"
 msgstr "Lydfilen er lagret"
 
@@ -25929,12 +26235,12 @@ msgstr "Noe gikk galt da serveren skulle lastes inn."
 #. Desktop
 #: crates/gryt-desktop/src/states.rs
 msgid "Failed to load server"
-msgstr "Kunne ikke laste serveren"
+msgstr "Kunne ikke laste inn serveren"
 
 #. Desktop
 #: crates/gryt-desktop/src/states.rs
 msgid "It might be down, or this network can’t see it."
-msgstr "Den kan være nede, eller så når ikke dette nettverket fram til den."
+msgstr "Den kan være nede, eller så får ikke dette nettverket kontakt med den."
 
 #. Desktop, Everywhere
 #: crates/gryt-desktop/src/states.rs
@@ -26003,29 +26309,64 @@ msgid "Thread: {title}"
 msgstr "Tråd: {title}"
 
 #. Desktop
-#: crates/gryt-desktop/src/theme.rs
-msgid "Apple Color Emoji"
-msgstr "Apple Color Emoji"
+#: crates/gryt-desktop/src/tab_motion.rs
+msgid "Closing a tab"
+msgstr "Når en fane lukkes"
 
 #. Desktop
-#: crates/gryt-desktop/src/theme.rs
-msgid "Consolas"
-msgstr "Consolas"
+#: crates/gryt-desktop/src/tab_motion.rs
+msgid "Drop"
+msgstr "Fall"
 
 #. Desktop
-#: crates/gryt-desktop/src/theme.rs
-msgid "Noto Color Emoji"
-msgstr "Noto Color Emoji"
+#: crates/gryt-desktop/src/tab_motion.rs
+msgid "Fade, then close"
+msgstr "Ton ut og lukk"
 
 #. Desktop
-#: crates/gryt-desktop/src/theme.rs
-msgid "Segoe UI Emoji"
-msgstr "Segoe UI Emoji"
+#: crates/gryt-desktop/src/tab_motion.rs
+msgid "Grow"
+msgstr "Voks"
 
 #. Desktop
-#: crates/gryt-desktop/src/theme.rs
-msgid "Segoe UI Symbol"
-msgstr "Segoe UI Symbol"
+#: crates/gryt-desktop/src/tab_motion.rs
+msgid "Opening a tab"
+msgstr "Når en fane åpnes"
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_motion.rs
+msgid "Pop"
+msgstr "Sprett"
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_motion.rs
+msgid "Reduced motion"
+msgstr "Mindre bevegelse"
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_motion.rs
+msgid "Rise"
+msgstr "Stig opp"
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_motion.rs
+msgid "Shrink"
+msgstr "Krymp"
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_motion.rs
+msgid "Slide out of +"
+msgstr "Gli ut fra +"
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_motion.rs
+msgid "The page"
+msgstr "Siden"
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_motion.rs
+msgid "Zoom in"
+msgstr "Zoom inn"
 
 #. Desktop
 #: crates/gryt-desktop/src/theme_card.rs
@@ -26106,7 +26447,7 @@ msgstr "Det er ikke noe tema i den JSON-en."
 #. Desktop
 #: crates/gryt-desktop/src/theme_import.rs
 msgid "There is no theme in that link. Copy it from the generator with Copy link."
-msgstr "Det er ikke noe tema i den lenken. Kopier den fra temageneratoren med Copy link."
+msgstr "Det er ikke noe tema i den lenken. Kopier den fra temageneratoren med «Copy link»."
 
 #. Desktop
 #: crates/gryt-desktop/src/thread_panel.rs
@@ -26131,7 +26472,7 @@ msgstr "Laster eldre svar …"
 #. Desktop
 #: crates/gryt-desktop/src/tile_picker.rs
 msgid "Active — noise suppression off, noise gate bypassed, PTT enabled, 128kbps cap, ptime=10ms"
-msgstr "Aktiv – støydemping av, støysperre av, trykk for å snakke på, maks 128 kbps, ptime=10ms"
+msgstr "Aktiv – støydemping av, støysperre av, «Trykk for å snakke» på, maks 128 kbps, ptime=10ms"
 
 #. Desktop
 #: crates/gryt-desktop/src/tile_picker.rs
@@ -26221,7 +26562,7 @@ msgstr "Den plasseringen som gir de største rutene."
 #. Desktop
 #: crates/gryt-desktop/src/tile_picker.rs
 msgid "With exactly two of you in a channel and nobody sharing a screen. One large and one small is what a video call usually does; same size is better when you are both doing something rather than talking to each other."
-msgstr "Når dere er nøyaktig to i en kanal og ingen deler skjermen. En stor og en liten er det vanlige i videosamtaler. Samme størrelse er bedre når dere driver med hver deres, mer enn å snakke sammen."
+msgstr "Når dere er nøyaktig to i en kanal og ingen deler skjermen. «En stor og en liten» er det vanlige i videosamtaler. «Samme størrelse» er bedre når dere holder på med hver deres ting i stedet for å snakke sammen."
 
 #. Desktop
 #: crates/gryt-desktop/src/updater.rs
@@ -26341,7 +26682,7 @@ msgstr "Gryt sier fra om nye versjoner og venter til du starter oppdateringen."
 #. Desktop
 #: crates/gryt-desktop/src/updates_page.rs
 msgid "Gryt will close and reopen to install the latest beta. Beta builds can have bugs and unfinished features. Voice calls there use our new, experimental voice connection."
-msgstr "Gryt lukkes og åpnes igjen for å installere den nyeste betaversjonen. Betaversjoner kan ha feil og uferdige funksjoner. Samtaler bruker den nye, eksperimentelle taleforbindelsen vår der."
+msgstr "Gryt lukkes og åpnes igjen for å installere den nyeste betaversjonen. Betaversjoner kan ha feil og uferdige funksjoner. Der bruker samtaler den nye, eksperimentelle taleforbindelsen vår."
 
 #. Desktop
 #: crates/gryt-desktop/src/updates_page.rs
@@ -26507,7 +26848,7 @@ msgstr "Administrer kontoen din"
 #. Desktop
 #: crates/gryt-desktop/src/user_settings.rs
 msgid "Permanent, and it cannot be undone. It removes your Gryt account. Messages you sent live on the servers that received them, and deleting this does not reach them."
-msgstr "Permanent, og det kan ikke angres. Gryt-kontoen din fjernes. Meldinger du har sendt, ligger på serverne som fikk dem, og blir ikke slettet av dette."
+msgstr "Dette er permanent og kan ikke angres. Gryt-kontoen din blir fjernet. Meldinger du har sendt, ligger på serverne som fikk dem, og blir ikke slettet av dette."
 
 #. Desktop
 #: crates/gryt-desktop/src/user_settings.rs
@@ -26532,12 +26873,12 @@ msgstr "Fjerne enheten?"
 #. Desktop
 #: crates/gryt-desktop/src/user_settings.rs
 msgid "Servers you joined before signing in came with you — your roles and anything you own moved to this account the next time you connected."
-msgstr "Servere du ble med på før du logget inn, ble med deg videre. Rollene dine og det du eier, ble flyttet til denne kontoen neste gang du koblet til."
+msgstr "Serverne du ble med på før du logget inn, er fortsatt med. Rollene dine og det du eier, ble flyttet til denne kontoen da du koblet deg til dem igjen."
 
 #. Desktop
 #: crates/gryt-desktop/src/user_settings.rs
 msgid "Set the identity service too. Your auth server needs the one that signs for it, or signing in is rejected."
-msgstr "Angi identitetstjenesten også. Innloggingsserveren din trenger den som signerer for den, ellers blir innloggingen avvist."
+msgstr "Angi identitetstjenesten også. Innloggingsserveren trenger tjenesten som signerer for den, ellers blir innloggingen avvist."
 
 #. Desktop
 #: crates/gryt-desktop/src/user_settings.rs
@@ -26567,7 +26908,7 @@ msgstr "Venter på innlogging …"
 #. Desktop
 #: crates/gryt-desktop/src/user_settings.rs
 msgid "Where accounts come from. Leave this alone unless you run your own Keycloak — the address of its realm, not the server root."
-msgstr "Der kontoene kommer fra. La dette være med mindre du kjører din egen Keycloak. Da skriver du adressen til realm-en, ikke til roten av serveren."
+msgstr "Her bestemmer du hvor kontoene kommer fra. La dette være med mindre du kjører din egen Keycloak. Da skriver du adressen til realm-en, ikke til roten av serveren."
 
 #. Desktop
 #: crates/gryt-desktop/src/voice.rs
@@ -26582,7 +26923,7 @@ msgstr "Kunne ikke spille inn fra mikrofonen din."
 #. Desktop
 #: crates/gryt-desktop/src/voice_recorder.rs
 msgid "Gryt can’t use your microphone. Allow it in Settings, under Privacy & security > Microphone."
-msgstr "Gryt har ikke tilgang til mikrofonen din. Gi tilgang i Innstillinger, under Personvern og sikkerhet > Mikrofon."
+msgstr "Gryt har ikke tilgang til mikrofonen din. Gi tilgang i Innstillinger, under Personvern og sikkerhet → Mikrofon."
 
 #. Desktop
 #: crates/gryt-desktop/src/voice_recorder.rs
@@ -26676,11 +27017,6 @@ msgstr "Ingen er i denne kanalen"
 
 #. Desktop
 #: crates/gryt-desktop/src/voice_view.rs
-msgid "Pop out"
-msgstr "Åpne i eget vindu"
-
-#. Desktop
-#: crates/gryt-desktop/src/voice_view.rs
 msgid "Pop the call out into its own window"
 msgstr "Åpne samtalen i sitt eget vindu"
 
@@ -26696,11 +27032,6 @@ msgstr "Dempet på serveren av en administrator"
 
 #. Desktop
 #: crates/gryt-desktop/src/voice_view.rs
-msgid "Shared browser"
-msgstr "Delt nettleser"
-
-#. Desktop
-#: crates/gryt-desktop/src/voice_view.rs
 msgid "Show chat"
 msgstr "Vis chatten"
 
@@ -26708,11 +27039,6 @@ msgstr "Vis chatten"
 #: crates/gryt-desktop/src/voice_view.rs
 msgid "Starting your screen share…"
 msgstr "Starter skjermdelingen …"
-
-#. Desktop
-#: crates/gryt-desktop/src/voice_view.rs
-msgid "Stop watching"
-msgstr "Slutt å se på"
 
 #. Desktop
 #: crates/gryt-desktop/src/voice_view.rs
@@ -26828,7 +27154,7 @@ msgstr "Velg hva slags kanal det er."
 #: crates/gryt-ffi/src/channels.rs
 #: crates/gryt-ffi/src/editors.rs
 msgid "That channel isn’t there any more."
-msgstr "Den kanalen er borte."
+msgstr "Den kanalen finnes ikke lenger."
 
 #. Phones
 #: crates/gryt-ffi/src/channels.rs
@@ -27010,7 +27336,7 @@ msgstr "Kanalene i den blir værende."
 #. Phones
 #: crates/gryt-ffi/src/identity.rs
 msgid "Gryt can reach your backup now. Choose Try again."
-msgstr "Gryt får tak i sikkerhetskopien din nå. Velg Prøv igjen."
+msgstr "Gryt får tak i sikkerhetskopien din nå. Velg «Prøv igjen»."
 
 #. Phones
 #: crates/gryt-ffi/src/lib.rs
@@ -27062,7 +27388,7 @@ msgstr "Kopier tokenet"
 #. Phones
 #: crates/gryt-ffi/src/moderation_pages.rs
 msgid "Group channels, and who may see them"
-msgstr "Grupper kanaler, og hvem som kan se dem"
+msgstr "Grupper kanaler, og velg hvem som kan se dem"
 
 #. Phones
 #: crates/gryt-ffi/src/moderation_pages.rs
@@ -27177,11 +27503,6 @@ msgstr "Kunne ikke lagre uglen din: {why}"
 #: crates/gryt-ffi/src/profile_editors.rs
 msgid "In front"
 msgstr "Foran"
-
-#. Phones
-#: crates/gryt-ffi/src/profile_editors.rs
-msgid "M104 96 44 66a14 14 0 0 0-20 12v100a14 14 0 0 0 20 12l60-30ZM152 96 212 66a14 14 0 0 1 20 12v100a14 14 0 0 1-20 12l-60-30ZM116 96h24a16 16 0 0 1 16 16v32a16 16 0 0 1-16 16h-24a16 16 0 0 1-16-16v-32a16 16 0 0 1 16-16Z"
-msgstr "M104 96 44 66a14 14 0 0 0-20 12v100a14 14 0 0 0 20 12l60-30ZM152 96 212 66a14 14 0 0 1 20 12v100a14 14 0 0 1-20 12l-60-30ZM116 96h24a16 16 0 0 1 16 16v32a16 16 0 0 1-16 16h-24a16 16 0 0 1-16-16v-32a16 16 0 0 1 16-16Z"
 
 #. Phones
 #: crates/gryt-ffi/src/profile_editors.rs
@@ -27311,8 +27632,8 @@ msgstr[1] "{count} endringer i hva roller kan gjøre."
 #: crates/gryt-ffi/src/scope.rs
 msgid "{roles} cannot see the channel at all, and {count} other change."
 msgid_plural "{roles} cannot see the channel at all, and {count} other changes."
-msgstr[0] "{roles} kan ikke se kanalen i det hele tatt, og {count} endring til."
-msgstr[1] "{roles} kan ikke se kanalen i det hele tatt, og {count} endringer til."
+msgstr[0] "{roles} kan ikke se kanalen i det hele tatt, og det er {count} endring til."
+msgstr[1] "{roles} kan ikke se kanalen i det hele tatt, og det er {count} endringer til."
 
 #. Phones
 #: crates/gryt-ffi/src/scope.rs
@@ -27436,17 +27757,17 @@ msgstr "Fjern bildet"
 #. Phones
 #: crates/gryt-ffi/src/server_editors.rs
 msgid "That isn’t there any more."
-msgstr "Det er borte."
+msgstr "Det finnes ikke lenger."
 
 #. Phones
 #: crates/gryt-ffi/src/server_editors.rs
 msgid "The banner covers the colour. Remove it to pick one."
-msgstr "Banneret dekker fargen. Fjern det for å velge en."
+msgstr "Banneret dekker fargen. Fjern banneret hvis du vil velge en."
 
 #. Phones
 #: crates/gryt-ffi/src/server_editors.rs
 msgid "There were no pictures in that. Emoji can be PNG, JPEG, GIF, WebP or AVIF, up to 5 MB."
-msgstr "Det var ingen bilder i det. Emojier kan være PNG, JPEG, GIF, WebP eller AVIF, opptil 5 MB."
+msgstr "Fant ingen bilder der. Emojier kan være PNG, JPEG, GIF, WebP eller AVIF, opptil 5 MB."
 
 #. Phones
 #: crates/gryt-ffi/src/server_editors.rs
@@ -27550,7 +27871,7 @@ msgstr "Hvem som kan bli med, og hvem som kan finne den"
 #. Phones
 #: crates/gryt-ffi/src/settings_form.rs
 msgid "Word and spam filters, system messages"
-msgstr "Ordfilter og spamfilter, systemmeldinger"
+msgstr "Ordfilter, spamfilter og systemmeldinger"
 
 #. Phones
 #: crates/gryt-ffi/src/settings_form.rs
@@ -27590,7 +27911,7 @@ msgstr "Det er ikke en farge."
 #. Phones
 #: crates/gryt-ffi/src/theme.rs
 msgid "That theme isn't here any more."
-msgstr "Temaet er ikke her lenger."
+msgstr "Temaet finnes ikke her lenger."
 
 #. Phones
 #: crates/gryt-ffi/src/webhooks.rs
@@ -27765,7 +28086,7 @@ msgstr "Du har ikke tillatelse til å gjøre det ({permission})."
 #: crates/gryt-server/src/backgrounds.rs
 msgctxt "server"
 msgid "A server can have {most} backgrounds."
-msgstr "En server kan ha {most} bakgrunner."
+msgstr "En server kan ha høyst {most} bakgrunner."
 
 #. Server
 #: crates/gryt-server/src/backgrounds.rs
@@ -27844,7 +28165,7 @@ msgstr "Kunne ikke endre innstillingen."
 #: crates/gryt-server/src/bots.rs
 msgctxt "server"
 msgid "Failed to create the bot."
-msgstr "Kunne ikke opprette boten."
+msgstr "Kunne ikke lage boten."
 
 #. Server
 #: crates/gryt-server/src/bots.rs
@@ -28257,7 +28578,7 @@ msgstr "Discord godtok ikke bottokenet. Tilbakestill det under Bot og lim inn de
 #: crates/gryt-server/src/discord/route.rs
 msgctxt "server"
 msgid "Each Discord channel goes to one channel here, and one channel here takes one Discord channel."
-msgstr "Hver Discord-kanal kobles til én kanal her, og én kanal her tar imot én Discord-kanal."
+msgstr "Hver Discord-kanal kobles til én kanal her, og hver kanal her kan bare ha én Discord-kanal."
 
 #. Server
 #: crates/gryt-server/src/discord/route.rs
@@ -28275,7 +28596,7 @@ msgstr "Intern serverfeil"
 #: crates/gryt-server/src/discord/route.rs
 msgctxt "server"
 msgid "Paste the application ID and the bot token from the Discord Developer Portal."
-msgstr "Lim inn program-ID-en og bottokenet fra Discord Developer Portal."
+msgstr "Lim inn Application ID og bottokenet fra Discord Developer Portal."
 
 #. Server
 #: crates/gryt-server/src/discord/route.rs
@@ -28305,13 +28626,13 @@ msgstr "Det medlemmet er allerede koblet til noen andre fra Discord. Fjern den k
 #: crates/gryt-server/src/discord/route.rs
 msgctxt "server"
 msgid "That token belongs to a different application than the ID you pasted."
-msgstr "Tokenet tilhører et annet program enn ID-en du limte inn."
+msgstr "Tokenet tilhører en annen applikasjon enn ID-en du limte inn."
 
 #. Server
 #: crates/gryt-server/src/discord/route.rs
 msgctxt "server"
 msgid "This Discord app is already linked to another Gryt server. Make a new application for this one. If that server is gone, remove “(gryt:…)” from the app's description in the Developer Portal and try again."
-msgstr "Denne Discord-appen er allerede koblet til en annen Gryt-server. Lag et nytt program for denne. Hvis den andre serveren er borte, fjerner du «(gryt:…)» fra beskrivelsen av appen i Developer Portal og prøver igjen."
+msgstr "Denne Discord-appen er allerede koblet til en annen Gryt-server. Lag en ny applikasjon for denne. Hvis den andre serveren er borte, fjerner du «(gryt:…)» fra beskrivelsen av appen i Developer Portal og prøver igjen."
 
 #. Server
 #: crates/gryt-server/src/discord_import/folder.rs
@@ -28347,7 +28668,7 @@ msgstr "Fant ingen JSON-filer fra DiscordChatExporter i den mappen."
 #: crates/gryt-server/src/discord_import/run.rs
 msgctxt "server"
 msgid "The export folder isn't there any more."
-msgstr "Eksportmappen er ikke der lenger."
+msgstr "Eksportmappen finnes ikke lenger."
 
 #. Server
 #: crates/gryt-server/src/dm.rs
@@ -28460,7 +28781,7 @@ msgstr "{who} fjernet temaet"
 #: crates/gryt-server/src/edits.rs
 msgctxt "server"
 msgid "A conversation can have {max} pins. Unpin one first."
-msgstr "En samtale kan ha {max} festede meldinger. Løsne en først."
+msgstr "En samtale kan ha høyst {max} festede meldinger. Løsne en først."
 
 #. Server
 #: crates/gryt-server/src/edits.rs
@@ -28474,7 +28795,7 @@ msgstr "En melding kan ha høyst {max} filer."
 #: crates/gryt-server/src/edits.rs
 msgctxt "server"
 msgid "A message can have {max} different reactions."
-msgstr "En melding kan ha {max} forskjellige reaksjoner."
+msgstr "En melding kan ha høyst {max} forskjellige reaksjoner."
 
 #. Server
 #: crates/gryt-server/src/edits.rs
@@ -28532,7 +28853,7 @@ msgstr "Spamfilteret har dempet deg på denne serveren til {date}."
 #: crates/gryt-server/src/reports.rs
 msgctxt "server"
 msgid "This is a page, not a message. Delete it from the page itself."
-msgstr "Dette er en side, ikke en melding. Slett den fra selve siden."
+msgstr "Dette er en side, ikke en melding. Slett den på selve siden."
 
 #. Server
 #: crates/gryt-server/src/edits.rs
@@ -28630,7 +28951,7 @@ msgstr "CDN-et svarte {status}"
 #: crates/gryt-server/src/emoji_imports.rs
 msgctxt "server"
 msgid "Could not find the emoji file on that page."
-msgstr "Fant ikke emoji-filen på den siden."
+msgstr "Fant ikke emojifilen på den siden."
 
 #. Server
 #: crates/gryt-server/src/emoji_imports.rs
@@ -28746,7 +29067,7 @@ msgstr "Et emne må ha en tittel."
 #: crates/gryt-server/src/forum.rs
 msgctxt "server"
 msgid "Failed to create topic"
-msgstr "Kunne ikke opprette emnet"
+msgstr "Kunne ikke lage emnet"
 
 #. Server
 #: crates/gryt-server/src/forum.rs
@@ -28774,7 +29095,7 @@ msgstr "Dette er en automatisk kanal. Bare boter og systemet kan skrive her."
 #: crates/gryt-server/src/forum.rs
 msgctxt "server"
 msgid "Topics can only be created in a channel."
-msgstr "Emner kan bare opprettes i en kanal."
+msgstr "Du kan bare lage emner i en kanal."
 
 #. Server
 #: crates/gryt-server/src/forum.rs
@@ -28837,13 +29158,13 @@ msgstr "Du har for mange venneforespørsler som venter. Trekk tilbake noen førs
 #: crates/gryt-server/src/image_check.rs
 msgctxt "server"
 msgid "HEIC photos aren't supported yet. Send it as a JPEG or PNG."
-msgstr "HEIC-bilder støttes ikke ennå. Send det som JPEG eller PNG."
+msgstr "HEIC-bilder støttes ikke ennå. Send bildet som JPEG eller PNG."
 
 #. Server
 #: crates/gryt-server/src/image_check.rs
 msgctxt "server"
 msgid "Image appears to be corrupt or unreadable."
-msgstr "Bildet ser ut til å være skadet eller kan ikke leses."
+msgstr "Bildet ser ut til å være ødelagt og kan ikke leses."
 
 #. Server
 #: crates/gryt-server/src/image_check.rs
@@ -28861,7 +29182,7 @@ msgstr "Denne serveren kan ikke ta imot bilder akkurat nå. Bildesandkassen kjø
 #: crates/gryt-server/src/invites.rs
 msgctxt "server"
 msgid "Binding a role to an invite needs manage_roles."
-msgstr "Du må ha tillatelsen manage_roles for å knytte en rolle til en invitasjon."
+msgstr "Du må ha tillatelsen «Administrere roller» for å knytte en rolle til en invitasjon."
 
 #. Server
 #: crates/gryt-server/src/invites.rs
@@ -28873,7 +29194,7 @@ msgstr "Kan ikke knytte den rollen til invitasjonen: {why}."
 #: crates/gryt-server/src/invites.rs
 msgctxt "server"
 msgid "Failed to create invite."
-msgstr "Kunne ikke opprette invitasjonen."
+msgstr "Kunne ikke lage invitasjonen."
 
 #. Server
 #: crates/gryt-server/src/invites.rs
@@ -28909,7 +29230,7 @@ msgstr "Kunne ikke forlate denne serveren."
 #: crates/gryt-server/src/join.rs
 msgctxt "server"
 msgid "Failed to initiate join."
-msgstr "Kunne ikke begynne å bli med på serveren."
+msgstr "Fikk ikke startet tilkoblingen til serveren."
 
 #. Server
 #: crates/gryt-server/src/join.rs
@@ -29042,7 +29363,7 @@ msgstr "Du må ha en Gryt-konto for å bli med på denne serveren."
 #: crates/gryt-server/src/join.rs
 msgctxt "server"
 msgid "Too many incorrect invite attempts. Please wait."
-msgstr "For mange feil invitasjonskoder. Vent litt."
+msgstr "For mange forsøk med feil invitasjonskode. Vent litt."
 
 #. Server
 #: crates/gryt-server/src/join.rs
@@ -29189,7 +29510,7 @@ msgstr "Nøkkelbindingen din for direktemeldinger her kan ikke bekreftes, så de
 #: crates/gryt-server/src/keys.rs
 msgctxt "server"
 msgid "Your account already has a different key here. Link this device from one you use."
-msgstr "Kontoen din har allerede en annen nøkkel her. Koble til denne enheten fra en du bruker."
+msgstr "Kontoen din har allerede en annen nøkkel her. Koble til denne enheten fra en enhet du allerede bruker."
 
 #. Server
 #: crates/gryt-server/src/link_history.rs
@@ -29750,7 +30071,7 @@ msgstr "Kunne ikke hente rapportene."
 #: crates/gryt-server/src/reports.rs
 msgctxt "server"
 msgid "Failed to resolve report."
-msgstr "Kunne ikke avslutte rapporten."
+msgstr "Kunne ikke lukke rapporten."
 
 #. Server
 #: crates/gryt-server/src/reports.rs
@@ -29798,7 +30119,7 @@ msgstr "Innebygde roller kan ikke slettes. Rediger tillatelsene deres i stedet."
 #: crates/gryt-server/src/roles_admin.rs
 msgctxt "server"
 msgid "Cannot create or move a role to your own rank or above."
-msgstr "Du kan ikke opprette eller flytte en rolle til din egen rang eller høyere."
+msgstr "Du kan ikke lage en rolle med din egen rang eller høyere, eller flytte en rolle dit."
 
 #. Server
 #: crates/gryt-server/src/roles_admin.rs
@@ -30049,7 +30370,7 @@ msgstr "Serveren har ikke noe ikon"
 #: crates/gryt-server/src/server_icon.rs
 msgctxt "server"
 msgid "This icon has {frames} frames and the limit is {max} — about {size} seconds at 60fps. Shorten it or lower its frame rate and upload it again."
-msgstr "Ikonet har {frames} bilder, og grensen er {max}. Det er rundt {size} sekunder i 60 fps. Gjør det kortere eller senk bildefrekvensen, og last det opp på nytt."
+msgstr "Ikonet har {frames} bilder, og grensen er {max}, altså rundt {size} sekunder i 60 fps. Gjør det kortere eller senk bildefrekvensen, og last det opp på nytt."
 
 #. Server
 #: crates/gryt-server/src/server_icon.rs
@@ -30169,7 +30490,7 @@ msgstr "Kunne ikke oppdatere emnet."
 #: crates/gryt-server/src/threads.rs
 msgctxt "server"
 msgid "Only the topic's author or a moderator can change this."
-msgstr "Bare den som startet emnet, eller en moderator kan endre dette."
+msgstr "Bare en moderator eller den som startet emnet, kan endre dette."
 
 #. Server
 #: crates/gryt-server/src/threads.rs
@@ -30337,7 +30658,7 @@ msgstr "En administrator koblet deg fra samtalen."
 #: crates/gryt-server/src/voice.rs
 msgctxt "server"
 msgid "Disconnected: you connected from another device."
-msgstr "Du ble koblet fra fordi du koblet til fra en annen enhet."
+msgstr "Du ble koblet fra fordi du koblet deg til fra en annen enhet."
 
 #. Server
 #: crates/gryt-server/src/voice.rs
@@ -30361,7 +30682,7 @@ msgstr "Ingen har åpnet nettleseren der."
 #: crates/gryt-server/src/voice.rs
 msgctxt "server"
 msgid "That channel doesn't have voice."
-msgstr "Den kanalen har ikke samtaler."
+msgstr "Den kanalen er ikke en talekanal."
 
 #. Server
 #: crates/gryt-server/src/voice.rs
@@ -30586,7 +30907,7 @@ msgstr "Krypterte meldinger er ikke satt opp på denne serveren ennå."
 #. Everywhere
 #: crates/gryt-session/src/mls_dm.rs
 msgid "The push relay didn't give this phone a capability."
-msgstr "Varslingstjenesten ga ikke denne telefonen tilgang."
+msgstr "Varseltjenesten ga ikke denne telefonen tilgang."
 
 #. Everywhere
 #: crates/gryt-session/src/mls_dm.rs

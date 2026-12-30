@@ -13,7 +13,7 @@
 
 **Check that nobody else is on it.** Look for an open issue or pull request for your language. If there isn't one, open an issue called something like "German" and say you're starting. Whoever writes first decides how to split the work.
 
-**Is your language here already?** Then open its file and fill in what's missing. If it isn't, say so in your issue and we'll add an empty file. You can also copy `gryt.pot` to a file named after the language's code, like `de.po` for German, and add the language to `languages.json`.
+**Is your language here already?** Then open its file and fill in what's missing. If it isn't, say so in your issue and we'll add an empty file. You can also copy `gryt.pot` to a file named after the language's code, like `de.po` for German, and add the language to `languages.json` with its own name and its English one.
 
 Arabic, Hebrew and other languages written right to left have to wait, because the apps can't lay them out yet.
 
@@ -112,6 +112,8 @@ English has two forms. Chinese has one, Brazilian Portuguese has two and Polish 
 ### Dates
 
 `{mon} {day}, {year}` is a date like Nov 9, 2026. Put the parts in the order you write them, with your own dots and commas.
+
+`{hour}:{minute} {ampm}` is a time like 2:05 PM. If you use a 24-hour clock, write `{hour24}:{minute}` instead.
 
 ### Words with two meanings
 
