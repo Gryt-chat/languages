@@ -3179,6 +3179,7 @@ msgstr "Kopiert"
 #: crates/gryt-core/src/card_editor.rs
 #: crates/gryt-core/src/discord_bridge.rs
 #: crates/gryt-core/src/owl_designer.rs
+#: crates/gryt-desktop/src/browser_tab_menu.rs
 #: crates/gryt-desktop/src/invite_card.rs
 #: crates/gryt-desktop/src/theme_card.rs
 msgid "Copy link"
@@ -3676,6 +3677,20 @@ msgstr "Hjelp til med å oversette Gryt"
 #: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
 #: apple/App/Gryt/LanguageAdd.swift
 #: crates/gryt-desktop/src/language_add.rs
+msgid "Help translate Gryt into {language}"
+msgstr "Hjelp til med å oversette Gryt til {language}"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Needs translators"
+msgstr "Trenger oversettere"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
 msgid "Not translated yet"
 msgstr "Ikke oversatt ennå"
 
@@ -3706,6 +3721,13 @@ msgstr "Mangler språket ditt?"
 #: crates/gryt-desktop/src/language_add.rs
 msgid "{language} · In use"
 msgstr "{language} · i bruk"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "{language} · {percent}% translated"
+msgstr "{language} · {percent} % oversatt"
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
@@ -22301,6 +22323,7 @@ msgstr "Åpne lenken i en ny fane"
 
 #. Desktop
 #: crates/gryt-desktop/src/browser_page_menu.rs
+#: crates/gryt-desktop/src/browser_tab_menu.rs
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "Reload"
 msgstr "Last inn på nytt"
@@ -22316,6 +22339,44 @@ msgstr "Søk på Google etter «{text}»"
 #: crates/gryt-desktop/src/emote_import.rs
 msgid "Select all"
 msgstr "Velg alle"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+msgid "Close other tabs"
+msgstr "Lukk de andre fanene"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Close tab"
+msgstr "Lukk fanen"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+msgid "Close tabs to the right"
+msgstr "Lukk fanene til høyre"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+msgid "Duplicate"
+msgstr "Dupliser"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Mute this tab"
+msgstr "Demp fanen"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+msgid "Reopen closed tab"
+msgstr "Åpne lukket fane på nytt"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Unmute this tab"
+msgstr "Slå på lyden i fanen"
 
 #. Desktop
 #: crates/gryt-desktop/src/browser_tile.rs
@@ -24081,21 +24142,6 @@ msgstr "Disse 24 ordene er krypteringsnøkkelen din. Logg inn i Gryt på den nye
 #: crates/gryt-desktop/src/incoming_call.rs
 msgid "{name}’s key changed. On the call, compare codes before you trust it’s them."
 msgstr "{name} har fått ny nøkkel. Sammenlign koder i samtalen før du stoler på at det er riktig person."
-
-#. Desktop
-#: crates/gryt-desktop/src/language_add.rs
-msgid "Help translate Gryt into {language}"
-msgstr "Hjelp til med å oversette Gryt til {language}"
-
-#. Desktop
-#: crates/gryt-desktop/src/language_add.rs
-msgid "Needs translators"
-msgstr "Trenger oversettere"
-
-#. Desktop
-#: crates/gryt-desktop/src/language_add.rs
-msgid "{language} · {percent}% translated"
-msgstr "{language} · {percent} % oversatt"
 
 #. Desktop
 #: crates/gryt-desktop/src/latency_panel.rs
@@ -25953,11 +25999,6 @@ msgstr "Slett nettleserdata"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Close tab"
-msgstr "Lukk fanen"
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Close the browser"
 msgstr "Lukk nettleseren"
 
@@ -26010,11 +26051,6 @@ msgstr "Hører på"
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "Minimise and keep listening"
 msgstr "Minimer og hør videre"
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
-msgid "Mute this tab"
-msgstr "Demp fanen"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26120,11 +26156,6 @@ msgstr "Den delte nettleseren er borte."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Unmute this tab"
-msgstr "Slå på lyden i fanen"
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Who can use it"
 msgstr "Hvem kan bruke den"
 
@@ -26184,11 +26215,6 @@ msgstr "{name} er her"
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "{name} is over 100 MB."
 msgstr "{name} er på over 100 MB."
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
-msgid "{name} opened this"
-msgstr "{name} åpnet denne"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
