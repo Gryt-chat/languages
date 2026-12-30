@@ -17,6 +17,8 @@
 
 Arabic, Hebrew and other languages written right to left have to wait, because the apps can't lay them out yet.
 
+**One language per pull request.** If you know two, open two. Please don't translate Gryt into languages you don't speak, with AI or without. Nobody can answer for those, so we'd have to close them.
+
 **You don't have to do all of it.** There are several thousand texts, most of them short. If you translate by hand, ten good lines are a fine pull request. If you use AI, do the whole language in one. Lines you leave empty show up in English.
 
 **Start with what people see most:** `chat`, `dm`, `voice`, `sidebar` and `settings` in the file names above each text. Discord import, the theme editor and roles can come later.
@@ -40,7 +42,7 @@ msgstr ""
 
 This is the quickest way to do a whole language. Use a good model, and **read every line yourself before you send it in**. You're the one who knows whether it sounds right to somebody who grew up with the language, so only send what you'd put your name on.
 
-Say in the pull request that you used AI, and which lines or files you've read through.
+Say in the pull request which AI you used: the exact model, and how hard it was set to think if you could choose. For example "Claude Opus 5.5, high effort". It tells a reviewer how closely to look. Also say which lines or files you've read through yourself.
 
 What works well:
 
@@ -71,7 +73,12 @@ They're buttons, labels and short messages. Follow GUIDE.md and glossary.md, whi
 
 A translation is much better when a second person has read it. If two of you share a language, one can translate and the other can review, or you can split the file and review each other.
 
-As a reviewer:
+You don't have to be asked. If you speak a language that has an open pull request, please help:
+
+- Leave a comment saying you speak it and which parts you've read, even if you found nothing wrong. "I'm from Brazil and read all of chat and settings, it sounds natural" is a great one.
+- Give it a thumbs up if you've used Gryt in that language, or read a bit of it, and it seemed fine. A comment counts for more, because it says what you looked at.
+
+When you read through a whole translation:
 
 - Read the translation first, then the English. If you had to look at the English to understand it, it needs a rewrite.
 - Look for the same thing being called two different names.
@@ -142,7 +149,7 @@ Write what you'd say to a friend. Pick the way of saying "you" that chat apps us
 
 1. Open a pull request on GitHub. If you used the pencil, GitHub does that for you when you save.
 2. Add yourself to `translators` or `reviewers` for your language in `languages.json`, like `{ "name": "Mira", "github": "mira" }`. The readme then thanks you with your GitHub picture. Leave out `github` if you'd rather not have it there.
-3. Say whether you used AI, and what you've read through.
+3. Fill in the short form in the pull request: which language, which AI and model, and what you've read through.
 4. The first time, the check asks you to sign the [contributor agreement](https://github.com/Gryt-chat/.github/blob/main/CLA.md) by leaving a comment. Read it first: it hands the copyright in your translation to Gryt. You're still named as the translator.
 5. Another check looks for broken brackets, missing plural forms and hidden characters. It names the line if something's wrong.
 
