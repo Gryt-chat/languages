@@ -1,11 +1,43 @@
-<!-- Translating? One language per pull request, please. For anything else, delete this and write what you changed. -->
+<!-- Not a translation? Delete all of this and write what you changed. -->
 
-**Language:**
+## Which language?
 
-**Do you speak it?** <!-- first language, fluent, or learning -->
+`…` for example German (`de.po`)
 
-**AI:** <!-- the exact model and how hard it was set to think, like "Claude Opus 5.5, high effort". Or "none". -->
+**What's in here?**
 
-**What have you read through yourself?** <!-- everything, or which files and lines -->
+- [ ] A new language
+- [ ] More texts in a language that's already here
+- [ ] Corrections
 
-**Credit me as:** <!-- the name you want, and whether we may show your GitHub picture. Add yourself to languages.json too. -->
+## How well do you speak it?
+
+- [ ] I grew up with it
+- [ ] I'm fluent
+- [ ] I'm learning it, so please find somebody to read it too
+
+## How did you translate it?
+
+- [ ] By hand
+- [ ] With AI: `…` for example Claude Opus 5.5, high effort
+- [ ] Both: `…` for example AI first, then I rewrote chat and settings
+
+## What have you read through yourself?
+
+- [ ] Every line
+- [ ] Some of it: `…` for example chat, voice and settings
+- [ ] Nothing yet
+
+**Anything you weren't sure about?** Words you went back and forth on, or texts you couldn't place:
+
+`…`
+
+## Thank you! How should we credit you?
+
+- [ ] With my GitHub picture. I've added myself to `languages.json`
+- [ ] Only by name: `…`
+- [ ] No credit, please
+
+---
+
+**Do you speak this language too?** Read a bit of it and leave a comment saying what you read and how it sounds. A 👍 helps as well.
