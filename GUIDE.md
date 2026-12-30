@@ -146,7 +146,7 @@ Write what you'd say to a friend. Pick the way of saying "you" that chat apps us
 You can run the same check yourself if you have [Node](https://nodejs.org) 22 or newer:
 
 ```sh
-node check.mjs pt-BR
+node scripts/check.mjs pt-BR
 ```
 
 Every translation is reviewed before it goes in, with AI too. A person who speaks the language is better, so bring a friend if you can.
@@ -155,4 +155,4 @@ A language shows up in the app once nearly all of it is done and somebody has re
 
 ## Keeping it up to date
 
-New texts are added to every file by themselves when the app gets them, with an empty `msgstr`. If an English text changes, it comes back as a new, empty line. `node check.mjs pt-BR --missing` lists what's left.
+New texts are added to every file by themselves when the app gets them, with an empty `msgstr`. If an English text changes, it comes back as a new, empty line. `node scripts/check.mjs pt-BR --missing` lists what's left.

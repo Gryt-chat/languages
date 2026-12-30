@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// node check.mjs [language] [--missing]
+// node scripts/check.mjs [language] [--missing]
 import { broken, done, key, languages, parse, read } from "./po.mjs";
 
 const only = process.argv.slice(2).find((a) => !a.startsWith("--"));

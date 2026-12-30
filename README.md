@@ -16,7 +16,7 @@
 
 | Language | Translated | In the app | Translated by | Reviewed by |
 |---|---|---|---|---|
-| [Norsk bokmål](nb.po) | 7% | Not yet | AI |  |
+| [Norsk bokmål](nb.po) | 100% | Not yet | AI |  |
 | [Português (Brasil)](pt-BR.po) | 0% | Not yet |  |  |
 | [简体中文](zh-CN.po) | 0% | Not yet |  |  |
 
@@ -49,7 +49,7 @@ Everybody who translates or reviews is named in the table above and in [`languag
 | `<code>.po` | One language, such as `zh-CN.po` or `pt-BR.po` |
 | `gryt.pot` | The English, made from the app. If a text is wrong or unclear, open an issue. |
 | `languages.json` | The languages, who made them, and which ones are in the app |
-| `check.mjs` | Finds broken lines, the same check that runs on pull requests |
+| `scripts/check.mjs` | Finds broken lines, the same check that runs on pull requests |
 
 ## License
 

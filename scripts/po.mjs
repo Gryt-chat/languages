@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 
-export const read = (file) => readFileSync(new URL(file, import.meta.url), "utf8").replaceAll("\r\n", "\n");
+export const read = (file) => readFileSync(new URL(`../${file}`, import.meta.url), "utf8").replaceAll("\r\n", "\n");
 export const languages = () => JSON.parse(read("languages.json"));
 export const key = (e) => `${e.context}\u0004${e.id}`;
 const unquote = (s) => s.slice(1, -1).replace(/\\(.)/g, (_, c) => ({ n: "\n", t: "\t" })[c] ?? c);

@@ -19,8 +19,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           curl -fsSL https://raw.githubusercontent.com/Gryt-chat/grytrs/main/crates/gryt-core/lang/gryt.pot -o "$RUNNER_TEMP/gryt.pot"
-          node sync.mjs "$RUNNER_TEMP/gryt.pot"
-          node check.mjs
+          node scripts/sync.mjs "$RUNNER_TEMP/gryt.pot"
+          node scripts/check.mjs
           git diff --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
