@@ -36,7 +36,8 @@ export function parse(text) {
 
 export const done = (e) => e.forms.length > 0 && e.forms.every(Boolean) && !e.notes.some((n) => /^#,.*fuzzy/.test(n));
 
-const gaps = (s) => [...new Set([...s.matchAll(/\{([a-z0-9_]+)\}/g)].map((m) => m[1]))].sort();
+// A language with a 24-hour clock writes {hour24} where the English has {hour} and {ampm}.
+const gaps = (s) => [...new Set([...s.matchAll(/\{([a-z0-9_]+)\}/g)].map((m) => (/^(hh|hour24)$/.test(m[1]) ? "hour" : m[1])).filter((g) => g !== "ampm"))].sort();
 
 export function broken(e, forms) {
   const wanted = e.plural === null ? 1 : forms;

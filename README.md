@@ -16,7 +16,7 @@
 
 | Language | Translated | In the app | Translated by | Reviewed by |
 |---|---|---|---|---|
-| [Norsk bokmål](nb.po) | 100% | Not yet | AI |  |
+| [Norsk bokmål](nb.po) | 98% | Not yet | AI |  |
 | [Português (Brasil)](pt-BR.po) | 0% | Not yet |  |  |
 | [简体中文](zh-CN.po) | 0% | Not yet |  |  |
 

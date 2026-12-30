@@ -113,6 +113,8 @@ English has two forms. Chinese has one, Brazilian Portuguese has two and Polish 
 
 `{mon} {day}, {year}` is a date like Nov 9, 2026. Put the parts in the order you write them, with your own dots and commas.
 
+`{hour}:{minute} {ampm}` is a time like 2:05 PM. If you use a 24-hour clock, write `{hour24}:{minute}` instead.
+
 ### Words with two meanings
 
 `msgctxt` tells you which meaning it is. "May" with `short month` above it is the month in a short date. Lines with `msgctxt "server"` are messages the server sends.
