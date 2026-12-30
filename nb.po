@@ -478,12 +478,14 @@ msgstr "Sjekker …"
 #: android/app/src/main/kotlin/chat/gryt/app/BottomSheet.kt
 #: android/app/src/main/kotlin/chat/gryt/app/ChannelEditor.kt
 #: android/app/src/main/kotlin/chat/gryt/app/DmActions.kt
+#: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
 #: android/app/src/main/kotlin/chat/gryt/app/Forum.kt
 #: android/app/src/main/kotlin/chat/gryt/app/Groups.kt
 #: android/app/src/main/kotlin/chat/gryt/app/Members.kt
 #: android/app/src/main/kotlin/chat/gryt/app/Share.kt
 #: apple/App/Gryt/Attachments.swift
 #: apple/App/Gryt/DmActions.swift
+#: apple/App/Gryt/DmInfo.swift
 #: apple/App/Gryt/Forum.swift
 #: apple/App/Gryt/Groups.swift
 #: apple/App/Gryt/Members.swift
@@ -503,6 +505,7 @@ msgstr "Sjekker …"
 #: crates/gryt-desktop/src/first_run.rs
 #: crates/gryt-desktop/src/forum.rs
 #: crates/gryt-desktop/src/invite_accept.rs
+#: crates/gryt-desktop/src/language_add.rs
 #: crates/gryt-desktop/src/linking.rs
 #: crates/gryt-desktop/src/new_message.rs
 #: crates/gryt-desktop/src/plan_mode.rs
@@ -842,6 +845,7 @@ msgstr "Lag kanal"
 #: crates/gryt-desktop/src/chat.rs
 #: crates/gryt-desktop/src/emoji_list.rs
 #: crates/gryt-desktop/src/icon_builder.rs
+#: crates/gryt-desktop/src/language_add.rs
 #: crates/gryt-desktop/src/readme.rs
 #: crates/gryt-desktop/src/sidebar_menu.rs
 #: crates/gryt-ffi/src/editors.rs
@@ -2063,6 +2067,43 @@ msgstr "Legg til noen"
 msgid "Anybody here can rename it or add people."
 msgstr "Alle her kan endre navnet eller legge til folk."
 
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
+#: apple/App/Gryt/DmInfo.swift
+#: crates/gryt-desktop/src/compare_codes.rs
+msgid "Call {name}"
+msgstr "Ring {name}"
+
+#. Android, iPhone, Everywhere, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
+#: apple/App/Gryt/DmInfo.swift
+#: crates/gryt-core/src/dm_info.rs
+#: crates/gryt-core/src/mls_notice.rs
+#: crates/gryt-desktop/src/not_encrypted.rs
+msgid "Compare codes"
+msgstr "Sammenlign koder"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
+#: apple/App/Gryt/DmInfo.swift
+#: crates/gryt-desktop/src/compare_codes.rs
+msgid "Compare codes with {name}"
+msgstr "Sammenlign koder med {name}"
+
+#. Android, iPhone, Everywhere
+#: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
+#: apple/App/Gryt/DmInfo.swift
+#: crates/gryt-core/src/dm_info.rs
+msgid "Compared"
+msgstr "Sammenlignet"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
+#: apple/App/Gryt/DmInfo.swift
+#: crates/gryt-desktop/src/compare_codes.rs
+msgid "Don’t trust this key. Somebody may be between you and {name}. Check again on another app or in person."
+msgstr "Ikke stol på denne nøkkelen. Det kan være noen mellom deg og {name}. Sjekk igjen i en annen app eller når dere møtes."
+
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
 #: apple/App/Gryt/DmInfo.swift
@@ -2117,6 +2158,13 @@ msgstr "Forlate {title}?"
 #: apple/App/Gryt/DmInfo.swift
 msgid "Muted"
 msgstr "Dempet"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
+#: apple/App/Gryt/DmInfo.swift
+#: crates/gryt-desktop/src/compare_codes.rs
+msgid "Not the same"
+msgstr "Ikke like"
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
@@ -2180,14 +2228,45 @@ msgstr "Festet"
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
 #: apple/App/Gryt/DmInfo.swift
+#: crates/gryt-desktop/src/compare_codes.rs
+msgid "Read these numbers to each other on a call, show them with a screen share, or compare in person. If {name} sees the same ones, nobody is in between."
+msgstr "Les disse tallene for hverandre i en samtale, vis dem på delt skjerm, eller sammenlign når dere møtes. Hvis {name} ser de samme tallene, er det ingen mellom dere."
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
+#: apple/App/Gryt/DmInfo.swift
 #: crates/gryt-desktop/src/dm_info.rs
 msgid "Shared files"
 msgstr "Delte filer"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
+#: apple/App/Gryt/DmInfo.swift
+#: crates/gryt-desktop/src/compare_codes.rs
+msgid "There’s no key from {name} on this device yet, so there’s nothing to compare."
+msgstr "Denne enheten har ingen nøkkel fra {name} ennå, så det er ingenting å sammenligne."
 
 #. Android
 #: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
 msgid "They are bringing your Discord chat over"
 msgstr "Den andre henter Discord-samtalen deres hit"
+
+#. Android, iPhone, Everywhere, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
+#: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
+#: apple/App/Gryt/DmInfo.swift
+#: apple/App/Gryt/Identity.swift
+#: crates/gryt-core/src/pairing.rs
+#: crates/gryt-desktop/src/compare_codes.rs
+msgid "They match"
+msgstr "De er like"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
+#: apple/App/Gryt/DmInfo.swift
+#: crates/gryt-desktop/src/compare_codes.rs
+msgid "You compared codes on {date}."
+msgstr "Dere sammenlignet koder {date}."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/DmInfo.kt
@@ -3371,14 +3450,6 @@ msgstr "Ordene er selve identiteten din, ikke et passord til den. Alle som leser
 msgid "They don't match"
 msgstr "De er ikke like"
 
-#. Android, iPhone, Everywhere, Desktop
-#: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
-#: apple/App/Gryt/Identity.swift
-#: crates/gryt-core/src/pairing.rs
-#: crates/gryt-desktop/src/compare_codes.rs
-msgid "They match"
-msgstr "De er like"
-
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
 #: apple/App/Gryt/Identity.swift
@@ -3551,6 +3622,90 @@ msgstr "Ulest"
 #: crates/gryt-desktop/src/inbox.rs
 msgid "You’ve left that server"
 msgstr "Du har forlatt den serveren"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Add a language"
+msgstr "Legg til språk"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Be the one who translates it"
+msgstr "Bli den som oversetter det"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Couldn't download it. Try again."
+msgstr "Fikk ikke lastet det ned. Prøv igjen."
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Delete {language}"
+msgstr "Slett {language}"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Download {language}, {size}"
+msgstr "Last ned {language}, {size}"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Help translate Gryt"
+msgstr "Hjelp til med å oversette Gryt"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Not translated yet"
+msgstr "Ikke oversatt ennå"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Search languages"
+msgstr "Søk etter språk"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Use {language}"
+msgstr "Bruk {language}"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Yours isn't here?"
+msgstr "Mangler språket ditt?"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "{language} · In use"
+msgstr "{language} · I bruk"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/LanguageAdd.kt
+#: apple/App/Gryt/LanguageAdd.swift
+#: crates/gryt-desktop/src/language_add.rs
+msgid "{percent}%"
+msgstr "{percent} %"
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/LinkCards.kt
@@ -6458,6 +6613,13 @@ msgstr "Om"
 #: crates/gryt-core/src/user_settings.rs
 msgid "Account & security"
 msgstr "Konto og sikkerhet"
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/You.kt
+#: apple/App/Gryt/You.swift
+#: crates/gryt-desktop/src/language.rs
+msgid "Add a language…"
+msgstr "Legg til språk …"
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/You.kt
@@ -10472,18 +10634,6 @@ msgstr "Anropet ble avslått"
 msgid "No answer"
 msgstr "Ikke besvart"
 
-#. Everywhere, Desktop
-#: crates/gryt-core/src/dm_info.rs
-#: crates/gryt-core/src/mls_notice.rs
-#: crates/gryt-desktop/src/not_encrypted.rs
-msgid "Compare codes"
-msgstr "Sammenlign koder"
-
-#. Everywhere
-#: crates/gryt-core/src/dm_info.rs
-msgid "Compared"
-msgstr "Sammenlignet"
-
 #. Everywhere
 #: crates/gryt-core/src/dm_info.rs
 msgid "Encrypting older messages"
@@ -12757,6 +12907,16 @@ msgid "Wednesday"
 msgstr "onsdag"
 
 #. Everywhere
+#: crates/gryt-core/src/lang/download.rs
+msgid "{size} KB"
+msgstr "{size} kB"
+
+#. Everywhere
+#: crates/gryt-core/src/lang/download.rs
+msgid "{size} MB"
+msgstr "{size} MB"
+
+#. Everywhere
 #: crates/gryt-core/src/links.rs
 msgid "App {id}"
 msgstr "App {id}"
@@ -14839,8 +14999,23 @@ msgstr "Et annet medlem her beviste eierskapet til den samme nøkkelen samtidig,
 
 #. Everywhere
 #: crates/gryt-core/src/peer_pins.rs
+msgid "Codes compared"
+msgstr "Kodene er sammenlignet"
+
+#. Everywhere
+#: crates/gryt-core/src/peer_pins.rs
+msgid "Their key changed while you were checking. Compare the new code."
+msgstr "Nøkkelen ble byttet mens du sjekket. Sammenlign den nye koden."
+
+#. Everywhere
+#: crates/gryt-core/src/peer_pins.rs
 msgid "This member proved this key before, and this binding doesn't."
 msgstr "Dette medlemmet har bevist eierskapet til denne nøkkelen før, men det gjør ikke denne nøkkelbindingen."
+
+#. Everywhere
+#: crates/gryt-core/src/peer_pins.rs
+msgid "Trusted {name}’s new key"
+msgstr "Du stoler nå på den nye nøkkelen til {name}"
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -22821,43 +22996,8 @@ msgstr "En ny nøkkel betyr som regel at {name} ikke har de gamle meldingene len
 
 #. Desktop
 #: crates/gryt-desktop/src/compare_codes.rs
-msgid "Call {name}"
-msgstr "Ring {name}"
-
-#. Desktop
-#: crates/gryt-desktop/src/compare_codes.rs
-msgid "Compare codes with {name}"
-msgstr "Sammenlign koder med {name}"
-
-#. Desktop
-#: crates/gryt-desktop/src/compare_codes.rs
-msgid "Don’t trust this key. Somebody may be between you and {name}. Check again on another app or in person."
-msgstr "Ikke stol på denne nøkkelen. Det kan være noen mellom deg og {name}. Sjekk igjen i en annen app eller når dere møtes."
-
-#. Desktop
-#: crates/gryt-desktop/src/compare_codes.rs
-msgid "Not the same"
-msgstr "Ikke like"
-
-#. Desktop
-#: crates/gryt-desktop/src/compare_codes.rs
-msgid "Read these numbers to each other on a call, show them with a screen share, or compare in person. If {name} sees the same ones, nobody is in between."
-msgstr "Les disse tallene for hverandre i en samtale, vis dem på delt skjerm, eller sammenlign når dere møtes. Hvis {name} ser de samme tallene, er det ingen mellom dere."
-
-#. Desktop
-#: crates/gryt-desktop/src/compare_codes.rs
 msgid "Send them your copy"
 msgstr "Send din kopi"
-
-#. Desktop
-#: crates/gryt-desktop/src/compare_codes.rs
-msgid "There’s no key from {name} on this device yet, so there’s nothing to compare."
-msgstr "Denne enheten har ingen nøkkel fra {name} ennå, så det er ingenting å sammenligne."
-
-#. Desktop
-#: crates/gryt-desktop/src/compare_codes.rs
-msgid "You compared codes on {date}."
-msgstr "Dere sammenlignet koder {date}."
 
 #. Desktop
 #: crates/gryt-desktop/src/composer.rs
@@ -24555,11 +24695,6 @@ msgstr "Hvem dette er"
 msgid "You outrank them"
 msgstr "Du har høyere rang"
 
-#. Desktop
-#: crates/gryt-desktop/src/mls_desktop.rs
-msgid "Codes compared"
-msgstr "Kodene er sammenlignet"
-
 #. Desktop, Everywhere
 #: crates/gryt-desktop/src/mls_desktop.rs
 #: crates/gryt-session/src/mls_dm.rs
@@ -24608,11 +24743,6 @@ msgstr "Du er ikke på nett. Meldingen sendes når forbindelsen er tilbake."
 msgid "Send my copy"
 msgstr "Send min kopi"
 
-#. Desktop
-#: crates/gryt-desktop/src/mls_desktop.rs
-msgid "Their key changed while you were checking. Compare the new code."
-msgstr "Nøkkelen ble byttet mens du sjekket. Sammenlign den nye koden."
-
 #. Desktop, Everywhere
 #: crates/gryt-desktop/src/mls_desktop.rs
 #: crates/gryt-session/src/mls_dm.rs
@@ -24624,11 +24754,6 @@ msgstr "Samtalen er ikke klar til å sende til ennå."
 #: crates/gryt-session/src/mls_dm.rs
 msgid "This device's message archive isn't open."
 msgstr "Meldingsarkivet på denne enheten er ikke åpent."
-
-#. Desktop
-#: crates/gryt-desktop/src/mls_desktop.rs
-msgid "Trusted {name}’s new key"
-msgstr "Du stoler nå på den nye nøkkelen til {name}"
 
 #. Desktop
 #: crates/gryt-desktop/src/mls_desktop.rs
