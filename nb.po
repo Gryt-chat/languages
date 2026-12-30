@@ -147,7 +147,7 @@ msgstr "Invitasjoner"
 #: apple/App/Gryt/Admin.swift
 #: crates/gryt-core/src/invites.rs
 msgid "Leave blank for random"
-msgstr "La stå tomt for en tilfeldig kode"
+msgstr "Tilfeldig hvis tomt"
 
 #. Android
 #: android/app/src/main/kotlin/chat/gryt/app/Admin.kt
@@ -430,6 +430,13 @@ msgstr "tillat"
 #: android/app/src/main/kotlin/chat/gryt/app/Admin.kt
 msgid "deny"
 msgstr "nekt"
+
+#. Android, iPhone, Everywhere
+#: android/app/src/main/kotlin/chat/gryt/app/Admin.kt
+#: apple/App/Gryt/Admin.swift
+#: crates/gryt-core/src/invites.rs
+msgid "e.g. 24"
+msgstr "f.eks. 24"
 
 #. Android
 #: android/app/src/main/kotlin/chat/gryt/app/Admin.kt
@@ -18149,7 +18156,7 @@ msgstr[1] "Søk blant {count} medlemmer"
 #. Everywhere
 #: crates/gryt-core/src/server_roles.rs
 msgid "Who holds which role. Somebody can hold several, and the roles add up. They can do anything any of their roles allows. What each role can do is on the Role editor tab. You can only give a role to somebody you outrank. And only roles below your own rank. Only the main owner can add or remove owners."
-msgstr "Hvem som har hvilken rolle. Du kan ha flere roller, og de legges sammen: Du får gjøre alt minst én av dem tillater. Hva hver rolle kan gjøre, ser du i fanen «Rolleredigering». Du kan bare gi roller til folk med lavere rang enn deg, og bare roller under din egen rang. Bare hovedeieren kan legge til eller fjerne eiere."
+msgstr "Hvem som har hvilken rolle. Du kan ha flere roller, og de legges sammen: Du får gjøre alt minst én av dem tillater. Hva hver rolle kan gjøre, ser du under «Roller». Du kan bare gi roller til folk med lavere rang enn deg, og bare roller under din egen rang. Bare hovedeieren kan legge til eller fjerne eiere."
 
 #. Everywhere, Phones
 #: crates/gryt-core/src/server_settings.rs
@@ -24488,6 +24495,18 @@ msgstr "Kunne ikke lese de lagrede nøklene for direktemeldinger, så direktemel
 #: crates/gryt-desktop/src/main.rs
 msgid "You’ve already reported this message"
 msgstr "Du har allerede rapportert denne meldingen"
+
+#. Desktop
+#: crates/gryt-desktop/src/main.rs
+#: crates/gryt-desktop/src/server_overview.rs
+msgid "e.g. 25"
+msgstr "f.eks. 25"
+
+#. Desktop
+#: crates/gryt-desktop/src/main.rs
+#: crates/gryt-desktop/src/server_overview.rs
+msgid "e.g. 5"
+msgstr "f.eks. 5"
 
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
