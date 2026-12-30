@@ -166,7 +166,7 @@ node scripts/check.mjs pt-BR
 
 Every translation is reviewed before it goes in, with AI too. A person who speaks the language is better, so bring a friend if you can.
 
-A language shows up in the app once nearly all of it is done and somebody has read it through.
+A language shows up in the app once at least 70% of it is done and somebody who speaks it has read it through. The texts that are left show up in English until they're translated, so start with what people see most.
 
 ## Keeping it up to date
 
