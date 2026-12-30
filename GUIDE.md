@@ -141,9 +141,10 @@ Write what you'd say to a friend. Pick the way of saying "you" that chat apps us
 ## Sending it in
 
 1. Open a pull request on GitHub. If you used the pencil, GitHub does that for you when you save.
-2. Say who you'd like to be credited as, whether you used AI, and what you've read through.
-3. The first time, the check asks you to sign the [contributor agreement](https://github.com/Gryt-chat/.github/blob/main/CLA.md) by leaving a comment. Read it first: it hands the copyright in your translation to Gryt. You're still named as the translator.
-4. Another check looks for broken brackets, missing plural forms and hidden characters. It names the line if something's wrong.
+2. Add yourself to `translators` or `reviewers` for your language in `languages.json`, like `{ "name": "Mira", "github": "mira" }`. The readme then thanks you with your GitHub picture. Leave out `github` if you'd rather not have it there.
+3. Say whether you used AI, and what you've read through.
+4. The first time, the check asks you to sign the [contributor agreement](https://github.com/Gryt-chat/.github/blob/main/CLA.md) by leaving a comment. Read it first: it hands the copyright in your translation to Gryt. You're still named as the translator.
+5. Another check looks for broken brackets, missing plural forms and hidden characters. It names the line if something's wrong.
 
 You can run the same check yourself if you have [Node](https://nodejs.org) 22 or newer:
 

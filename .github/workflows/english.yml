@@ -1,5 +1,9 @@
 name: Take in new English
+# Also draws the README's cards again when somebody's translation or name is merged.
 on:
+  push:
+    branches: [main]
+    paths: ["*.po", languages.json]
   schedule:
     - cron: "17 4 * * *"
   workflow_dispatch:
@@ -21,10 +25,11 @@ jobs:
           curl -fsSL https://raw.githubusercontent.com/Gryt-chat/grytrs/main/crates/gryt-core/lang/gryt.pot -o "$RUNNER_TEMP/gryt.pot"
           node scripts/sync.mjs "$RUNNER_TEMP/gryt.pot"
           node scripts/check.mjs
-          git diff --quiet && exit 0
+          git add -A
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Take in the app's newest English"
+          git commit -m "Update the English and the cards"
           git push
           # A push made with this token doesn't start other workflows.
           gh workflow run publish.yml
