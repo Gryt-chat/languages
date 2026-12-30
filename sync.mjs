@@ -14,7 +14,7 @@ const rows = languages().map(({ code, name, inApp, translators, reviewers = [] }
     const notes = m?.notes.filter((n) => !/^#\. |^#: /.test(n)) ?? [];
     const above = e.block.split("\n").filter((l) => !l.startsWith("msgstr"));
     const at = above.findIndex((l) => !l.startsWith("#"));
-    const forms = Array.from({ length: e.plural === null ? 1 : po.forms }, (_, i) => m?.forms[i] ?? "");
+    const forms = Array.from({ length: e.plural === null ? 1 : po.forms }, (_, i) => (m?.plural === e.plural && m.forms[i]) || "");
     const strings = forms.map((f, i) => `msgstr${e.plural === null ? "" : `[${i}]`} ${quote(f)}`);
     return [...above.slice(0, at), ...notes, ...above.slice(at), ...strings].join("\n");
   });
