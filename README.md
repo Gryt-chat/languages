@@ -37,6 +37,16 @@ You don't need to know how to program, and AI is fine.
 
 [`glossary.md`](glossary.md) explains the words that come up again and again.
 
+## Help us review
+
+Do you speak one of these languages? Then you can help without translating anything:
+
+1. Pick one of the [open translations](https://github.com/Gryt-chat/languages/pulls).
+2. Read some of it. Does it sound like something a person would say?
+3. Leave a comment with what you read and what you'd change. "I read all of chat and it sounds natural" helps too.
+
+You become a contributor, and we thank you right here next to the translators. [More about reviewing](GUIDE.md#reviewing)
+
 ## Thank you
 
 <!-- thanks -->
