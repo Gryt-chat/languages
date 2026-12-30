@@ -75,10 +75,12 @@ They're buttons, labels and short messages. Follow GUIDE.md and glossary.md, whi
 
 A translation is much better when a second person has read it. If two of you share a language, one can translate and the other can review, or you can split the file and review each other.
 
+**Please only review a language you speak well**, fluently or as your own. A thumbs up from somebody who doesn't speak it makes a bad translation look checked, and then it reaches everybody who uses that language. The same goes for asking an AI if it's good. We can do that ourselves.
+
 You don't have to be asked. If you speak a language that has an open pull request, please help:
 
-- Leave a comment saying you speak it and which parts you've read, even if you found nothing wrong. "I'm from Brazil and read all of chat and settings, it sounds natural" is a great one.
-- Give it a thumbs up if you've used Gryt in that language, or read a bit of it, and it seemed fine. A comment counts for more, because it says what you looked at.
+- Leave a comment saying how well you speak it and which parts you've read, even if you found nothing wrong. "I'm from Brazil and read all of chat and settings, it sounds natural" is a great one.
+- Give it a thumbs up if you speak the language and the part you read, or used in Gryt, seemed fine. A comment counts for more, because it says what you looked at.
 
 When you read through a whole translation:
 

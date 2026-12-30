@@ -33,7 +33,3 @@
 - [ ] There's only one language in here
 - [ ] Everything in {curly brackets} is still there
 - [ ] I've added my name to `languages.json`, so you can thank me in the readme (skip this if you'd rather not be there)
-
----
-
-**Do you speak this language too?** Read a bit of it and leave a comment saying what you read and how it sounds. A 👍 helps as well.
