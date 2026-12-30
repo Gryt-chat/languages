@@ -23,9 +23,9 @@ Arabic, Hebrew and other languages written right to left have to wait, because t
 
 ## By hand
 
-[Poedit](https://poedit.net) is free and made for these files. Open the `.po` file, fill in the translation under each English text and save. It shows what's missing and warns you about mistakes.
+Open the language's `.po` file in a code editor, such as [VS Code](https://code.visualstudio.com). Search for `msgstr ""` to jump to the next text that isn't translated. For a small fix, open the file on GitHub and press the pencil.
 
-For a small fix, open the file on GitHub and press the pencil. A text looks like this:
+A text looks like this:
 
 ```
 #. Desktop, iPhone
@@ -38,7 +38,7 @@ msgstr ""
 
 ## With AI
 
-You can use AI. Use a good model, and **read every line yourself before you send it in**. You're the one who knows whether it sounds right to somebody who grew up with the language, so only send what you'd put your name on.
+This is the quickest way to do a whole language. Use a good model, and **read every line yourself before you send it in**. You're the one who knows whether it sounds right to somebody who grew up with the language, so only send what you'd put your name on.
 
 Say in the pull request that you used AI, and which lines or files you've read through.
 
