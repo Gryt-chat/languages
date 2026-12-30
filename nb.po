@@ -24083,6 +24083,21 @@ msgid "{name}’s key changed. On the call, compare codes before you trust it’
 msgstr "{name} har fått ny nøkkel. Sammenlign koder i samtalen før du stoler på at det er riktig person."
 
 #. Desktop
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Help translate Gryt into {language}"
+msgstr "Hjelp til med å oversette Gryt til {language}"
+
+#. Desktop
+#: crates/gryt-desktop/src/language_add.rs
+msgid "Needs translators"
+msgstr "Trenger oversettere"
+
+#. Desktop
+#: crates/gryt-desktop/src/language_add.rs
+msgid "{language} · {percent}% translated"
+msgstr "{language} · {percent} % oversatt"
+
+#. Desktop
 #: crates/gryt-desktop/src/latency_panel.rs
 msgid "Available out"
 msgstr "Tilgjengelig ut"
