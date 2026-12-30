@@ -13,7 +13,7 @@
 
 **Check that nobody else is on it.** Look for an open issue or pull request for your language. If there isn't one, open an issue called something like "German" and say you're starting. Whoever writes first decides how to split the work.
 
-**Is your language here already?** Then open its file and fill in what's missing. If it isn't, say so in your issue and we'll add an empty file. You can also copy `gryt.pot` to a file named after the language's code, like `de.po` for German, and add the language to `languages.json` with its own name and its English one.
+**Is your language here already?** Then open its file and fill in what's missing. If it isn't, say so in your issue and we'll add an empty file. You can also copy `gryt.pot` to a file named after the language's code, like `de.po` for German, and add the language to `languages.json` with its own name, its English one and a short friendly hello, like `Hallo!`. The app shows the hello in a chat bubble next to the language, so keep it to 12 characters.
 
 Arabic, Hebrew and other languages written right to left have to wait, because the apps can't lay them out yet.
 

@@ -17,14 +17,14 @@ rmSync("dist", { recursive: true, force: true });
 mkdirSync("dist");
 const before = JSON.parse((await get("languages.json")) ?? "[]");
 const list = [];
-for (const { code, name, english } of languages().filter((l) => l.inApp)) {
+for (const { code, name, english, hello } of languages().filter((l) => l.inApp)) {
   const last = before.find((l) => l.code === code);
   const old = last ? await get(`${last.sha256}.po`) : "";
   if (old === null) throw new Error(`The ${code} people have now isn't there`);
   const bytes = Buffer.from(pack(read(`${code}.po`), old));
   const sha256 = createHash("sha256").update(bytes).digest("hex");
   writeFileSync(`dist/${sha256}.po`, bytes);
-  list.push({ code, name, english, sha256, size: bytes.length });
+  list.push({ code, name, english, hello, sha256, size: bytes.length });
   console.log(`${name}: ${bytes.length} bytes${sha256 === last?.sha256 ? ", unchanged" : ""}`);
 }
 writeFileSync("dist/languages.json", `${JSON.stringify(list, null, 1)}\n`);
