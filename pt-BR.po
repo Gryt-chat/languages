@@ -683,6 +683,7 @@ msgstr ""
 #: crates/gryt-desktop/src/language_add.rs
 #: crates/gryt-desktop/src/linking.rs
 #: crates/gryt-desktop/src/new_message.rs
+#: crates/gryt-desktop/src/page_tools.rs
 #: crates/gryt-desktop/src/plan_mode.rs
 #: crates/gryt-desktop/src/readme.rs
 #: crates/gryt-desktop/src/search_window.rs
@@ -1598,6 +1599,7 @@ msgstr ""
 #: crates/gryt-desktop/src/compare_codes.rs
 #: crates/gryt-desktop/src/discord_import.rs
 #: crates/gryt-desktop/src/mls_desktop.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Not now"
 msgstr ""
 
@@ -2743,9 +2745,10 @@ msgstr ""
 msgid "Default"
 msgstr ""
 
-#. Android, iPhone
+#. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/DmTheme.kt
 #: apple/App/Gryt/DmTheme.swift
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "No"
 msgstr ""
 
@@ -3745,6 +3748,7 @@ msgstr ""
 #: crates/gryt-core/src/hosted_servers.rs
 #: crates/gryt-core/src/hotkeys.rs
 #: crates/gryt-desktop/src/inbox.rs
+#: crates/gryt-desktop/src/page_tools.rs
 #: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-desktop/src/welcome.rs
 msgid "Clear"
@@ -4539,9 +4543,10 @@ msgstr ""
 msgid "Group chat"
 msgstr ""
 
-#. Android, iPhone
+#. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/NewMessage.kt
 #: apple/App/Gryt/NewMessage.swift
+#: crates/gryt-desktop/src/main.rs
 msgid "Group name"
 msgstr ""
 
@@ -6692,6 +6697,7 @@ msgstr ""
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Voice.kt
 #: apple/App/Gryt/Voice.swift
+#: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-desktop/src/voice_view.rs
 msgid "Watch"
 msgstr ""
@@ -9192,6 +9198,7 @@ msgstr ""
 #. Everywhere, Desktop
 #: crates/gryt-core/src/card_editor.rs
 #: crates/gryt-desktop/src/app_menu.rs
+#: crates/gryt-desktop/src/page_tools.rs
 msgid "Zoom"
 msgstr ""
 
@@ -11666,8 +11673,9 @@ msgstr ""
 msgid "Use the egg"
 msgstr ""
 
-#. Everywhere
+#. Everywhere, Desktop
 #: crates/gryt-core/src/group_dialog.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Your picture"
 msgstr ""
 
@@ -13695,8 +13703,9 @@ msgstr ""
 msgid "Everybody in a group has to be on the same server, so people from other servers can’t be added to this one."
 msgstr ""
 
-#. Everywhere
+#. Everywhere, Desktop
 #: crates/gryt-core/src/new_message.rs
+#: crates/gryt-desktop/src/tab_book.rs
 msgid "New group"
 msgstr ""
 
@@ -15480,7 +15489,7 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
-msgid "Open the server's browser empty, for everyone in the channel who may join it."
+msgid "Open the server's browser for everyone in the channel who may join it."
 msgstr ""
 
 #. Everywhere
@@ -21754,6 +21763,7 @@ msgstr[1] ""
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/whats_new.rs
+#: crates/gryt-desktop/src/page_tools.rs
 #: crates/gryt-desktop/src/search_panel.rs
 msgid "{month} {day}"
 msgstr ""
@@ -22417,6 +22427,11 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/browser_tab_menu.rs
+msgid "Close for everyone"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
 msgid "Close other tabs"
 msgstr ""
 
@@ -22434,6 +22449,11 @@ msgstr ""
 #. Desktop
 #: crates/gryt-desktop/src/browser_tab_menu.rs
 msgid "Duplicate"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+msgid "Move to a new group"
 msgstr ""
 
 #. Desktop
@@ -22472,6 +22492,11 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/browser_tile.rs
+msgid "Open another browser"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tile.rs
 msgid "Open {page}"
 msgstr ""
 
@@ -22496,6 +22521,12 @@ msgstr ""
 #. Desktop
 #: crates/gryt-desktop/src/browser_tile.rs
 msgid "Unmute the browser"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tile.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "{name}’s browser"
 msgstr ""
 
 #. Desktop
@@ -24447,6 +24478,11 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
+msgid "Find on this page"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/main.rs
 msgid "Flood: 40 messages in 12 seconds."
 msgstr ""
 
@@ -24688,6 +24724,7 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
+#: crates/gryt-desktop/src/page_tools.rs
 #: crates/gryt-desktop/src/search_panel.rs
 msgid "{hour}:{minute} {ampm}"
 msgstr ""
@@ -25063,6 +25100,47 @@ msgstr ""
 #. Desktop
 #: crates/gryt-desktop/src/owl_designer.rs
 msgid "Couldn't draw your owl. Try again."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+msgid "Back to 100%"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+msgid "Bigger"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "History"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+msgid "No matches"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+msgid "Nothing here yet."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+msgid "Smaller"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+msgid "The next one"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+msgid "The one before"
 msgstr ""
 
 #. Desktop, Phones
@@ -26059,7 +26137,22 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Ask to see the browser"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Ask to watch"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Best for video and games."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Bookmark this page"
 msgstr ""
 
 #. Desktop
@@ -26084,6 +26177,11 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Closes it for everyone in the channel. Tabs, bookmarks and history stay, and sign-ins are deleted."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Color"
 msgstr ""
 
@@ -26104,7 +26202,12 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Everything in it is deleted when everyone leaves."
+msgid "Everyone who joins can use it."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Everyone who joins can use it. Tabs, bookmarks and history stay for next time."
 msgstr ""
 
 #. Desktop
@@ -26114,7 +26217,37 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Find on the page"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Hide cursors"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "If someone signs in to a site, everyone in the browser can use that account until it closes."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Incognito"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "It's private, so {name} decides who sees it."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Let them use it"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Let them watch"
 msgstr ""
 
 #. Desktop
@@ -26129,6 +26262,7 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+#: crates/gryt-desktop/src/tab_book.rs
 msgid "New tab"
 msgstr ""
 
@@ -26139,12 +26273,12 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Only people {owner} lets in can use this browser."
+msgid "Nobody sees it until you show it to them."
 msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Only you can use it until you let someone in."
+msgid "Only people {owner} lets in can use this browser."
 msgstr ""
 
 #. Desktop
@@ -26155,11 +26289,6 @@ msgstr ""
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "Open to everyone here"
-msgstr ""
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
-msgid "People in the channel can join and watch."
 msgstr ""
 
 #. Desktop
@@ -26185,6 +26314,11 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Remove the bookmark"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Search Google or type an address"
 msgstr ""
 
@@ -26200,7 +26334,17 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Show cursors"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Show your name"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Sign-ins are deleted when everyone leaves."
 msgstr ""
 
 #. Desktop
@@ -26211,7 +26355,7 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Starts empty. Everyone who joins can use it."
+msgid "Starts empty. Tabs, history and sign-ins are deleted when it closes."
 msgstr ""
 
 #. Desktop
@@ -26231,12 +26375,27 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Who can use it"
+msgid "Use"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Who can see it"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Whoever can use it can also use the sites you're signed in to."
 msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "You can't join browsers here."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "You choose who can watch and who can use it."
 msgstr ""
 
 #. Desktop
@@ -26247,6 +26406,17 @@ msgstr ""
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "Your cursor"
+msgstr ""
+
+#. Desktop, Phones
+#: crates/gryt-desktop/src/shared_browser.rs
+#: crates/gryt-ffi/src/server_editors.rs
+msgid "Your own"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Your own color"
 msgstr ""
 
 #. Desktop
@@ -26283,6 +26453,11 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "{name} has been asked."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "{name} is here"
 msgstr ""
 
@@ -26293,7 +26468,7 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "{name}’s browser"
+msgid "{name} wants to see your browser."
 msgstr ""
 
 #. Desktop
@@ -26566,6 +26741,31 @@ msgstr ""
 #. Desktop
 #: crates/gryt-desktop/src/storage_files.rs
 msgid "Thread: {title}"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_book.rs
+msgid "Close group"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_book.rs
+msgid "Closed groups"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_book.rs
+msgid "Rename group"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_book.rs
+msgid "Tab groups"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_book.rs
+msgid "Tabs others have open"
 msgstr ""
 
 #. Desktop
@@ -28081,11 +28281,6 @@ msgstr ""
 
 #. Phones
 #: crates/gryt-ffi/src/server_editors.rs
-msgid "Your own"
-msgstr ""
-
-#. Phones
-#: crates/gryt-ffi/src/server_editors.rs
 msgid "{count} on its way. It shows up here as the server gets it ready."
 msgid_plural "{count} on their way. They show up here as the server gets them ready."
 msgstr[0] ""
@@ -28493,6 +28688,12 @@ msgstr ""
 #. Server
 #: crates/gryt-server/src/browser.rs
 msgctxt "server"
+msgid "Every browser on this server is in use. Close one first."
+msgstr ""
+
+#. Server
+#: crates/gryt-server/src/browser.rs
+msgctxt "server"
 msgid "Join a voice channel first."
 msgstr ""
 
@@ -28505,19 +28706,13 @@ msgstr ""
 #. Server
 #: crates/gryt-server/src/browser.rs
 msgctxt "server"
-msgid "Only the person who opened a private browser can let others use it."
+msgid "Only the person who opened a private browser can show it to others."
 msgstr ""
 
 #. Server
 #: crates/gryt-server/src/browser.rs
 msgctxt "server"
 msgid "Someone has opened the browser already, and you don't have permission to join it."
-msgstr ""
-
-#. Server
-#: crates/gryt-server/src/browser.rs
-msgctxt "server"
-msgid "The browser is in use in another channel."
 msgstr ""
 
 #. Server
@@ -28575,6 +28770,12 @@ msgid "You're not signed in to this server."
 msgstr ""
 
 #. Server
+#: crates/gryt-server/src/browser.rs
+msgctxt "server"
+msgid "Your private browser is open in another channel."
+msgstr ""
+
+#. Server
 #: crates/gryt-server/src/browser_files.rs
 msgctxt "server"
 msgid "File not found"
@@ -28596,6 +28797,30 @@ msgstr ""
 #: crates/gryt-server/src/browser_files.rs
 msgctxt "server"
 msgid "You can't use the browser right now."
+msgstr ""
+
+#. Server
+#: crates/gryt-server/src/browser_page.rs
+msgctxt "server"
+msgid "No such picture"
+msgstr ""
+
+#. Server
+#: crates/gryt-server/src/browser_page.rs
+msgctxt "server"
+msgid "Only the shared browser sends pages."
+msgstr ""
+
+#. Server
+#: crates/gryt-server/src/browser_page.rs
+msgctxt "server"
+msgid "Too big"
+msgstr ""
+
+#. Server
+#: crates/gryt-server/src/browser_page.rs
+msgctxt "server"
+msgid "You're not in the shared browser."
 msgstr ""
 
 #. Server

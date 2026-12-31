@@ -683,6 +683,7 @@ msgstr "Sjekker …"
 #: crates/gryt-desktop/src/language_add.rs
 #: crates/gryt-desktop/src/linking.rs
 #: crates/gryt-desktop/src/new_message.rs
+#: crates/gryt-desktop/src/page_tools.rs
 #: crates/gryt-desktop/src/plan_mode.rs
 #: crates/gryt-desktop/src/readme.rs
 #: crates/gryt-desktop/src/search_window.rs
@@ -1598,6 +1599,7 @@ msgstr "Ingen meldinger ennå. Si noe, da."
 #: crates/gryt-desktop/src/compare_codes.rs
 #: crates/gryt-desktop/src/discord_import.rs
 #: crates/gryt-desktop/src/mls_desktop.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Not now"
 msgstr "Ikke nå"
 
@@ -2743,9 +2745,10 @@ msgstr "Tilpasset"
 msgid "Default"
 msgstr "Standard"
 
-#. Android, iPhone
+#. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/DmTheme.kt
 #: apple/App/Gryt/DmTheme.swift
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "No"
 msgstr "Nei"
 
@@ -3745,6 +3748,7 @@ msgstr "{device} får ikke nye krypterte direktemeldinger på {server} lenger. N
 #: crates/gryt-core/src/hosted_servers.rs
 #: crates/gryt-core/src/hotkeys.rs
 #: crates/gryt-desktop/src/inbox.rs
+#: crates/gryt-desktop/src/page_tools.rs
 #: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-desktop/src/welcome.rs
 msgid "Clear"
@@ -4539,9 +4543,10 @@ msgstr "Leter etter folk …"
 msgid "Group chat"
 msgstr "Gruppesamtale"
 
-#. Android, iPhone
+#. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/NewMessage.kt
 #: apple/App/Gryt/NewMessage.swift
+#: crates/gryt-desktop/src/main.rs
 msgid "Group name"
 msgstr "Gruppenavn"
 
@@ -6692,6 +6697,7 @@ msgstr "Volum"
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Voice.kt
 #: apple/App/Gryt/Voice.swift
+#: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-desktop/src/voice_view.rs
 msgid "Watch"
 msgstr "Se på"
@@ -9192,6 +9198,7 @@ msgstr "Med et spill"
 #. Everywhere, Desktop
 #: crates/gryt-core/src/card_editor.rs
 #: crates/gryt-desktop/src/app_menu.rs
+#: crates/gryt-desktop/src/page_tools.rs
 msgid "Zoom"
 msgstr "Zoom"
 
@@ -11666,8 +11673,9 @@ msgstr "Laster opp …"
 msgid "Use the egg"
 msgstr "Bruk egget"
 
-#. Everywhere
+#. Everywhere, Desktop
 #: crates/gryt-core/src/group_dialog.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Your picture"
 msgstr "Bildet ditt"
 
@@ -13695,8 +13703,9 @@ msgstr "Lag gruppe"
 msgid "Everybody in a group has to be on the same server, so people from other servers can’t be added to this one."
 msgstr "Alle i en gruppe må være på samme server, så folk fra andre servere kan ikke legges til i denne."
 
-#. Everywhere
+#. Everywhere, Desktop
 #: crates/gryt-core/src/new_message.rs
+#: crates/gryt-desktop/src/tab_book.rs
 msgid "New group"
 msgstr "Ny gruppe"
 
@@ -15480,8 +15489,8 @@ msgstr "Åpne en offentlig nettleser"
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
-msgid "Open the server's browser empty, for everyone in the channel who may join it."
-msgstr "Åpne en tom nettleser på serveren, for alle i kanalen som har lov til å bli med i den."
+msgid "Open the server's browser for everyone in the channel who may join it."
+msgstr "Åpne nettleseren på serveren for alle i kanalen som har lov til å bli med i den."
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -21754,6 +21763,7 @@ msgstr[1] "{count} versjoner"
 
 #. Everywhere, Desktop
 #: crates/gryt-core/src/whats_new.rs
+#: crates/gryt-desktop/src/page_tools.rs
 #: crates/gryt-desktop/src/search_panel.rs
 msgid "{month} {day}"
 msgstr "{day}. {month}"
@@ -22417,6 +22427,11 @@ msgstr "Velg alle"
 
 #. Desktop
 #: crates/gryt-desktop/src/browser_tab_menu.rs
+msgid "Close for everyone"
+msgstr "Lukk for alle"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
 msgid "Close other tabs"
 msgstr "Lukk de andre fanene"
 
@@ -22435,6 +22450,11 @@ msgstr "Lukk fanene til høyre"
 #: crates/gryt-desktop/src/browser_tab_menu.rs
 msgid "Duplicate"
 msgstr "Dupliser"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tab_menu.rs
+msgid "Move to a new group"
+msgstr "Flytt til en ny gruppe"
 
 #. Desktop
 #: crates/gryt-desktop/src/browser_tab_menu.rs
@@ -22472,6 +22492,11 @@ msgstr "Demp nettleseren"
 
 #. Desktop
 #: crates/gryt-desktop/src/browser_tile.rs
+msgid "Open another browser"
+msgstr "Åpne en nettleser til"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tile.rs
 msgid "Open {page}"
 msgstr "Åpne {page}"
 
@@ -22497,6 +22522,12 @@ msgstr "Slutt å se på"
 #: crates/gryt-desktop/src/browser_tile.rs
 msgid "Unmute the browser"
 msgstr "Slå på lyden i nettleseren"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_tile.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "{name}’s browser"
+msgstr "Nettleseren til {name}"
 
 #. Desktop
 #: crates/gryt-desktop/src/call_capsule.rs
@@ -24447,6 +24478,11 @@ msgstr "Filtrer emojier …"
 
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
+msgid "Find on this page"
+msgstr "Finn på denne siden"
+
+#. Desktop
+#: crates/gryt-desktop/src/main.rs
 msgid "Flood: 40 messages in 12 seconds."
 msgstr "Spam: 40 meldinger på 12 sekunder."
 
@@ -24688,6 +24724,7 @@ msgstr "{day}. {mon} {year}, {hour24}:{minute}"
 
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
+#: crates/gryt-desktop/src/page_tools.rs
 #: crates/gryt-desktop/src/search_panel.rs
 msgid "{hour}:{minute} {ampm}"
 msgstr "{hour24}:{minute}"
@@ -25064,6 +25101,47 @@ msgstr "Spill av en lyd når noen ringer deg"
 #: crates/gryt-desktop/src/owl_designer.rs
 msgid "Couldn't draw your owl. Try again."
 msgstr "Kunne ikke tegne uglen din. Prøv igjen."
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+msgid "Back to 100%"
+msgstr "Tilbake til 100 %"
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+msgid "Bigger"
+msgstr "Større"
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "History"
+msgstr "Historikk"
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+msgid "No matches"
+msgstr "Ingen treff"
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+msgid "Nothing here yet."
+msgstr "Ingenting her ennå."
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+msgid "Smaller"
+msgstr "Mindre"
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+msgid "The next one"
+msgstr "Neste"
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+msgid "The one before"
+msgstr "Forrige"
 
 #. Desktop, Phones
 #: crates/gryt-desktop/src/pairing.rs
@@ -26059,8 +26137,23 @@ msgstr "Animasjoner"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Ask to see the browser"
+msgstr "Be om å få se nettleseren"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Ask to watch"
+msgstr "Be om å få se på"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Best for video and games."
 msgstr "Best for video og spill."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Bookmark this page"
+msgstr "Legg til bokmerke"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26084,6 +26177,11 @@ msgstr "Nettleseren lukkes for alle i kanalen, og alt i den slettes."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Closes it for everyone in the channel. Tabs, bookmarks and history stay, and sign-ins are deleted."
+msgstr "Nettleseren lukkes for alle i kanalen. Faner, bokmerker og historikk blir lagret, mens innlogginger slettes."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Color"
 msgstr "Farge"
 
@@ -26104,8 +26202,13 @@ msgstr "Alle her"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Everything in it is deleted when everyone leaves."
-msgstr "Alt i den slettes når alle har gått ut."
+msgid "Everyone who joins can use it."
+msgstr "Alle som blir med, kan bruke den."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Everyone who joins can use it. Tabs, bookmarks and history stay for next time."
+msgstr "Alle som blir med, kan bruke den. Faner, bokmerker og historikk blir lagret til neste gang."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26114,8 +26217,38 @@ msgstr "Gå ut av nettleseren"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Find on the page"
+msgstr "Finn på siden"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Hide cursors"
+msgstr "Skjul pekerne"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "If someone signs in to a site, everyone in the browser can use that account until it closes."
 msgstr "Hvis noen logger inn på et nettsted, kan alle i nettleseren bruke den kontoen til nettleseren lukkes."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Incognito"
+msgstr "Inkognito"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "It's private, so {name} decides who sees it."
+msgstr "Den er privat, så {name} bestemmer hvem som får se den."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Let them use it"
+msgstr "La personen bruke den"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Let them watch"
+msgstr "La personen se på"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26129,6 +26262,7 @@ msgstr "Minimer og hør videre"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+#: crates/gryt-desktop/src/tab_book.rs
 msgid "New tab"
 msgstr "Ny fane"
 
@@ -26139,13 +26273,13 @@ msgstr "Ingen ser på"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Only people {owner} lets in can use this browser."
-msgstr "Bare de {owner} slipper inn, kan bruke denne nettleseren."
+msgid "Nobody sees it until you show it to them."
+msgstr "Ingen ser den før du viser den til dem."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Only you can use it until you let someone in."
-msgstr "Bare du kan bruke den til du slipper inn noen."
+msgid "Only people {owner} lets in can use this browser."
+msgstr "Bare de {owner} slipper inn, kan bruke denne nettleseren."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26156,11 +26290,6 @@ msgstr "Åpne en nettleser"
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "Open to everyone here"
 msgstr "Åpen for alle her"
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
-msgid "People in the channel can join and watch."
-msgstr "De som er i kanalen, kan bli med og se på."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26176,12 +26305,17 @@ msgstr "Privat"
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "Public"
-msgstr "Åpen"
+msgstr "Offentlig"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "Public browser"
-msgstr "Åpen nettleser"
+msgstr "Offentlig nettleser"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Remove the bookmark"
+msgstr "Fjern bokmerket"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26200,8 +26334,18 @@ msgstr "Skarpt når du leser, jevnt når en video spilles av."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Show cursors"
+msgstr "Vis pekerne"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Show your name"
 msgstr "Vis navnet ditt"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Sign-ins are deleted when everyone leaves."
+msgstr "Innlogginger blir slettet når alle har gått ut."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26211,8 +26355,8 @@ msgstr "Lyd"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Starts empty. Everyone who joins can use it."
-msgstr "Starter tom. Alle som blir med, kan bruke den."
+msgid "Starts empty. Tabs, history and sign-ins are deleted when it closes."
+msgstr "Starter tom. Faner, historikk og innlogginger blir slettet når den lukkes."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26231,13 +26375,28 @@ msgstr "Den delte nettleseren er borte."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Who can use it"
-msgstr "Hvem kan bruke den"
+msgid "Use"
+msgstr "Bruk"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Who can see it"
+msgstr "Hvem som kan se den"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Whoever can use it can also use the sites you're signed in to."
+msgstr "De som kan bruke den, kan også bruke nettstedene du er logget inn på."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "You can't join browsers here."
 msgstr "Du kan ikke bli med i nettlesere her."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "You choose who can watch and who can use it."
+msgstr "Du velger hvem som kan se på, og hvem som kan bruke den."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26248,6 +26407,17 @@ msgstr "Du er den eneste i samtalen."
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "Your cursor"
 msgstr "Pekeren din"
+
+#. Desktop, Phones
+#: crates/gryt-desktop/src/shared_browser.rs
+#: crates/gryt-ffi/src/server_editors.rs
+msgid "Your own"
+msgstr "Din egen"
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Your own color"
+msgstr "Din egen farge"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26283,6 +26453,11 @@ msgstr "Kunne ikke lese {name}."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "{name} has been asked."
+msgstr "{name} har fått spørsmålet."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "{name} is here"
 msgstr "{name} er her"
 
@@ -26293,8 +26468,8 @@ msgstr "{name} er på over 100 MB."
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "{name}’s browser"
-msgstr "Nettleseren til {name}"
+msgid "{name} wants to see your browser."
+msgstr "{name} vil se nettleseren din."
 
 #. Desktop
 #: crates/gryt-desktop/src/side_fold.rs
@@ -26567,6 +26742,31 @@ msgstr "Lagt ut av"
 #: crates/gryt-desktop/src/storage_files.rs
 msgid "Thread: {title}"
 msgstr "Tråd: {title}"
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_book.rs
+msgid "Close group"
+msgstr "Lukk gruppen"
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_book.rs
+msgid "Closed groups"
+msgstr "Lukkede grupper"
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_book.rs
+msgid "Rename group"
+msgstr "Gi gruppen nytt navn"
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_book.rs
+msgid "Tab groups"
+msgstr "Fanegrupper"
+
+#. Desktop
+#: crates/gryt-desktop/src/tab_book.rs
+msgid "Tabs others have open"
+msgstr "Faner andre har åpne"
 
 #. Desktop
 #: crates/gryt-desktop/src/tab_motion.rs
@@ -28081,11 +28281,6 @@ msgstr "Du må ha tillatelsen «Administrere roller» til det."
 
 #. Phones
 #: crates/gryt-ffi/src/server_editors.rs
-msgid "Your own"
-msgstr "Din egen"
-
-#. Phones
-#: crates/gryt-ffi/src/server_editors.rs
 msgid "{count} on its way. It shows up here as the server gets it ready."
 msgid_plural "{count} on their way. They show up here as the server gets them ready."
 msgstr[0] "{count} er på vei. Den dukker opp her når serveren har gjort den klar."
@@ -28493,6 +28688,12 @@ msgstr "For mange boter venter på godkjenning på denne serveren. Prøv igjen s
 #. Server
 #: crates/gryt-server/src/browser.rs
 msgctxt "server"
+msgid "Every browser on this server is in use. Close one first."
+msgstr "Alle nettleserne på denne serveren er i bruk. Lukk en av dem først."
+
+#. Server
+#: crates/gryt-server/src/browser.rs
+msgctxt "server"
 msgid "Join a voice channel first."
 msgstr "Bli med i en talekanal først."
 
@@ -28505,20 +28706,14 @@ msgstr "Bare den som åpnet en privat nettleser, kan lukke den."
 #. Server
 #: crates/gryt-server/src/browser.rs
 msgctxt "server"
-msgid "Only the person who opened a private browser can let others use it."
-msgstr "Bare den som åpnet en privat nettleser, kan la andre bruke den."
+msgid "Only the person who opened a private browser can show it to others."
+msgstr "Bare den som åpnet en privat nettleser, kan vise den til andre."
 
 #. Server
 #: crates/gryt-server/src/browser.rs
 msgctxt "server"
 msgid "Someone has opened the browser already, and you don't have permission to join it."
 msgstr "Noen har allerede åpnet nettleseren, og du har ikke tillatelse til å bli med i den."
-
-#. Server
-#: crates/gryt-server/src/browser.rs
-msgctxt "server"
-msgid "The browser is in use in another channel."
-msgstr "Nettleseren er i bruk i en annen kanal."
 
 #. Server
 #: crates/gryt-server/src/browser.rs
@@ -28575,6 +28770,12 @@ msgid "You're not signed in to this server."
 msgstr "Du er ikke logget inn på denne serveren."
 
 #. Server
+#: crates/gryt-server/src/browser.rs
+msgctxt "server"
+msgid "Your private browser is open in another channel."
+msgstr "Den private nettleseren din er åpen i en annen kanal."
+
+#. Server
 #: crates/gryt-server/src/browser_files.rs
 msgctxt "server"
 msgid "File not found"
@@ -28597,6 +28798,30 @@ msgstr "Hvem er filen til?"
 msgctxt "server"
 msgid "You can't use the browser right now."
 msgstr "Du kan ikke bruke nettleseren akkurat nå."
+
+#. Server
+#: crates/gryt-server/src/browser_page.rs
+msgctxt "server"
+msgid "No such picture"
+msgstr "Bildet finnes ikke"
+
+#. Server
+#: crates/gryt-server/src/browser_page.rs
+msgctxt "server"
+msgid "Only the shared browser sends pages."
+msgstr "Bare den delte nettleseren kan sende sider."
+
+#. Server
+#: crates/gryt-server/src/browser_page.rs
+msgctxt "server"
+msgid "Too big"
+msgstr "For stort"
+
+#. Server
+#: crates/gryt-server/src/browser_page.rs
+msgctxt "server"
+msgid "You're not in the shared browser."
+msgstr "Du er ikke i den delte nettleseren."
 
 #. Server
 #: crates/gryt-server/src/calls.rs
