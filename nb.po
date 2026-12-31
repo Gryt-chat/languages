@@ -9778,8 +9778,28 @@ msgstr "Stjerne"
 
 #. Everywhere
 #: crates/gryt-core/src/debug_overlay.rs
+msgid "A floating overlay with what the server draws and sends, and what arrives here."
+msgstr "En visning over appen med det serveren tegner og sender, og det som kommer fram til deg."
+
+#. Everywhere
+#: crates/gryt-core/src/debug_overlay.rs
+msgid "Draw shared pages in Gryt"
+msgstr "Tegn delte sider i Gryt"
+
+#. Everywhere
+#: crates/gryt-core/src/debug_overlay.rs
 msgid "Reveals diagnostics and internals across every section. They appear in a different colour so you can tell them apart."
 msgstr "Viser diagnostikk og tekniske detaljer i alle deler av innstillingene. De har en annen farge, så du ser forskjell på dem."
+
+#. Everywhere
+#: crates/gryt-core/src/debug_overlay.rs
+msgid "Sharp text at any size, and a tab each. Turn it off to get a video of the page instead, if one looks wrong."
+msgstr "Skarp tekst i alle størrelser og en fane til hver. Hvis en side ser feil ut, kan du slå av dette og få en video av siden i stedet."
+
+#. Everywhere
+#: crates/gryt-core/src/debug_overlay.rs
+msgid "Show shared browser debug overlay"
+msgstr "Vis feilsøking for den delte nettleseren"
 
 #. Everywhere
 #: crates/gryt-core/src/deep_link.rs
