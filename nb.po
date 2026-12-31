@@ -76,6 +76,7 @@ msgstr "På denne telefonen"
 #: crates/gryt-core/src/server_theme.rs
 #: crates/gryt-core/src/watched_programs.rs
 #: crates/gryt-desktop/src/accounts_menu.rs
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 #: crates/gryt-desktop/src/display.rs
 #: crates/gryt-desktop/src/embeds.rs
 #: crates/gryt-desktop/src/friends.rs
@@ -1925,12 +1926,13 @@ msgstr "Sendt til serveren"
 msgid "Start"
 msgstr "Start"
 
-#. Android, iPhone, Everywhere
+#. Android, iPhone, Everywhere, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/DiscordImport.kt
 #: android/app/src/main/kotlin/chat/gryt/app/MicTest.kt
 #: apple/App/Gryt/DiscordImport.swift
 #: apple/App/Gryt/MicTest.swift
 #: crates/gryt-core/src/hosted_servers.rs
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 msgid "Stop"
 msgstr "Stopp"
 
@@ -2801,6 +2803,7 @@ msgstr "Ja"
 #: android/app/src/main/kotlin/chat/gryt/app/Friends.kt
 #: apple/App/Gryt/Friends.swift
 #: crates/gryt-core/src/watched_programs.rs
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 #: crates/gryt-desktop/src/composer.rs
 #: crates/gryt-desktop/src/friends.rs
 #: crates/gryt-desktop/src/share_ui.rs
@@ -3276,9 +3279,10 @@ msgstr "Vil bli venn med deg"
 msgid "Add people"
 msgstr "Legg til folk"
 
-#. Android, iPhone
+#. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Groups.kt
 #: apple/App/Gryt/Groups.swift
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 msgid "Add {name}"
 msgstr "Legg til {name}"
 
@@ -3644,6 +3648,7 @@ msgstr "Denne serveren har ikke krypterte direktemeldinger."
 #: crates/gryt-core/src/pairing.rs
 #: crates/gryt-core/src/plan_mode.rs
 #: crates/gryt-core/src/reports.rs
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 #: crates/gryt-desktop/src/chat.rs
 #: crates/gryt-desktop/src/cloud_away.rs
 #: crates/gryt-desktop/src/discord_import.rs
@@ -4581,12 +4586,13 @@ msgstr "Ingen på serverne dine tar imot meldinger fra deg ennå. Legg til noen 
 msgid "Pick one more"
 msgstr "Velg én til"
 
-#. Android, iPhone
+#. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/NewMessage.kt
 #: android/app/src/main/kotlin/chat/gryt/app/Staging.kt
 #: apple/App/Gryt/Identity.swift
 #: apple/App/Gryt/NewMessage.swift
 #: apple/App/Gryt/Staging.swift
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 msgid "Remove {name}"
 msgstr "Fjern {name}"
 
@@ -8301,6 +8307,16 @@ msgid "{name} wants new permissions"
 msgstr "{name} vil ha nye tillatelser"
 
 #. Everywhere
+#: crates/gryt-core/src/browser_backgrounds.rs
+msgid "That didn't work. Try again."
+msgstr "Det virket ikke. Prøv igjen."
+
+#. Everywhere
+#: crates/gryt-core/src/browser_backgrounds.rs
+msgid "That file is too big. A picture can be 10 MB, and a zip 200 MB."
+msgstr "Filen er for stor. Et bilde kan være på 10 MB, og en zip-fil på 200 MB."
+
+#. Everywhere
 #: crates/gryt-core/src/bug_report.rs
 msgid "Android"
 msgstr "Android"
@@ -11168,6 +11184,7 @@ msgstr "Lastes inn fra {host}, som kan se at du åpnet det."
 #. Everywhere, Desktop, Phones
 #: crates/gryt-core/src/embeds.rs
 #: crates/gryt-core/src/gallery.rs
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 #: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-ffi/src/editors.rs
 msgid "Picture"
@@ -18378,6 +18395,11 @@ msgstr "Hendelseslogg"
 msgid "Bots"
 msgstr "Boter"
 
+#. Everywhere
+#: crates/gryt-core/src/server_settings.rs
+msgid "Browser"
+msgstr "Nettleser"
+
 #. Everywhere, Desktop, Phones
 #: crates/gryt-core/src/server_settings.rs
 #: crates/gryt-desktop/src/notices.rs
@@ -22379,6 +22401,114 @@ msgstr "serveren svarte {status}"
 #: crates/gryt-desktop/src/banner.rs
 msgid "not a picture this app reads"
 msgstr "ikke et bilde denne appen kan lese"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Add pictures"
+msgstr "Legg til bilder"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Added {count} picture."
+msgid_plural "Added {count} pictures."
+msgstr[0] "La til {count} bilde."
+msgstr[1] "La til {count} bilder."
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "All packs"
+msgstr "Alle pakkene"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Couldn’t get it"
+msgstr "Kunne ikke hentes"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Couldn’t get the packs."
+msgstr "Kunne ikke hente pakkene."
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "On this server"
+msgstr "På denne serveren"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Open {name}"
+msgstr "Åpne {name}"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Other pictures"
+msgstr "Andre bilder"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Packs"
+msgstr "Bildepakker"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Remove all"
+msgstr "Fjern alle"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "The pictures behind a new tab in the shared browser. Everyone on the server gets the same ones."
+msgstr "Bildene bak en ny fane i den delte nettleseren. Alle på serveren får de samme."
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "This server doesn’t have the shared browser."
+msgstr "Denne serveren har ikke den delte nettleseren."
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Use PNG, JPEG, WebP or AVIF pictures, or a zip of them."
+msgstr "Bruk bilder i PNG, JPEG, WebP eller AVIF, eller en zip-fil med slike bilder."
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "You have all of those already."
+msgstr "Du har alle disse fra før."
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Your own pictures"
+msgstr "Dine egne bilder"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "{count} file left"
+msgid_plural "{count} files left"
+msgstr[0] "{count} fil igjen"
+msgstr[1] "{count} filer igjen"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "{count} picture"
+msgid_plural "{count} pictures"
+msgstr[0] "{count} bilde"
+msgstr[1] "{count} bilder"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "{count} picture couldn’t be added."
+msgid_plural "{count} pictures couldn’t be added."
+msgstr[0] "{count} bilde kunne ikke legges til."
+msgstr[1] "{count} bilder kunne ikke legges til."
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "{have} of {all}"
+msgstr "{have} av {all}"
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "{have} of {all} on this server"
+msgstr "{have} av {all} på denne serveren"
 
 #. Desktop
 #: crates/gryt-desktop/src/browser_page_menu.rs
@@ -28581,6 +28711,12 @@ msgstr "Ingen database."
 msgctxt "server"
 msgid "No pictures found. Backgrounds can be PNG, JPEG, WebP or AVIF, up to 10 MB each."
 msgstr "Fant ingen bilder. Bakgrunner kan være PNG, JPEG, WebP eller AVIF, opptil 10 MB hver."
+
+#. Server
+#: crates/gryt-server/src/backgrounds.rs
+msgctxt "server"
+msgid "That pack is being added already."
+msgstr "Denne pakken holder allerede på å bli lagt til."
 
 #. Server
 #: crates/gryt-server/src/backgrounds.rs
