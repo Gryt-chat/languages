@@ -645,6 +645,7 @@ msgstr ""
 #: android/app/src/main/kotlin/chat/gryt/app/Attachments.kt
 #: apple/App/Gryt/Attachments.swift
 #: crates/gryt-core/src/hosted_servers.rs
+#: crates/gryt-desktop/src/gifs.rs
 #: crates/gryt-desktop/src/updates_page.rs
 msgid "Checking…"
 msgstr ""
@@ -2690,6 +2691,7 @@ msgstr ""
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/DmList.kt
 #: apple/App/Gryt/DmList.swift
+#: crates/gryt-core/src/call_clock.rs
 #: crates/gryt-core/src/dm_rows.rs
 #: crates/gryt-core/src/forum.rs
 #: crates/gryt-core/src/invites.rs
@@ -2699,6 +2701,7 @@ msgstr ""
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/DmList.kt
 #: apple/App/Gryt/DmList.swift
+#: crates/gryt-core/src/call_clock.rs
 #: crates/gryt-core/src/dm_rows.rs
 #: crates/gryt-core/src/forum.rs
 #: crates/gryt-core/src/invites.rs
@@ -2794,6 +2797,7 @@ msgstr ""
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/DmTheme.kt
 #: apple/App/Gryt/DmTheme.swift
+#: crates/gryt-core/src/gifs.rs
 #: crates/gryt-core/src/server_theme.rs
 msgid "Yes"
 msgstr ""
@@ -2831,7 +2835,7 @@ msgstr ""
 msgid "Conversation info"
 msgstr ""
 
-#. Android, iPhone, Everywhere, Phones
+#. Android, iPhone, Everywhere, Desktop, Phones
 #: android/app/src/main/kotlin/chat/gryt/app/DmView.kt
 #: android/app/src/main/kotlin/chat/gryt/app/EmojiPicker.kt
 #: android/app/src/main/kotlin/chat/gryt/app/SettingsParts.kt
@@ -2841,6 +2845,7 @@ msgstr ""
 #: apple/App/Gryt/SettingsParts.swift
 #: crates/gryt-core/src/server_settings.rs
 #: crates/gryt-core/src/storage.rs
+#: crates/gryt-desktop/src/gifs.rs
 #: crates/gryt-ffi/src/editors.rs
 #: crates/gryt-ffi/src/moderation_pages.rs
 #: crates/gryt-ffi/src/profile_editors.rs
@@ -3013,6 +3018,7 @@ msgstr ""
 
 #. Android, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/EmojiPicker.kt
+#: crates/gryt-desktop/src/chat.rs
 #: crates/gryt-desktop/src/main.rs
 msgid "Search emoji"
 msgstr ""
@@ -3652,6 +3658,7 @@ msgstr ""
 #: crates/gryt-desktop/src/chat.rs
 #: crates/gryt-desktop/src/cloud_away.rs
 #: crates/gryt-desktop/src/discord_import.rs
+#: crates/gryt-desktop/src/gifs.rs
 #: crates/gryt-desktop/src/media_player.rs
 #: crates/gryt-desktop/src/noise_model.rs
 #: crates/gryt-desktop/src/pairing.rs
@@ -6938,6 +6945,7 @@ msgstr ""
 #: android/app/src/main/kotlin/chat/gryt/app/You.kt
 #: apple/App/Gryt/You.swift
 #: crates/gryt-core/src/update_toast.rs
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 #: crates/gryt-desktop/src/language.rs
 msgid "Downloading…"
 msgstr ""
@@ -7243,7 +7251,7 @@ msgstr ""
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/You.kt
 #: apple/App/Gryt/You.swift
-msgid "© 2022–2026 Sivert Gullberg Hansen · AGPL-3.0-or-later"
+msgid "© 2022–2026 Sivert Gullberg Hansen · PolyForm Noncommercial 1.0.0"
 msgstr ""
 
 #. iPhone
@@ -8306,14 +8314,30 @@ msgstr ""
 msgid "{name} wants new permissions"
 msgstr ""
 
-#. Everywhere
+#. Everywhere, Phones
 #: crates/gryt-core/src/browser_backgrounds.rs
-msgid "That didn't work. Try again."
+#: crates/gryt-ffi/src/server_editors.rs
+msgid "Couldn’t reach the server."
 msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/browser_backgrounds.rs
 msgid "That file is too big. A picture can be 10 MB, and a zip 200 MB."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/browser_backgrounds.rs
+msgid "The server couldn’t add the pictures (error {status})."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/browser_backgrounds.rs
+msgid "The server didn’t answer. Try again in a moment."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/browser_backgrounds.rs
+msgid "The server is still working on it. The pictures show up as they’re ready."
 msgstr ""
 
 #. Everywhere
@@ -11659,6 +11683,97 @@ msgstr ""
 #. Everywhere
 #: crates/gryt-core/src/game_detect.rs
 msgid "Wrong game?"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "A new key allows 100 searches an hour for the whole server."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Applause"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Couldn’t reach GIPHY."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Create an app there, choose API, and copy its key"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Crying"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Facepalm"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "GIPHY doesn’t accept this server’s key."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "GIPHY key"
+msgstr ""
+
+#. Everywhere, Desktop
+#: crates/gryt-core/src/gifs.rs
+#: crates/gryt-desktop/src/gifs.rs
+msgid "Gifs"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Gifs are on"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Gifs come with this server."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Laugh"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Lets everyone search for gifs in chat. They come from GIPHY through this server, so GIPHY doesn’t see who is searching."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Open GIPHY for developers and make an account"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Party"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Paste the key here"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Search GIPHY"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "That’s a lot of gif searches. Try again in a while."
 msgstr ""
 
 #. Everywhere
@@ -21112,7 +21227,7 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/user_settings.rs
-msgid "Gryt is free and open source. Stars, sponsors and donations help keep it going."
+msgid "Gryt is free for personal use, and its code is public. Stars, sponsors and donations help keep it going."
 msgstr ""
 
 #. Everywhere
@@ -22476,6 +22591,11 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Send it in on GitHub"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 msgid "The pictures behind a new tab in the shared browser. Everyone on the server gets the same ones."
 msgstr ""
 
@@ -22487,6 +22607,11 @@ msgstr ""
 #. Desktop
 #: crates/gryt-desktop/src/browser_backgrounds.rs
 msgid "Use PNG, JPEG, WebP or AVIF pictures, or a zip of them."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Want your own art in a pack?"
 msgstr ""
 
 #. Desktop
@@ -24215,6 +24340,21 @@ msgid "Open card"
 msgstr ""
 
 #. Desktop
+#: crates/gryt-desktop/src/gifs.rs
+msgid "No gifs found"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/gifs.rs
+msgid "Remove the key"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/gifs.rs
+msgid "That isn’t a whole key."
+msgstr ""
+
+#. Desktop
 #: crates/gryt-desktop/src/group_dialog.rs
 msgid "That isn't a picture the server takes."
 msgstr ""
@@ -24568,6 +24708,11 @@ msgstr ""
 #. Desktop
 #: crates/gryt-desktop/src/main.rs
 msgid "Agree to the rules to talk here."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/main.rs
+msgid "Call running for {time}"
 msgstr ""
 
 #. Desktop
@@ -28304,11 +28449,6 @@ msgstr ""
 
 #. Phones
 #: crates/gryt-ffi/src/server_editors.rs
-msgid "Couldn’t reach the server."
-msgstr ""
-
-#. Phones
-#: crates/gryt-ffi/src/server_editors.rs
 msgid "Delete emoji"
 msgstr ""
 
@@ -28751,6 +28891,12 @@ msgstr ""
 #: crates/gryt-server/src/backgrounds.rs
 msgctxt "server"
 msgid "That pack is being added already."
+msgstr ""
+
+#. Server
+#: crates/gryt-server/src/backgrounds.rs
+msgctxt "server"
+msgid "The server couldn't keep the pictures."
 msgstr ""
 
 #. Server
@@ -29823,6 +29969,24 @@ msgstr ""
 #: crates/gryt-server/src/friends.rs
 msgctxt "server"
 msgid "You have too many friend requests waiting. Cancel some first."
+msgstr ""
+
+#. Server
+#: crates/gryt-server/src/gifs.rs
+msgctxt "server"
+msgid "Giphy didn't answer the search"
+msgstr ""
+
+#. Server
+#: crates/gryt-server/src/gifs.rs
+msgctxt "server"
+msgid "That's a lot of gif searches. Try again in a while."
+msgstr ""
+
+#. Server
+#: crates/gryt-server/src/gifs.rs
+msgctxt "server"
+msgid "This server has no Giphy key"
 msgstr ""
 
 #. Server
