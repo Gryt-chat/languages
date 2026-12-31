@@ -76,6 +76,7 @@ msgstr ""
 #: crates/gryt-core/src/server_theme.rs
 #: crates/gryt-core/src/watched_programs.rs
 #: crates/gryt-desktop/src/accounts_menu.rs
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 #: crates/gryt-desktop/src/display.rs
 #: crates/gryt-desktop/src/embeds.rs
 #: crates/gryt-desktop/src/friends.rs
@@ -1925,12 +1926,13 @@ msgstr ""
 msgid "Start"
 msgstr ""
 
-#. Android, iPhone, Everywhere
+#. Android, iPhone, Everywhere, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/DiscordImport.kt
 #: android/app/src/main/kotlin/chat/gryt/app/MicTest.kt
 #: apple/App/Gryt/DiscordImport.swift
 #: apple/App/Gryt/MicTest.swift
 #: crates/gryt-core/src/hosted_servers.rs
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 msgid "Stop"
 msgstr ""
 
@@ -2801,6 +2803,7 @@ msgstr ""
 #: android/app/src/main/kotlin/chat/gryt/app/Friends.kt
 #: apple/App/Gryt/Friends.swift
 #: crates/gryt-core/src/watched_programs.rs
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 #: crates/gryt-desktop/src/composer.rs
 #: crates/gryt-desktop/src/friends.rs
 #: crates/gryt-desktop/src/share_ui.rs
@@ -3276,9 +3279,10 @@ msgstr ""
 msgid "Add people"
 msgstr ""
 
-#. Android, iPhone
+#. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Groups.kt
 #: apple/App/Gryt/Groups.swift
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 msgid "Add {name}"
 msgstr ""
 
@@ -3644,6 +3648,7 @@ msgstr ""
 #: crates/gryt-core/src/pairing.rs
 #: crates/gryt-core/src/plan_mode.rs
 #: crates/gryt-core/src/reports.rs
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 #: crates/gryt-desktop/src/chat.rs
 #: crates/gryt-desktop/src/cloud_away.rs
 #: crates/gryt-desktop/src/discord_import.rs
@@ -4581,12 +4586,13 @@ msgstr ""
 msgid "Pick one more"
 msgstr ""
 
-#. Android, iPhone
+#. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/NewMessage.kt
 #: android/app/src/main/kotlin/chat/gryt/app/Staging.kt
 #: apple/App/Gryt/Identity.swift
 #: apple/App/Gryt/NewMessage.swift
 #: apple/App/Gryt/Staging.swift
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 msgid "Remove {name}"
 msgstr ""
 
@@ -8301,6 +8307,16 @@ msgid "{name} wants new permissions"
 msgstr ""
 
 #. Everywhere
+#: crates/gryt-core/src/browser_backgrounds.rs
+msgid "That didn't work. Try again."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/browser_backgrounds.rs
+msgid "That file is too big. A picture can be 10 MB, and a zip 200 MB."
+msgstr ""
+
+#. Everywhere
 #: crates/gryt-core/src/bug_report.rs
 msgid "Android"
 msgstr ""
@@ -11168,6 +11184,7 @@ msgstr ""
 #. Everywhere, Desktop, Phones
 #: crates/gryt-core/src/embeds.rs
 #: crates/gryt-core/src/gallery.rs
+#: crates/gryt-desktop/src/browser_backgrounds.rs
 #: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-ffi/src/editors.rs
 msgid "Picture"
@@ -18378,6 +18395,11 @@ msgstr ""
 msgid "Bots"
 msgstr ""
 
+#. Everywhere
+#: crates/gryt-core/src/server_settings.rs
+msgid "Browser"
+msgstr ""
+
 #. Everywhere, Desktop, Phones
 #: crates/gryt-core/src/server_settings.rs
 #: crates/gryt-desktop/src/notices.rs
@@ -22378,6 +22400,114 @@ msgstr ""
 #. Desktop
 #: crates/gryt-desktop/src/banner.rs
 msgid "not a picture this app reads"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Add pictures"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Added {count} picture."
+msgid_plural "Added {count} pictures."
+msgstr[0] ""
+msgstr[1] ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "All packs"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Couldn’t get it"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Couldn’t get the packs."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "On this server"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Open {name}"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Other pictures"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Packs"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Remove all"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "The pictures behind a new tab in the shared browser. Everyone on the server gets the same ones."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "This server doesn’t have the shared browser."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Use PNG, JPEG, WebP or AVIF pictures, or a zip of them."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "You have all of those already."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "Your own pictures"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "{count} file left"
+msgid_plural "{count} files left"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "{count} picture"
+msgid_plural "{count} pictures"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "{count} picture couldn’t be added."
+msgid_plural "{count} pictures couldn’t be added."
+msgstr[0] ""
+msgstr[1] ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "{have} of {all}"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/browser_backgrounds.rs
+msgid "{have} of {all} on this server"
 msgstr ""
 
 #. Desktop
@@ -28595,6 +28725,12 @@ msgstr ""
 #: crates/gryt-server/src/backgrounds.rs
 msgctxt "server"
 msgid "No pictures found. Backgrounds can be PNG, JPEG, WebP or AVIF, up to 10 MB each."
+msgstr ""
+
+#. Server
+#: crates/gryt-server/src/backgrounds.rs
+msgctxt "server"
+msgid "That pack is being added already."
 msgstr ""
 
 #. Server
