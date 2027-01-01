@@ -11692,6 +11692,11 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/gifs.rs
+msgid "Add to favorites"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
 msgid "Applause"
 msgstr ""
 
@@ -11713,6 +11718,11 @@ msgstr ""
 #. Everywhere
 #: crates/gryt-core/src/gifs.rs
 msgid "Facepalm"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Favorites"
 msgstr ""
 
 #. Everywhere
@@ -11768,12 +11778,27 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/gifs.rs
+msgid "Remove from favorites"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
 msgid "Search GIPHY"
 msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/gifs.rs
 msgid "That’s a lot of gif searches. Try again in a while."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "Trending"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/gifs.rs
+msgid "You have 200 favorite gifs. Remove one to add another."
 msgstr ""
 
 #. Everywhere
@@ -18016,6 +18041,11 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/server_overview.rs
+msgid "LAN joins are turned off where this server runs (GRYT_LAN_JOIN)."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/server_overview.rs
 msgid "Leave blank for defaults. These affect uploads and voice bandwidth."
 msgstr ""
 
@@ -21550,17 +21580,12 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/voice_grip.rs
-msgid "Preset 1"
+msgid "Narrow"
 msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/voice_grip.rs
-msgid "Preset 2"
-msgstr ""
-
-#. Everywhere
-#: crates/gryt-core/src/voice_grip.rs
-msgid "Preset 3"
+msgid "Wide"
 msgstr ""
 
 #. Everywhere
@@ -24312,6 +24337,11 @@ msgstr ""
 #. Desktop
 #: crates/gryt-desktop/src/forum.rs
 msgid "Create topic"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/forum.rs
+msgid "Loading more topics…"
 msgstr ""
 
 #. Desktop
@@ -29800,6 +29830,12 @@ msgid "That channel has no BetterTTV emotes."
 msgstr ""
 
 #. Server
+#: crates/gryt-server/src/emoji_imports.rs
+msgctxt "server"
+msgid "The CDN didn't return an image."
+msgstr ""
+
+#. Server
 #: crates/gryt-server/src/emoji_queue.rs
 msgctxt "server"
 msgid "Failed to load emoji queue."
@@ -29959,7 +29995,19 @@ msgstr ""
 #. Server
 #: crates/gryt-server/src/gifs.rs
 msgctxt "server"
+msgid "Couldn't get that gif from GIPHY."
+msgstr ""
+
+#. Server
+#: crates/gryt-server/src/gifs.rs
+msgctxt "server"
 msgid "Giphy didn't answer the search"
+msgstr ""
+
+#. Server
+#: crates/gryt-server/src/gifs.rs
+msgctxt "server"
+msgid "Only gifs from GIPHY can be favorites."
 msgstr ""
 
 #. Server
@@ -29972,6 +30020,12 @@ msgstr ""
 #: crates/gryt-server/src/gifs.rs
 msgctxt "server"
 msgid "This server has no Giphy key"
+msgstr ""
+
+#. Server
+#: crates/gryt-server/src/gifs.rs
+msgctxt "server"
+msgid "You have 200 favorite gifs. Remove one to add another."
 msgstr ""
 
 #. Server
