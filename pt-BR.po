@@ -1603,7 +1603,6 @@ msgstr ""
 #: crates/gryt-core/src/tour.rs
 #: crates/gryt-desktop/src/compare_codes.rs
 #: crates/gryt-desktop/src/discord_import.rs
-#: crates/gryt-desktop/src/mls_desktop.rs
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "Not now"
 msgstr ""
@@ -1709,7 +1708,6 @@ msgstr ""
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Chat.kt
-#: android/app/src/main/kotlin/chat/gryt/app/DmView.kt
 #: apple/App/Gryt/ChannelScreen.swift
 #: apple/App/Gryt/DmView.swift
 #: crates/gryt-desktop/src/chat/bubbles.rs
@@ -1718,12 +1716,28 @@ msgstr ""
 
 #. Android, iPhone, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Chat.kt
-#: android/app/src/main/kotlin/chat/gryt/app/DmView.kt
 #: apple/App/Gryt/ChannelScreen.swift
 #: apple/App/Gryt/DmView.swift
 #: crates/gryt-desktop/src/chat.rs
 #: crates/gryt-desktop/src/chat/bubbles.rs
 msgid "pinned"
+msgstr ""
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Chat.kt
+#: apple/App/Gryt/ChannelScreen.swift
+#: apple/App/Gryt/DmView.swift
+#: crates/gryt-desktop/src/chat.rs
+#: crates/gryt-desktop/src/mls_desktop.rs
+msgid "shared by {name}"
+msgstr ""
+
+#. Android, iPhone, Desktop
+#: android/app/src/main/kotlin/chat/gryt/app/Chat.kt
+#: apple/App/Gryt/ChannelScreen.swift
+#: apple/App/Gryt/DmView.swift
+#: crates/gryt-desktop/src/mls_desktop.rs
+msgid "them"
 msgstr ""
 
 #. Android, iPhone
@@ -3674,6 +3688,7 @@ msgstr ""
 #: crates/gryt-desktop/src/thread_panel.rs
 #: crates/gryt-desktop/src/toasts.rs
 #: crates/gryt-desktop/src/user_settings.rs
+#: crates/gryt-desktop/src/voice_view.rs
 msgid "Try again"
 msgstr ""
 
@@ -9803,6 +9818,16 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/debug_overlay.rs
+msgid "Lay out shared pages in Gryt"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/debug_overlay.rs
+msgid "Our own page engine. It's new, and some pages still look wrong or react in the wrong place."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/debug_overlay.rs
 msgid "Reveals diagnostics and internals across every section. They appear in a different colour so you can tell them apart."
 msgstr ""
 
@@ -13780,11 +13805,6 @@ msgstr[1] ""
 #. Everywhere
 #: crates/gryt-core/src/mls_notice.rs
 msgid "{peer} has a new key, usually from a new phone or computer. Before you reply, compare codes with them on a call or in person."
-msgstr ""
-
-#. Everywhere
-#: crates/gryt-core/src/mls_notice.rs
-msgid "{peer} is missing messages from your chat. Their device can’t open what was sent before it joined. You can send them your copy. It’s encrypted to them, like any message."
 msgstr ""
 
 #. Everywhere
@@ -21648,6 +21668,16 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/voice_lifecycle.rs
+msgid "Voice couldn't start"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/voice_lifecycle.rs
+msgid "Voice couldn't start, so you're not in the call."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/voice_lifecycle.rs
 msgid "Voice on this server doesn't work with this app yet: its voice server has no UDP port. Whoever runs the server can turn one on."
 msgstr ""
 
@@ -23451,12 +23481,6 @@ msgstr ""
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
 msgid "press Escape to cancel"
-msgstr ""
-
-#. Desktop
-#: crates/gryt-desktop/src/chat.rs
-#: crates/gryt-desktop/src/mls_desktop.rs
-msgid "shared by {name}"
 msgstr ""
 
 #. Desktop
@@ -25314,11 +25338,6 @@ msgstr ""
 msgid "Offline. Your message goes when the connection is back."
 msgstr ""
 
-#. Desktop
-#: crates/gryt-desktop/src/mls_desktop.rs
-msgid "Send my copy"
-msgstr ""
-
 #. Desktop, Everywhere
 #: crates/gryt-desktop/src/mls_desktop.rs
 #: crates/gryt-session/src/mls_dm.rs
@@ -25329,11 +25348,6 @@ msgstr ""
 #: crates/gryt-desktop/src/mls_desktop.rs
 #: crates/gryt-session/src/mls_dm.rs
 msgid "This device's message archive isn't open."
-msgstr ""
-
-#. Desktop
-#: crates/gryt-desktop/src/mls_desktop.rs
-msgid "them"
 msgstr ""
 
 #. Desktop
