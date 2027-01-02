@@ -23394,6 +23394,11 @@ msgstr "Søketreff"
 
 #. Desktop
 #: crates/gryt-desktop/src/chat.rs
+msgid "Show call"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/chat.rs
 msgid "Show {number} more line"
 msgstr "Vis {number} linje til"
 
@@ -27911,6 +27916,18 @@ msgstr "Vis chatten"
 
 #. Desktop
 #: crates/gryt-desktop/src/voice_view.rs
+msgid "Show chat, new messages"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/voice_view.rs
+msgid "Show chat, {count} mention"
+msgid_plural "Show chat, {count} mentions"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Desktop
+#: crates/gryt-desktop/src/voice_view.rs
 msgid "Starting your screen share…"
 msgstr "Starter skjermdelingen …"
 
@@ -27938,11 +27955,6 @@ msgstr "Skjermen din"
 #: crates/gryt-desktop/src/voice_view.rs
 msgid "Your {source}"
 msgstr "Det du deler: {source}"
-
-#. Desktop
-#: crates/gryt-desktop/src/voice_view.rs
-msgid "{channel}'s text chat"
-msgstr "Tekstchatten i {channel}"
 
 #. Desktop
 #: crates/gryt-desktop/src/voice_view.rs
@@ -29225,6 +29237,12 @@ msgstr "Du kan ikke bruke nettleseren akkurat nå."
 msgctxt "server"
 msgid "No such picture"
 msgstr "Bildet finnes ikke"
+
+#. Server
+#: crates/gryt-server/src/browser_page.rs
+msgctxt "server"
+msgid "Only the shared browser is told this."
+msgstr ""
 
 #. Server
 #: crates/gryt-server/src/browser_page.rs
