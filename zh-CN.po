@@ -83,6 +83,7 @@ msgstr ""
 #: crates/gryt-desktop/src/readme.rs
 #: crates/gryt-desktop/src/server_details.rs
 #: crates/gryt-desktop/src/server_overview.rs
+#: crates/gryt-desktop/src/shortcuts.rs
 #: crates/gryt-desktop/src/user_settings.rs
 #: crates/gryt-ffi/src/moderation_pages.rs
 msgid "Remove"
@@ -1105,6 +1106,7 @@ msgstr ""
 #: crates/gryt-core/src/templates.rs
 #: crates/gryt-core/src/webhooks.rs
 #: crates/gryt-desktop/src/member_card.rs
+#: crates/gryt-desktop/src/shortcuts.rs
 #: crates/gryt-desktop/src/sidebar_edit.rs
 #: crates/gryt-desktop/src/storage_files.rs
 #: crates/gryt-desktop/src/theme_editor.rs
@@ -1170,6 +1172,7 @@ msgstr ""
 #: crates/gryt-desktop/src/passkeys.rs
 #: crates/gryt-desktop/src/rich_presence_page.rs
 #: crates/gryt-desktop/src/server_details.rs
+#: crates/gryt-desktop/src/shortcuts.rs
 #: crates/gryt-ffi/src/editors.rs
 #: crates/gryt-ffi/src/server_editors.rs
 msgid "Save"
@@ -1813,6 +1816,7 @@ msgstr ""
 #: crates/gryt-desktop/src/server_theme_ui.rs
 #: crates/gryt-desktop/src/share_ui.rs
 #: crates/gryt-desktop/src/shared_browser.rs
+#: crates/gryt-desktop/src/shortcuts.rs
 #: crates/gryt-desktop/src/sidebar_edit.rs
 #: crates/gryt-desktop/src/theme_import.rs
 #: crates/gryt-desktop/src/user_replace.rs
@@ -3206,6 +3210,7 @@ msgstr ""
 #: crates/gryt-desktop/src/media_player.rs
 #: crates/gryt-desktop/src/member_card.rs
 #: crates/gryt-desktop/src/shared_browser.rs
+#: crates/gryt-desktop/src/shortcuts.rs
 msgid "More"
 msgstr ""
 
@@ -3441,10 +3446,12 @@ msgstr ""
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
+#: android/app/src/main/kotlin/chat/gryt/app/Messages.kt
 #: android/app/src/main/kotlin/chat/gryt/app/ServerScreen.kt
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
 #: android/app/src/main/kotlin/chat/gryt/app/You.kt
 #: apple/App/Gryt/Identity.swift
+#: apple/App/Gryt/Messages.swift
 #: apple/App/Gryt/ServerScreen.swift
 #: apple/App/Gryt/Servers.swift
 #: apple/App/Gryt/You.swift
@@ -5563,8 +5570,9 @@ msgstr ""
 msgid "Add a picture first"
 msgstr ""
 
-#. Android
+#. Android, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
+#: crates/gryt-desktop/src/shortcuts.rs
 msgid "Address"
 msgstr ""
 
@@ -5763,6 +5771,12 @@ msgstr ""
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
 #: crates/gryt-core/src/theme/library.rs
 msgid "Theme link"
+msgstr ""
+
+#. Android, iPhone
+#: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
+#: apple/App/Gryt/Servers.swift
+msgid "This phone doesn't have your message key yet. Link it from a device you already use."
 msgstr ""
 
 #. Android, iPhone
@@ -9512,11 +9526,6 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/chat_view.rs
-msgid "There’s no text chat here right now. It’s either switched off for this channel, or you need to join the call first."
-msgstr ""
-
-#. Everywhere
-#: crates/gryt-core/src/chat_view.rs
 msgid "This channel is not readable with your role."
 msgstr ""
 
@@ -9745,24 +9754,6 @@ msgstr ""
 #. Everywhere
 #: crates/gryt-core/src/cursor_look.rs
 msgid "Kite"
-msgstr ""
-
-#. Everywhere
-#: crates/gryt-core/src/cursor_look.rs
-#: crates/gryt-core/src/theme/editor.rs
-msgid "Large"
-msgstr ""
-
-#. Everywhere
-#: crates/gryt-core/src/cursor_look.rs
-#: crates/gryt-core/src/theme/editor.rs
-msgid "Medium"
-msgstr ""
-
-#. Everywhere
-#: crates/gryt-core/src/cursor_look.rs
-#: crates/gryt-core/src/theme/editor.rs
-msgid "Small"
 msgstr ""
 
 #. Everywhere
@@ -11175,7 +11166,6 @@ msgstr ""
 #: crates/gryt-core/src/embeds.rs
 #: crates/gryt-core/src/gallery.rs
 #: crates/gryt-desktop/src/browser_backgrounds.rs
-#: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-ffi/src/editors.rs
 msgid "Picture"
 msgstr ""
@@ -11631,8 +11621,9 @@ msgstr ""
 msgid "A new key allows 100 searches an hour for the whole server."
 msgstr ""
 
-#. Everywhere
+#. Everywhere, Desktop
 #: crates/gryt-core/src/gifs.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Add to favorites"
 msgstr ""
 
@@ -11717,8 +11708,9 @@ msgstr ""
 msgid "Paste the key here"
 msgstr ""
 
-#. Everywhere
+#. Everywhere, Desktop
 #: crates/gryt-core/src/gifs.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Remove from favorites"
 msgstr ""
 
@@ -14565,6 +14557,11 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/pairing.rs
+msgid "The question wasn't answered in time, so nothing was kept. Try again."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/pairing.rs
 msgid "The sign-in ran out before the other device approved it, so nothing was kept. Try again."
 msgstr ""
 
@@ -14586,6 +14583,11 @@ msgstr ""
 #. Everywhere
 #: crates/gryt-core/src/pairing.rs
 msgid "They don’t match"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/pairing.rs
+msgid "This Mac will use the other device’s identity. Your phone keeps the one in iCloud Keychain."
 msgstr ""
 
 #. Everywhere
@@ -15334,6 +15336,11 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
+msgid "Add and remove the favorites in a public browser."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
 msgid "Add reactions"
 msgstr ""
 
@@ -15385,6 +15392,21 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
+msgid "Clear browser history and data"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
+msgid "Clear the history of a public browser, and sign it out of every site."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
+msgid "Click and type in a browser"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
 msgid "Create and revoke webhooks."
 msgstr ""
 
@@ -15426,6 +15448,11 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
+msgid "Edit browser favorites"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
 msgid "Edit own messages"
 msgstr ""
 
@@ -15437,6 +15464,12 @@ msgstr ""
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Enter a voice channel."
+msgstr ""
+
+#. Everywhere, Desktop
+#: crates/gryt-core/src/permission_labels.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Go to addresses"
 msgstr ""
 
 #. Everywhere
@@ -15492,6 +15525,11 @@ msgstr ""
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Manage bots"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
+msgid "Manage browser tabs"
 msgstr ""
 
 #. Everywhere
@@ -15585,6 +15623,11 @@ msgstr ""
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Open the server's browser with their own saved tabs, and choose who else can use it."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
+msgid "Open, close, move and group the tabs in a public browser."
 msgstr ""
 
 #. Everywhere
@@ -15823,6 +15866,16 @@ msgstr ""
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Use emojis from other servers"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
+msgid "Use the address field, back, forward and reload in a public browser. Links in pages still work without it."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
+msgid "Use the pages in a public browser. In a private one its owner decides, here and for the four below."
 msgstr ""
 
 #. Everywhere
@@ -19842,9 +19895,8 @@ msgstr ""
 msgid "Saves data"
 msgstr ""
 
-#. Everywhere, Desktop
+#. Everywhere
 #: crates/gryt-core/src/stream_quality.rs
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Sharp"
 msgstr ""
 
@@ -19858,9 +19910,8 @@ msgstr ""
 msgid "Sharpest text"
 msgstr ""
 
-#. Everywhere, Desktop
+#. Everywhere
 #: crates/gryt-core/src/stream_quality.rs
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Smooth"
 msgstr ""
 
@@ -20165,7 +20216,6 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
-#: crates/gryt-core/src/voice_grip.rs
 msgid "Full"
 msgstr ""
 
@@ -20191,6 +20241,11 @@ msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
+msgid "Large"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/theme/editor.rs
 msgid "Light has its own hues"
 msgstr ""
 
@@ -20207,6 +20262,11 @@ msgstr ""
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
 msgid "Load one back"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/theme/editor.rs
+msgid "Medium"
 msgstr ""
 
 #. Everywhere
@@ -20294,6 +20354,11 @@ msgstr ""
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
 msgid "Secondary, light"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/theme/editor.rs
+msgid "Small"
 msgstr ""
 
 #. Everywhere
@@ -21446,23 +21511,6 @@ msgstr ""
 msgid "other"
 msgid_plural "others"
 msgstr[0] ""
-
-#. Everywhere, Desktop
-#: crates/gryt-core/src/voice_grip.rs
-#: crates/gryt-desktop/src/latency_panel.rs
-#: crates/gryt-desktop/src/main.rs
-msgid "Hidden"
-msgstr ""
-
-#. Everywhere
-#: crates/gryt-core/src/voice_grip.rs
-msgid "Narrow"
-msgstr ""
-
-#. Everywhere
-#: crates/gryt-core/src/voice_grip.rs
-msgid "Wide"
-msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/voice_lifecycle.rs
@@ -24460,6 +24508,12 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/latency_panel.rs
+#: crates/gryt-desktop/src/main.rs
+msgid "Hidden"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/latency_panel.rs
 msgid "Hide addresses"
 msgstr ""
 
@@ -25290,6 +25344,12 @@ msgstr ""
 #. Desktop
 #: crates/gryt-desktop/src/page_tools.rs
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Clear browsing data"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "History"
 msgstr ""
 
@@ -25833,7 +25893,6 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/screen_share_settings.rs
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Auto"
 msgstr ""
 
@@ -26317,22 +26376,17 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Best for video and games."
-msgstr ""
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
-msgid "Bookmark this page"
-msgstr ""
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Can't join browsers"
 msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Clear browsing data"
+msgid "Clear history and data"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Click and type"
 msgstr ""
 
 #. Desktop
@@ -26362,7 +26416,7 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Every letter crisp. Fewer pictures a second."
+msgid "Edit favorites"
 msgstr ""
 
 #. Desktop
@@ -26382,17 +26436,17 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Everyone’s cursors"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Exit the browser"
 msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "Find on the page"
-msgstr ""
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
-msgid "Hide cursors"
 msgstr ""
 
 #. Desktop
@@ -26458,6 +26512,11 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Open and close tabs"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Open to everyone here"
 msgstr ""
 
@@ -26484,11 +26543,6 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Remove the bookmark"
-msgstr ""
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Search Google or type an address"
 msgstr ""
 
@@ -26499,17 +26553,12 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Sharp for reading, smooth when a video plays."
-msgstr ""
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Show cursors"
 msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Show your name"
+msgid "Show names"
 msgstr ""
 
 #. Desktop
@@ -26550,6 +26599,11 @@ msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "What people who use it can do"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Who can see it"
 msgstr ""
 
@@ -26566,6 +26620,16 @@ msgstr ""
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "You choose who can watch and who can use it."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "You don't have permission to do that in this browser."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "You don't have permission to use this browser."
 msgstr ""
 
 #. Desktop
@@ -26638,6 +26702,31 @@ msgstr ""
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "{name} wants to see your browser."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shortcuts.rs
+msgid "Add shortcut"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shortcuts.rs
+msgid "Customize"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shortcuts.rs
+msgid "Edit shortcut"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shortcuts.rs
+msgid "Most visited sites"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shortcuts.rs
+msgid "Write an address, like gryt.chat."
 msgstr ""
 
 #. Desktop
@@ -31612,6 +31701,11 @@ msgstr ""
 #. Everywhere
 #: crates/gryt-session/src/mls_dm.rs
 msgid "The saved messages couldn't be opened, so new ones aren't saved."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-session/src/mls_dm.rs
+msgid "This server didn't take your encryption keys yet, so messages wait. Trying again."
 msgstr ""
 
 #. Everywhere

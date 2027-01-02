@@ -83,6 +83,7 @@ msgstr "På denne telefonen"
 #: crates/gryt-desktop/src/readme.rs
 #: crates/gryt-desktop/src/server_details.rs
 #: crates/gryt-desktop/src/server_overview.rs
+#: crates/gryt-desktop/src/shortcuts.rs
 #: crates/gryt-desktop/src/user_settings.rs
 #: crates/gryt-ffi/src/moderation_pages.rs
 msgid "Remove"
@@ -1108,6 +1109,7 @@ msgstr "Type"
 #: crates/gryt-core/src/templates.rs
 #: crates/gryt-core/src/webhooks.rs
 #: crates/gryt-desktop/src/member_card.rs
+#: crates/gryt-desktop/src/shortcuts.rs
 #: crates/gryt-desktop/src/sidebar_edit.rs
 #: crates/gryt-desktop/src/storage_files.rs
 #: crates/gryt-desktop/src/theme_editor.rs
@@ -1173,6 +1175,7 @@ msgstr "Varsler"
 #: crates/gryt-desktop/src/passkeys.rs
 #: crates/gryt-desktop/src/rich_presence_page.rs
 #: crates/gryt-desktop/src/server_details.rs
+#: crates/gryt-desktop/src/shortcuts.rs
 #: crates/gryt-ffi/src/editors.rs
 #: crates/gryt-ffi/src/server_editors.rs
 msgid "Save"
@@ -1817,6 +1820,7 @@ msgstr "Ta med deg Discord-samtalen med {peer} hit. Gryt logger ikke inn på Dis
 #: crates/gryt-desktop/src/server_theme_ui.rs
 #: crates/gryt-desktop/src/share_ui.rs
 #: crates/gryt-desktop/src/shared_browser.rs
+#: crates/gryt-desktop/src/shortcuts.rs
 #: crates/gryt-desktop/src/sidebar_edit.rs
 #: crates/gryt-desktop/src/theme_import.rs
 #: crates/gryt-desktop/src/user_replace.rs
@@ -3220,6 +3224,7 @@ msgstr "Meldingsforespørsler"
 #: crates/gryt-desktop/src/media_player.rs
 #: crates/gryt-desktop/src/member_card.rs
 #: crates/gryt-desktop/src/shared_browser.rs
+#: crates/gryt-desktop/src/shortcuts.rs
 msgid "More"
 msgstr "Mer"
 
@@ -3455,10 +3460,12 @@ msgstr "Koble til likevel"
 
 #. Android, iPhone, Everywhere
 #: android/app/src/main/kotlin/chat/gryt/app/Identity.kt
+#: android/app/src/main/kotlin/chat/gryt/app/Messages.kt
 #: android/app/src/main/kotlin/chat/gryt/app/ServerScreen.kt
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
 #: android/app/src/main/kotlin/chat/gryt/app/You.kt
 #: apple/App/Gryt/Identity.swift
+#: apple/App/Gryt/Messages.swift
 #: apple/App/Gryt/ServerScreen.swift
 #: apple/App/Gryt/Servers.swift
 #: apple/App/Gryt/You.swift
@@ -5582,8 +5589,9 @@ msgstr "{name} svarer ikke"
 msgid "Add a picture first"
 msgstr "Legg til et bilde først"
 
-#. Android
+#. Android, Desktop
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
+#: crates/gryt-desktop/src/shortcuts.rs
 msgid "Address"
 msgstr "Adresse"
 
@@ -5783,6 +5791,12 @@ msgstr "Lyddelen av Gryt startet ikke."
 #: crates/gryt-core/src/theme/library.rs
 msgid "Theme link"
 msgstr "Temalenke"
+
+#. Android, iPhone
+#: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
+#: apple/App/Gryt/Servers.swift
+msgid "This phone doesn't have your message key yet. Link it from a device you already use."
+msgstr "Denne telefonen har ikke meldingsnøkkelen din ennå. Koble den til fra en enhet du allerede bruker."
 
 #. Android, iPhone
 #: android/app/src/main/kotlin/chat/gryt/app/Servers.kt
@@ -9541,11 +9555,6 @@ msgstr "Svar i tråden …"
 
 #. Everywhere
 #: crates/gryt-core/src/chat_view.rs
-msgid "There’s no text chat here right now. It’s either switched off for this channel, or you need to join the call first."
-msgstr "Det er ingen tekstchat her akkurat nå. Enten er den slått av for denne kanalen, eller så må du bli med i samtalen først."
-
-#. Everywhere
-#: crates/gryt-core/src/chat_view.rs
 msgid "This channel is not readable with your role."
 msgstr "Rollen din gir ikke tilgang til å lese denne kanalen."
 
@@ -9776,24 +9785,6 @@ msgstr "Prikk"
 #: crates/gryt-core/src/cursor_look.rs
 msgid "Kite"
 msgstr "Drage"
-
-#. Everywhere
-#: crates/gryt-core/src/cursor_look.rs
-#: crates/gryt-core/src/theme/editor.rs
-msgid "Large"
-msgstr "Stor"
-
-#. Everywhere
-#: crates/gryt-core/src/cursor_look.rs
-#: crates/gryt-core/src/theme/editor.rs
-msgid "Medium"
-msgstr "Middels"
-
-#. Everywhere
-#: crates/gryt-core/src/cursor_look.rs
-#: crates/gryt-core/src/theme/editor.rs
-msgid "Small"
-msgstr "Liten"
 
 #. Everywhere
 #: crates/gryt-core/src/cursor_look.rs
@@ -11229,7 +11220,6 @@ msgstr "Lastes inn fra {host}, som kan se at du åpnet det."
 #: crates/gryt-core/src/embeds.rs
 #: crates/gryt-core/src/gallery.rs
 #: crates/gryt-desktop/src/browser_backgrounds.rs
-#: crates/gryt-desktop/src/shared_browser.rs
 #: crates/gryt-ffi/src/editors.rs
 msgid "Picture"
 msgstr "Bilde"
@@ -11690,8 +11680,9 @@ msgstr "Feil spill?"
 msgid "A new key allows 100 searches an hour for the whole server."
 msgstr "En ny nøkkel gir 100 søk i timen for hele serveren."
 
-#. Everywhere
+#. Everywhere, Desktop
 #: crates/gryt-core/src/gifs.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Add to favorites"
 msgstr ""
 
@@ -11776,8 +11767,9 @@ msgstr "Fest"
 msgid "Paste the key here"
 msgstr "Lim inn nøkkelen her"
 
-#. Everywhere
+#. Everywhere, Desktop
 #: crates/gryt-core/src/gifs.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Remove from favorites"
 msgstr ""
 
@@ -14649,6 +14641,11 @@ msgstr "Bildene var ikke like, så ingenting ble delt. Det er det trygge svaret 
 
 #. Everywhere
 #: crates/gryt-core/src/pairing.rs
+msgid "The question wasn't answered in time, so nothing was kept. Try again."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/pairing.rs
 msgid "The sign-in ran out before the other device approved it, so nothing was kept. Try again."
 msgstr "Innloggingen utløp før den andre enheten godkjente den, så ingenting ble lagret. Prøv igjen."
 
@@ -14671,6 +14668,11 @@ msgstr "Innloggingen ble avvist, så ingenting ble lagret. Prøv igjen."
 #: crates/gryt-core/src/pairing.rs
 msgid "They don’t match"
 msgstr "De er ikke like"
+
+#. Everywhere
+#: crates/gryt-core/src/pairing.rs
+msgid "This Mac will use the other device’s identity. Your phone keeps the one in iCloud Keychain."
+msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/pairing.rs
@@ -15421,6 +15423,11 @@ msgstr "Tiltak mot andre. Ingenting av dette virker mot noen med lik eller høye
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
+msgid "Add and remove the favorites in a public browser."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
 msgid "Add reactions"
 msgstr "Legge til reaksjoner"
 
@@ -15472,6 +15479,21 @@ msgstr "Endre selve serveren."
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
+msgid "Clear browser history and data"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
+msgid "Clear the history of a public browser, and sign it out of every site."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
+msgid "Click and type in a browser"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
 msgid "Create and revoke webhooks."
 msgstr "Lage og trekke tilbake webhooker."
 
@@ -15513,6 +15535,11 @@ msgstr "Koble fra samtalen"
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
+msgid "Edit browser favorites"
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
 msgid "Edit own messages"
 msgstr "Redigere egne meldinger"
 
@@ -15525,6 +15552,12 @@ msgstr "Redigere roller og dele dem ut. Nøkkelen til hele huset."
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Enter a voice channel."
 msgstr "Bli med i en talekanal."
+
+#. Everywhere, Desktop
+#: crates/gryt-core/src/permission_labels.rs
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Go to addresses"
+msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -15580,6 +15613,11 @@ msgstr "Slippe inn folk på en server der man må be om å få bli med."
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Manage bots"
 msgstr "Administrere boter"
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
+msgid "Manage browser tabs"
+msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -15673,6 +15711,11 @@ msgstr "Åpne nettleseren på serveren for alle i kanalen som har lov til å bli
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Open the server's browser with their own saved tabs, and choose who else can use it."
 msgstr "Åpne nettleseren på serveren med sine egne lagrede faner, og velge hvem andre som kan bruke den."
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
+msgid "Open, close, move and group the tabs in a public browser."
+msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -15911,6 +15954,16 @@ msgstr "Laste opp, gi nytt navn til og slette egne emojier."
 #: crates/gryt-core/src/permission_labels.rs
 msgid "Use emojis from other servers"
 msgstr "Bruke emojier fra andre servere"
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
+msgid "Use the address field, back, forward and reload in a public browser. Links in pages still work without it."
+msgstr ""
+
+#. Everywhere
+#: crates/gryt-core/src/permission_labels.rs
+msgid "Use the pages in a public browser. In a private one its owner decides, here and for the four below."
+msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/permission_labels.rs
@@ -19959,9 +20012,8 @@ msgstr "Opprinnelig (størrelsen på vinduet)"
 msgid "Saves data"
 msgstr "Sparer data"
 
-#. Everywhere, Desktop
+#. Everywhere
 #: crates/gryt-core/src/stream_quality.rs
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Sharp"
 msgstr "Skarpt"
 
@@ -19975,9 +20027,8 @@ msgstr "Skarp tekst"
 msgid "Sharpest text"
 msgstr "Skarpeste tekst"
 
-#. Everywhere, Desktop
+#. Everywhere
 #: crates/gryt-core/src/stream_quality.rs
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Smooth"
 msgstr "Jevnt"
 
@@ -20284,7 +20335,6 @@ msgstr "Fiks tekstfargene"
 
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
-#: crates/gryt-core/src/voice_grip.rs
 msgid "Full"
 msgstr "Full"
 
@@ -20310,6 +20360,11 @@ msgstr "Tekst på en sekundærknapp"
 
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
+msgid "Large"
+msgstr "Stor"
+
+#. Everywhere
+#: crates/gryt-core/src/theme/editor.rs
 msgid "Light has its own hues"
 msgstr "Lyst tema har egne fargetoner"
 
@@ -20327,6 +20382,11 @@ msgstr "Flytende glass"
 #: crates/gryt-core/src/theme/editor.rs
 msgid "Load one back"
 msgstr "Hent inn et tema"
+
+#. Everywhere
+#: crates/gryt-core/src/theme/editor.rs
+msgid "Medium"
+msgstr "Middels"
 
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
@@ -20414,6 +20474,11 @@ msgstr "Sekundær"
 #: crates/gryt-core/src/theme/editor.rs
 msgid "Secondary, light"
 msgstr "Sekundær, lys"
+
+#. Everywhere
+#: crates/gryt-core/src/theme/editor.rs
+msgid "Small"
+msgstr "Liten"
 
 #. Everywhere
 #: crates/gryt-core/src/theme/editor.rs
@@ -21570,23 +21635,6 @@ msgid "other"
 msgid_plural "others"
 msgstr[0] "annen"
 msgstr[1] "andre"
-
-#. Everywhere, Desktop
-#: crates/gryt-core/src/voice_grip.rs
-#: crates/gryt-desktop/src/latency_panel.rs
-#: crates/gryt-desktop/src/main.rs
-msgid "Hidden"
-msgstr "Skjult"
-
-#. Everywhere
-#: crates/gryt-core/src/voice_grip.rs
-msgid "Narrow"
-msgstr ""
-
-#. Everywhere
-#: crates/gryt-core/src/voice_grip.rs
-msgid "Wide"
-msgstr ""
 
 #. Everywhere
 #: crates/gryt-core/src/voice_lifecycle.rs
@@ -24606,6 +24654,12 @@ msgstr "Beregnet én vei"
 
 #. Desktop
 #: crates/gryt-desktop/src/latency_panel.rs
+#: crates/gryt-desktop/src/main.rs
+msgid "Hidden"
+msgstr "Skjult"
+
+#. Desktop
+#: crates/gryt-desktop/src/latency_panel.rs
 msgid "Hide addresses"
 msgstr "Skjul adressene"
 
@@ -25440,6 +25494,12 @@ msgstr "Større"
 #. Desktop
 #: crates/gryt-desktop/src/page_tools.rs
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Clear browsing data"
+msgstr "Slett nettleserdata"
+
+#. Desktop
+#: crates/gryt-desktop/src/page_tools.rs
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "History"
 msgstr "Historikk"
 
@@ -25984,7 +26044,6 @@ msgstr "Over 60 krever skjermopptak rett fra systemet, og det har bare Windows-a
 
 #. Desktop
 #: crates/gryt-desktop/src/screen_share_settings.rs
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Auto"
 msgstr "Auto"
 
@@ -26472,23 +26531,18 @@ msgstr "Be om å få se på"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Best for video and games."
-msgstr "Best for video og spill."
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
-msgid "Bookmark this page"
-msgstr "Legg til bokmerke"
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Can't join browsers"
 msgstr "Kan ikke bli med i nettlesere"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Clear browsing data"
-msgstr "Slett nettleserdata"
+msgid "Clear history and data"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "Click and type"
+msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26517,8 +26571,8 @@ msgstr "Informasjonskapsler, hurtigbuffer og nettstedsdata. Nettleseren blir log
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Every letter crisp. Fewer pictures a second."
-msgstr "Skarp tekst, men færre bilder i sekundet."
+msgid "Edit favorites"
+msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26537,6 +26591,11 @@ msgstr "Alle som blir med, kan bruke den. Faner, bokmerker og historikk blir lag
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Everyone’s cursors"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Exit the browser"
 msgstr "Gå ut av nettleseren"
 
@@ -26544,11 +26603,6 @@ msgstr "Gå ut av nettleseren"
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "Find on the page"
 msgstr "Finn på siden"
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
-msgid "Hide cursors"
-msgstr "Skjul pekerne"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26613,6 +26667,11 @@ msgstr "Åpne en nettleser"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "Open and close tabs"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Open to everyone here"
 msgstr "Åpen for alle her"
 
@@ -26639,11 +26698,6 @@ msgstr "Offentlig nettleser"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Remove the bookmark"
-msgstr "Fjern bokmerket"
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Search Google or type an address"
 msgstr "Søk på Google eller skriv en adresse"
 
@@ -26654,18 +26708,13 @@ msgstr "Form"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Sharp for reading, smooth when a video plays."
-msgstr "Skarpt når du leser, jevnt når en video spilles av."
-
-#. Desktop
-#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Show cursors"
 msgstr "Vis pekerne"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
-msgid "Show your name"
-msgstr "Vis navnet ditt"
+msgid "Show names"
+msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26705,6 +26754,11 @@ msgstr "Bruk"
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
+msgid "What people who use it can do"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
 msgid "Who can see it"
 msgstr "Hvem som kan se den"
 
@@ -26722,6 +26776,16 @@ msgstr "Du kan ikke bli med i nettlesere her."
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "You choose who can watch and who can use it."
 msgstr "Du velger hvem som kan se på, og hvem som kan bruke den."
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "You don't have permission to do that in this browser."
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shared_browser.rs
+msgid "You don't have permission to use this browser."
+msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/shared_browser.rs
@@ -26795,6 +26859,31 @@ msgstr "{name} er på over 100 MB."
 #: crates/gryt-desktop/src/shared_browser.rs
 msgid "{name} wants to see your browser."
 msgstr "{name} vil se nettleseren din."
+
+#. Desktop
+#: crates/gryt-desktop/src/shortcuts.rs
+msgid "Add shortcut"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shortcuts.rs
+msgid "Customize"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shortcuts.rs
+msgid "Edit shortcut"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shortcuts.rs
+msgid "Most visited sites"
+msgstr ""
+
+#. Desktop
+#: crates/gryt-desktop/src/shortcuts.rs
+msgid "Write an address, like gryt.chat."
+msgstr ""
 
 #. Desktop
 #: crates/gryt-desktop/src/side_fold.rs
@@ -31787,6 +31876,11 @@ msgstr "Varseltjenesten ga ikke denne telefonen tilgang."
 #: crates/gryt-session/src/mls_dm.rs
 msgid "The saved messages couldn't be opened, so new ones aren't saved."
 msgstr "Kunne ikke åpne de lagrede meldingene, så nye blir ikke lagret."
+
+#. Everywhere
+#: crates/gryt-session/src/mls_dm.rs
+msgid "This server didn't take your encryption keys yet, so messages wait. Trying again."
+msgstr "Denne serveren har ikke tatt imot krypteringsnøklene dine ennå, så meldingene venter. Prøver igjen."
 
 #. Everywhere
 #: crates/gryt-session/src/state.rs
